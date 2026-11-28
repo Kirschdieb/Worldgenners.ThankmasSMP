@@ -7,8 +7,13 @@
       "Max" : -0.8
     },
     {
-      "Biome" : "WinterMountains",
+      "Biome" : "CedarTundra",
       "Min" : -0.8,
+      "Max" : -0.5
+    },
+    {
+      "Biome" : "WinterMountains",
+      "Min" : -0.5,
       "Max" : 0
     },
     {

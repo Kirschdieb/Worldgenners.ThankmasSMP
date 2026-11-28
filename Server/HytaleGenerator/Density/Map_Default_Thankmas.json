@@ -237,22 +237,33 @@
 									"Skip":	false,
 									"Capacity":	3,
 									"Inputs":	[{
-											"$NodeId":	"Distance.Density-df242b4d-f705-46c1-a96d-474c762af268",
-											"Type":	"Distance",
+											"$NodeId":	"FastGradientWarp.Density-5e482dac-daef-4232-be75-d5823056d8a9",
+											"Type":	"FastGradientWarp",
 											"Skip":	false,
-											"Curve":	{
-												"$NodeId":	"Manual.Curve-c8ce0ffe-6768-4295-9062-e4fb19ab1143",
-												"Type":	"Manual",
-												"Points":	[{
-														"$NodeId":	"CurvePoint.Curve-f5902a1d-b589-4fbd-9653-1018d7cffc2a",
-														"In":	2500.0,
-														"Out":	1.0
-													}, {
-														"$NodeId":	"CurvePoint.Curve-d87ba51f-2e39-4fdc-9420-c11b32d5ddde",
-														"In":	2501.0,
-														"Out":	-1.0
-													}]
-											}
+											"WarpScale":	80,
+											"WarpPersistence":	0.5,
+											"WarpLacunarity":	2.0,
+											"WarpOctaves":	1,
+											"WarpFactor":	30,
+											"Seed":	"A",
+											"Inputs":	[{
+													"$NodeId":	"Distance.Density-df242b4d-f705-46c1-a96d-474c762af268",
+													"Type":	"Distance",
+													"Skip":	false,
+													"Curve":	{
+														"$NodeId":	"Manual.Curve-c8ce0ffe-6768-4295-9062-e4fb19ab1143",
+														"Type":	"Manual",
+														"Points":	[{
+																"$NodeId":	"CurvePoint.Curve-f5902a1d-b589-4fbd-9653-1018d7cffc2a",
+																"In":	2500.0,
+																"Out":	1.0
+															}, {
+																"$NodeId":	"CurvePoint.Curve-d87ba51f-2e39-4fdc-9420-c11b32d5ddde",
+																"In":	2501.0,
+																"Out":	-1.0
+															}]
+													}
+												}]
 										}]
 								}]
 						}, {
@@ -508,25 +519,25 @@
 			},
 			"Distance.Density-df242b4d-f705-46c1-a96d-474c762af268":	{
 				"$Position":	{
-					"$x":	-8258,
+					"$x":	-7516,
 					"$y":	-6687
 				}
 			},
 			"Manual.Curve-c8ce0ffe-6768-4295-9062-e4fb19ab1143":	{
 				"$Position":	{
-					"$x":	-7623,
+					"$x":	-6881,
 					"$y":	-6687
 				}
 			},
 			"CurvePoint.Curve-f5902a1d-b589-4fbd-9653-1018d7cffc2a":	{
 				"$Position":	{
-					"$x":	-6651,
+					"$x":	-5909,
 					"$y":	-6687
 				}
 			},
 			"CurvePoint.Curve-d87ba51f-2e39-4fdc-9420-c11b32d5ddde":	{
 				"$Position":	{
-					"$x":	-6651,
+					"$x":	-5909,
 					"$y":	-6554
 				}
 			},
@@ -534,6 +545,12 @@
 				"$Position":	{
 					"$x":	-9496,
 					"$y":	-6411
+				}
+			},
+			"FastGradientWarp.Density-5e482dac-daef-4232-be75-d5823056d8a9":	{
+				"$Position":	{
+					"$x":	-8230,
+					"$y":	-6686
 				}
 			}
 		},
@@ -553,7 +570,7 @@
 					"$x":	-10235.3125,
 					"$y":	-6787.25
 				},
-				"$width":	4010.625,
+				"$width":	4734.875,
 				"$height":	722.375,
 				"$name":	"WorldEdge"
 			}, {

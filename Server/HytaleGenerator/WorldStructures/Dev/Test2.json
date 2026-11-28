@@ -1,7 +1,7 @@
 {
   "Type": "NoiseRange",
   "Biomes": [],
-  "DefaultBiome": "WinterLand_IntoVoid",
+  "DefaultBiome": "Olegro_Waterfalls",
   "DefaultTransitionDistance": 32,
   "MaxBiomeEdgeDistance": 32,
   "Density": {

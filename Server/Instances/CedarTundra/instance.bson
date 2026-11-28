@@ -4,10 +4,9 @@
     "$binary": "dV3BrdXrQKeWePBpTXaQcQ==",
     "$type": "04"
   },
-  "Seed": 1794342232322,
   "WorldGen": {
     "Type": "HytaleGenerator",
-    "WorldStructure": "Tundra"
+    "WorldStructure": "CedarTundra"
   },
   "WorldMap": {
     "Type": "WorldGen"
