@@ -5494,7 +5494,7 @@
 													"Skip":	false,
 													"Material":	{
 														"$NodeId":	"Material-91afa4b5-c8e4-4af9-822c-d2df15f86af5",
-														"Solid":	"Gingerbread_Stone2",
+														"Solid":	"Rock_Choc",
 														"Fluid":	"",
 														"SolidBottomUp":	false
 													}
@@ -5912,6 +5912,112 @@
 		}
 	},
 	"Props":	[{
+			"$NodeId":	"Runtime-afbbe1a6-1aee-41aa-a749-d1cbf6a000a7",
+			"Skip":	false,
+			"Runtime":	0,
+			"ContextPrecision":	"Prop",
+			"PropDistribution":	{
+				"$NodeId":	"Constant.PropDistribution-9a561125-8e4c-4aa5-b6ed-ac898ef449d5",
+				"Type":	"Constant",
+				"Skip":	false,
+				"Positions":	{
+					"$NodeId":	"Scaler.Positions-3cc6ee66-3750-4ef7-a31d-0bcdf0dc32d8",
+					"Type":	"Scaler",
+					"Skip":	false,
+					"Scale":	{
+						"$NodeId":	"Decimal.Vector3d-cfb1e5dc-e5b6-45ea-bcdf-de3b5bc74de6",
+						"X":	0.7,
+						"Y":	0.7,
+						"Z":	0.7
+					},
+					"Positions":	{
+						"$NodeId":	"Imported.Positions-a5843143-d730-4b14-90c2-1fb5a8c6530e",
+						"Type":	"Imported",
+						"Name":	"encounters",
+						"Skip":	false
+					}
+				},
+				"Prop":	{
+					"$NodeId":	"Locator.Prop-0b15a3ff-f459-46b7-817d-623ab3e39948",
+					"Type":	"Locator",
+					"Skip":	false,
+					"PlacementCap":	1,
+					"Prop":	{
+						"$NodeId":	"Prefab.Prop-55b198d0-ed56-43db-acd3-ee45311a356e",
+						"Type":	"Prefab",
+						"Skip":	false,
+						"WeightedPrefabPaths":	[{
+								"$NodeId":	"WeightedPath.Prefab.Prop-c5a53f00-7d1e-4756-a918-68f55414d2c2",
+								"Path":	"breach_encounter/Small",
+								"Weight":	15.0
+							}, {
+								"$NodeId":	"WeightedPath.Prefab.Prop-fa6aff2a-1818-4bb2-b5ee-2253f644d452",
+								"Path":	"breach_encounter/Large",
+								"Weight":	2.0
+							}, {
+								"$NodeId":	"WeightedPath.Prefab.Prop-3d491167-bcdb-4328-84e1-174d5cd193a2",
+								"Path":	"Gingerbread_House",
+								"Weight":	15.0
+							}],
+						"LegacyPath":	false,
+						"LoadEntities":	true,
+						"MoldingDirection":	"NONE",
+						"MoldingChildren":	false
+					},
+					"Pattern":	{
+						"$NodeId":	"Floor.Pattern-4f09bfc3-858f-498f-a55f-a0f9b8427268",
+						"Type":	"Floor",
+						"Skip":	false,
+						"Origin":	{
+							"$NodeId":	"BlockType.Pattern-465ed734-da91-4247-a663-467b06b79f5d",
+							"Type":	"BlockType",
+							"Skip":	false,
+							"Material":	{
+								"$NodeId":	"Material-18ad59ff-40ff-4084-b8e8-245033be10ed",
+								"Solid":	"Empty",
+								"Fluid":	"",
+								"SolidBottomUp":	false
+							}
+						},
+						"Floor":	{
+							"$NodeId":	"BlockSet.Pattern-1c5cf92f-eff0-434e-a0a8-80432fe0605a",
+							"Type":	"BlockSet",
+							"Skip":	false,
+							"BlockSet":	{
+								"$NodeId":	"BlockSet.BlockMask-429425c6-fda4-43c8-be68-ad94aaf84249",
+								"Inclusive":	true,
+								"Materials":	[{
+										"$NodeId":	"Material-d7ebfece-b94c-435a-a11c-839ed62c1498",
+										"Solid":	"Soil_Snow",
+										"SolidBottomUp":	false
+									}, {
+										"$NodeId":	"Material-70760c24-f79e-450c-ba34-ccbcb50ac56f",
+										"Solid":	"Soil_Grass_Wet",
+										"SolidBottomUp":	false
+									}]
+							}
+						}
+					},
+					"Scanner":	{
+						"$NodeId":	"Linear.Scanner-1195b0e7-1b32-4714-bebc-c6f6afb802d7",
+						"Type":	"Linear",
+						"Skip":	false,
+						"Axis":	"Y",
+						"AscendingOrder":	false,
+						"Scanner":	{
+							"$NodeId":	"Origin.Scanner-35c442a3-eff1-4407-a6d2-fbb42c3db971",
+							"Type":	"Origin",
+							"Skip":	false
+						},
+						"Range":	{
+							"$NodeId":	"Integer.Range-aa79a260-3ef9-4210-a2d9-a007213214bc",
+							"MinInclusive":	15,
+							"MaxExclusive":	180
+						}
+					}
+				}
+			}
+		}, {
 			"$NodeId":	"Runtime-072a2673-7615-4cbb-9e68-24be734809b4",
 			"Skip":	false,
 			"Runtime":	0,
@@ -7119,7 +7225,7 @@
 										"Skip":	false,
 										"Material":	{
 											"$NodeId":	"Material-4291c217-6998-47f5-913d-dd0e54aad6d3",
-											"Solid":	"Gingerbread_Stone2",
+											"Solid":	"Rock_Choc",
 											"Fluid":	"",
 											"SolidBottomUp":	false
 										}
@@ -7197,7 +7303,7 @@
 		"$Nodes":	{
 			"Biome-12f2c4cf-0904-4c76-8ee4-2beacbf29e4e":	{
 				"$Position":	{
-					"$x":	-700,
+					"$x":	-686,
 					"$y":	74586
 				},
 				"$Title":	"[ROOT] Biome"
@@ -13940,6 +14046,126 @@
 					"$y":	93617
 				}
 			},
+			"Runtime-afbbe1a6-1aee-41aa-a749-d1cbf6a000a7":	{
+				"$Position":	{
+					"$x":	-11605,
+					"$y":	68152
+				}
+			},
+			"Constant.PropDistribution-9a561125-8e4c-4aa5-b6ed-ac898ef449d5":	{
+				"$Position":	{
+					"$x":	-10885,
+					"$y":	68191
+				}
+			},
+			"Scaler.Positions-3cc6ee66-3750-4ef7-a31d-0bcdf0dc32d8":	{
+				"$Position":	{
+					"$x":	-10253,
+					"$y":	67948
+				}
+			},
+			"Decimal.Vector3d-cfb1e5dc-e5b6-45ea-bcdf-de3b5bc74de6":	{
+				"$Position":	{
+					"$x":	-9420,
+					"$y":	68083
+				}
+			},
+			"Imported.Positions-a5843143-d730-4b14-90c2-1fb5a8c6530e":	{
+				"$Position":	{
+					"$x":	-9420,
+					"$y":	67881
+				}
+			},
+			"Locator.Prop-0b15a3ff-f459-46b7-817d-623ab3e39948":	{
+				"$Position":	{
+					"$x":	-9942,
+					"$y":	68599
+				}
+			},
+			"Prefab.Prop-55b198d0-ed56-43db-acd3-ee45311a356e":	{
+				"$Position":	{
+					"$x":	-7957,
+					"$y":	68045
+				}
+			},
+			"WeightedPath.Prefab.Prop-c5a53f00-7d1e-4756-a918-68f55414d2c2":	{
+				"$Position":	{
+					"$x":	-7177,
+					"$y":	68045
+				}
+			},
+			"WeightedPath.Prefab.Prop-fa6aff2a-1818-4bb2-b5ee-2253f644d452":	{
+				"$Position":	{
+					"$x":	-7177,
+					"$y":	68203
+				}
+			},
+			"WeightedPath.Prefab.Prop-3d491167-bcdb-4328-84e1-174d5cd193a2":	{
+				"$Position":	{
+					"$x":	-7177,
+					"$y":	68361
+				}
+			},
+			"Floor.Pattern-4f09bfc3-858f-498f-a55f-a0f9b8427268":	{
+				"$Position":	{
+					"$x":	-9165,
+					"$y":	68852
+				}
+			},
+			"BlockType.Pattern-465ed734-da91-4247-a663-467b06b79f5d":	{
+				"$Position":	{
+					"$x":	-8553,
+					"$y":	68787
+				}
+			},
+			"Material-18ad59ff-40ff-4084-b8e8-245033be10ed":	{
+				"$Position":	{
+					"$x":	-7957,
+					"$y":	68788
+				}
+			},
+			"BlockSet.Pattern-1c5cf92f-eff0-434e-a0a8-80432fe0605a":	{
+				"$Position":	{
+					"$x":	-8553,
+					"$y":	68919
+				}
+			},
+			"BlockSet.BlockMask-429425c6-fda4-43c8-be68-ad94aaf84249":	{
+				"$Position":	{
+					"$x":	-7952,
+					"$y":	68921
+				}
+			},
+			"Material-d7ebfece-b94c-435a-a11c-839ed62c1498":	{
+				"$Position":	{
+					"$x":	-7497,
+					"$y":	68921
+				}
+			},
+			"Material-70760c24-f79e-450c-ba34-ccbcb50ac56f":	{
+				"$Position":	{
+					"$x":	-7497,
+					"$y":	69054
+				}
+			},
+			"Linear.Scanner-1195b0e7-1b32-4714-bebc-c6f6afb802d7":	{
+				"$Position":	{
+					"$x":	-9059,
+					"$y":	69456
+				}
+			},
+			"Origin.Scanner-35c442a3-eff1-4407-a6d2-fbb42c3db971":	{
+				"$Position":	{
+					"$x":	-8442,
+					"$y":	69331
+				}
+			},
+			"Integer.Range-aa79a260-3ef9-4210-a2d9-a007213214bc":	{
+				"$Position":	{
+					"$x":	-8442,
+					"$y":	69500
+				}
+			},
 			"Runtime-072a2673-7615-4cbb-9e68-24be734809b4":	{
 				"$Position":	{
 					"$x":	-12093,
@@ -18570,6 +18796,14 @@
 				"$width":	2521.625,
 				"$height":	1762.1875,
 				"$name":	"Biome Edge Mix - added by Stray"
+			}, {
+				"$Position":	{
+					"$x":	-11700,
+					"$y":	67800
+				},
+				"$width":	5551.375,
+				"$height":	2069.3125,
+				"$name":	"Encounters"
 			}],
 		"$Comments":	[{
 				"$Position":	{

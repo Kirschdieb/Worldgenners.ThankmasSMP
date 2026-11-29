@@ -312,9 +312,9 @@
 																				"Skip":	false,
 																				"Scale":	{
 																					"$NodeId":	"Decimal.Vector3d-938b5773-8680-4475-8afa-2c9efb72afb5",
-																					"X":	64.0,
-																					"Y":	64.0,
-																					"Z":	64.0
+																					"X":	48.0,
+																					"Y":	48.0,
+																					"Z":	48.0
 																				},
 																				"Positions":	{
 																					"$NodeId":	"TriangularGrid2d.Positions-ac49f137-1b08-4be2-ad2c-4854a237d5ff",
@@ -1598,7 +1598,7 @@
 						"$NodeId":	"Jitter2d.Positions-1bbc7270-e956-4e9d-a5b7-ed0820032349",
 						"Type":	"Jitter2d",
 						"Skip":	false,
-						"Magnitude":	0.5,
+						"Magnitude":	5.0,
 						"Seed":	"2",
 						"Positions":	{
 							"$NodeId":	"Scaler.Positions-9d8c4459-38f8-459b-9859-75de96a7264a",
