@@ -4623,7 +4623,7 @@
 											"$NodeId":	"Block.Manual.Prop-1f67cb08-c452-4cca-912e-0f392e9b8c35",
 											"Material":	{
 												"$NodeId":	"Material-40db727e-d5d4-4338-abe0-9146fbecc936",
-												"Solid":	"Rock_Ice",
+												"Solid":	"Rock_Ice_Fast",
 												"SolidBottomUp":	false
 											},
 											"Position":	{

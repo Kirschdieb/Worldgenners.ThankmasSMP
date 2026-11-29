@@ -2163,7 +2163,7 @@
 											"$NodeId":	"Block.Manual.Prop-4e098700-ec20-4deb-bd15-457981c95695",
 											"Material":	{
 												"$NodeId":	"Material-a7b37869-9d54-46d5-8241-52e0073ade99",
-												"Solid":	"Rock_Ice",
+												"Solid":	"Rock_Ice_Fast",
 												"SolidBottomUp":	false
 											},
 											"Position":	{
@@ -14477,10 +14477,10 @@
 			}, {
 				"$Position":	{
 					"$x":	-8705.3125,
-					"$y":	21147
+					"$y":	21920.5
 				},
-				"$width":	7257.8125,
-				"$height":	2679,
+				"$width":	4506,
+				"$height":	1480.625,
 				"$name":	"Spawn"
 			}, {
 				"$Position":	{
