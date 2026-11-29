@@ -2390,6 +2390,24 @@
 							}]
 					}
 				}, {
+					"$NodeId":	"SimpleHorizontal.MaterialProvider-589623f2-f3d8-410e-a5de-09753c666b95",
+					"Type":	"SimpleHorizontal",
+					"Skip":	false,
+					"TopY":	1,
+					"TopBaseHeight":	"Bedrock",
+					"BottomY":	0,
+					"BottomBaseHeight":	"Bedrock",
+					"Material":	{
+						"$NodeId":	"Constant.MaterialProvider-aa06b6dd-7669-4344-81ae-86192ee3c48a",
+						"Type":	"Constant",
+						"Skip":	false,
+						"Material":	{
+							"$NodeId":	"Material-410e388d-5a54-4b08-b067-99234792191f",
+							"Solid":	"Rock_Bedrock",
+							"SolidBottomUp":	false
+						}
+					}
+				}, {
 					"$NodeId":	"Constant.MaterialProvider-3daef800-13d5-4839-a8b7-7a7910d31e8c",
 					"Type":	"Constant",
 					"Skip":	false,
@@ -4364,50 +4382,50 @@
 			},
 			"Constant.MaterialProvider-3daef800-13d5-4839-a8b7-7a7910d31e8c":	{
 				"$Position":	{
-					"$x":	1066,
-					"$y":	10912
+					"$x":	1281,
+					"$y":	11223
 				}
 			},
 			"Material-fc628674-9869-46c2-84cd-e63a7b5a5ad4":	{
 				"$Position":	{
-					"$x":	1709,
-					"$y":	10904
+					"$x":	1924,
+					"$y":	11215
 				}
 			},
 			"Queue.MaterialProvider-6cd159d9-ed92-4e66-be42-9e38dac24d75":	{
 				"$Position":	{
-					"$x":	654,
-					"$y":	11256
+					"$x":	869,
+					"$y":	11567
 				}
 			},
 			"SimpleHorizontal.MaterialProvider-6ed4e856-130b-4ede-b57d-57530dd456b9":	{
 				"$Position":	{
-					"$x":	1465,
-					"$y":	11256
+					"$x":	1680,
+					"$y":	11567
 				}
 			},
 			"Constant.MaterialProvider-a9f50d50-a223-4cd5-9162-5c4c336b4eb0":	{
 				"$Position":	{
-					"$x":	2091,
-					"$y":	11229
+					"$x":	2306,
+					"$y":	11540
 				}
 			},
 			"Material-de9cdd1b-649c-4926-a8fa-56d5275e7e43":	{
 				"$Position":	{
-					"$x":	2715,
-					"$y":	11256
+					"$x":	2930,
+					"$y":	11567
 				}
 			},
 			"Constant.MaterialProvider-a996b587-8dbe-4a17-aa0d-3e120ec77bf1":	{
 				"$Position":	{
-					"$x":	1448,
-					"$y":	11666
+					"$x":	1663,
+					"$y":	11977
 				}
 			},
 			"Material-af09d385-8de2-4f9c-8cfe-adc33a60a82a":	{
 				"$Position":	{
-					"$x":	2091,
-					"$y":	11671
+					"$x":	2306,
+					"$y":	11982
 				}
 			},
 			"Runtime-c5800724-0064-463f-9458-55f3d7492e01":	{
@@ -7814,6 +7832,24 @@
 				"$Position":	{
 					"$x":	2005,
 					"$y":	713
+				}
+			},
+			"SimpleHorizontal.MaterialProvider-589623f2-f3d8-410e-a5de-09753c666b95":	{
+				"$Position":	{
+					"$x":	1294,
+					"$y":	10807
+				}
+			},
+			"Constant.MaterialProvider-aa06b6dd-7669-4344-81ae-86192ee3c48a":	{
+				"$Position":	{
+					"$x":	1924,
+					"$y":	10807
+				}
+			},
+			"Material-410e388d-5a54-4b08-b067-99234792191f":	{
+				"$Position":	{
+					"$x":	2555,
+					"$y":	10807
 				}
 			}
 		},
