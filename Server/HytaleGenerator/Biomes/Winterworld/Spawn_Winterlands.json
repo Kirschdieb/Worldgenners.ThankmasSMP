@@ -5914,7 +5914,7 @@
 							"$NodeId":	"Imported.Density-472bd3f0-04ba-4346-a906-0a6ecbb10eaf",
 							"Type":	"Imported",
 							"Skip":	false,
-							"Name":	"Winter_Mountains_Tint"
+							"Name":	"Spawn_Tint"
 						}]
 				}, {
 					"$NodeId":	"CurveMapper.Density-7d18df8d-a34f-47cd-875c-27e6904051cd",
@@ -5991,7 +5991,7 @@
 		"Density":	{
 			"$NodeId":	"Sum.Density-c29279c9-5390-4f92-bad9-94ef28778bf4",
 			"Type":	"Sum",
-			"ExportAs":	"Winter_Mountains_Tint",
+			"ExportAs":	"Spawn_Tint",
 			"Skip":	false,
 			"Inputs":	[{
 					"$NodeId":	"Normalizer.Density-6db28801-9c99-4438-9a5a-1a6a5bac0b67",
