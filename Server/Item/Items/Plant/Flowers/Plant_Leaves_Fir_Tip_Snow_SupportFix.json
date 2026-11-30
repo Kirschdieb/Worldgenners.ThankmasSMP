@@ -32,12 +32,6 @@
     },
     "RandomRotation": "None",
     "VariantRotation": "NESW",
-    "Gathering": {
-      "Soft": {
-        "DropList": "Plant_Flower_White_Harvest"
-      },
-      "Harvest": {}
-    },
     "Support": {
       "Down": [
         {
@@ -52,7 +46,12 @@
     "BlockParticleSetId": "Flower",
     "BlockSoundSetId": "Plant",
     "PhysicalMaterialId": "Foliage",
-    "TextureComputedColor": "#919C6E"
+    "TextureComputedColor": "#919C6E",
+    "Gathering": {
+      "Soft": {
+        "DropList": "Empty"
+      }
+    }
   },
   "PlayerAnimationsId": "Item",
   "IconProperties": {

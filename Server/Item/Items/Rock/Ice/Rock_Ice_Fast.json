@@ -29,7 +29,7 @@
     "BlockSoundSetId": "Ice",
     "PhysicalMaterialId": "Ice",
     "MovementSettings": {
-      "HorizontalSpeedMultiplier": 3,
+      "HorizontalSpeedMultiplier": 2,
       "Drag": 0.99,
       "Friction": 0.025,
       "JumpForceMultiplier": 1

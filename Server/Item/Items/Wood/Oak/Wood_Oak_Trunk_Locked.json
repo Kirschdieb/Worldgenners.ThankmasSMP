@@ -46,9 +46,19 @@
     "ParticleColor": "#633625",
     "BlockSoundSetId": "Wood",
     "PhysicalMaterialId": "Wood",
+    "MaxSupportDistance": 5,
     "Support": {
-      "All": [
+      "Down": [
         {
+          "AllowSupportPropagation": false,
+          "FaceType": "Full",
+          "Rotate": false
+        }
+      ],
+      "Horizontal": [
+        {
+          "TagId": "Type=Trunk",
+          "Rotate": false,
           "Support": "Ignored"
         }
       ]

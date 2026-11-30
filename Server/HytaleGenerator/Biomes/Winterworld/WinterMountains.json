@@ -2077,14 +2077,14 @@
 																																											"Skip":	false,
 																																											"Lacunarity":	2.0,
 																																											"Persistence":	0.5,
-																																											"Octaves":	2,
+																																											"Octaves":	3,
 																																											"Scale":	150.0,
 																																											"Seed":	"A"
 																																										}, {
 																																											"$NodeId":	"Constant.Density-53b1f4ed-3e22-4d0e-9613-d3edba7f600d",
 																																											"Type":	"Constant",
 																																											"Skip":	false,
-																																											"Value":	0.15
+																																											"Value":	0.1
 																																										}]
 																																								}, {
 																																									"$NodeId":	"Multiplier.Density-b86e6bd4-0d24-490d-83dc-8968ae34ff99",
@@ -2103,7 +2103,7 @@
 																																											"$NodeId":	"Constant.Density-a5e1012f-c752-4df2-8e20-4114800bd6f2",
 																																											"Type":	"Constant",
 																																											"Skip":	false,
-																																											"Value":	0.05
+																																											"Value":	0.1
 																																										}]
 																																								}]
 																																						}]
@@ -3379,22 +3379,64 @@
 					"Skip":	false,
 					"TopY":	0,
 					"TopBaseHeight":	"Base",
-					"BottomY":	-40,
+					"BottomY":	-15,
 					"BottomBaseHeight":	"Base",
 					"Material":	{
 						"$NodeId":	"FieldFunction.MaterialProvider-917a27bf-f380-47a0-a9fc-d3955541f46e",
 						"Type":	"FieldFunction",
 						"Skip":	false,
 						"FieldFunction":	{
-							"$NodeId":	"Imported.Density-f5adb191-22d2-4024-a19b-c458dd51ae35",
-							"Type":	"Imported",
+							"$NodeId":	"Sum.Density-1b257a1d-0906-4430-afc6-4eb185c2442a",
+							"Type":	"Sum",
 							"Skip":	false,
-							"Name":	"Main_World_Density_With_Spikes"
+							"Inputs":	[{
+									"$NodeId":	"Imported.Density-f196b26b-7048-4514-b466-733b0b8f5759",
+									"Type":	"Imported",
+									"Skip":	false,
+									"Name":	"Main_World_Density"
+								}, {
+									"$NodeId":	"CurveMapper.Density-96721328-689f-427f-a5b0-22c83ebe0b91",
+									"Type":	"CurveMapper",
+									"ExportAs":	"",
+									"Skip":	false,
+									"Curve":	{
+										"$NodeId":	"Manual.Curve-26e6e2b2-53ff-4429-9331-8d36396af886",
+										"Type":	"Manual",
+										"Points":	[{
+												"$NodeId":	"CurvePoint.Curve-70006f29-e971-4bff-b9a2-556b21c05ac7",
+												"In":	-14,
+												"Out":	1.0
+											}, {
+												"$NodeId":	"CurvePoint.Curve-ba744c80-5cd9-4acb-aaa1-fd4f8a243a8b",
+												"In":	-12.0,
+												"Out":	0.55
+											}, {
+												"$NodeId":	"CurvePoint.Curve-78d57193-df3e-4c4a-aaac-9acc44a468d4",
+												"In":	-9.2,
+												"Out":	0.5
+											}, {
+												"$NodeId":	"CurvePoint.Curve-b123281d-6f24-43a6-81f5-a8b1dd06f70b",
+												"In":	0,
+												"Out":	0.43
+											}, {
+												"$NodeId":	"CurvePoint.Curve-7a34e1d4-79cb-45a7-86d0-933573998977",
+												"In":	100.0,
+												"Out":	0.3
+											}]
+									},
+									"Inputs":	[{
+											"$NodeId":	"BaseHeight.Density-5acd491d-2cc5-4bab-bdf5-1c25dd03cf54",
+											"Type":	"BaseHeight",
+											"Skip":	false,
+											"BaseHeightName":	"Base",
+											"Distance":	true
+										}]
+								}]
 						},
 						"Delimiters":	[{
 								"$NodeId":	"Delimiter.FieldFunction.MaterialProvider-19aa388d-d99a-4b82-b05c-63a52c78a659",
 								"From":	-1.0,
-								"To":	0.1,
+								"To":	0.001,
 								"Material":	{
 									"$NodeId":	"Constant.MaterialProvider-0767c40f-052d-4976-941d-07685c0184c0",
 									"$Comment":	"REQUIRED",
@@ -3642,7 +3684,7 @@
 													"Skip":	false,
 													"Material":	{
 														"$NodeId":	"Material-4ef5c5e2-55ba-4bc6-9de8-52f898917f0f",
-														"Solid":	"Rock_Stone",
+														"Solid":	"Rock_Basalt",
 														"SolidBottomUp":	false
 													}
 												}
@@ -3656,7 +3698,7 @@
 													"Skip":	false,
 													"Material":	{
 														"$NodeId":	"Material-39d46306-0598-4f21-b98e-073f43d9d28e",
-														"Solid":	"Ore_Gold_Stone",
+														"Solid":	"Ore_Gold_Basalt",
 														"SolidBottomUp":	false
 													}
 												}
@@ -3872,7 +3914,7 @@
 													"Skip":	false,
 													"Material":	{
 														"$NodeId":	"Material-fbdd3c29-cdbd-4dd8-9fe3-df879bbc506b",
-														"Solid":	"Ore_Mithril_Stone",
+														"Solid":	"Ore_Mithril_Basalt",
 														"SolidBottomUp":	false
 													}
 												}
@@ -5424,6 +5466,137 @@
 							"$NodeId":	"Integer.Range-3717bfbc-9f3e-462b-b40b-7f5b9187ad6e",
 							"MinInclusive":	100,
 							"MaxExclusive":	210
+						}
+					}
+				}
+			}
+		}, {
+			"$NodeId":	"Runtime-8dda9d4f-0fff-4f80-8bcf-3d5054520ae1",
+			"Skip":	false,
+			"Runtime":	1,
+			"ContextPrecision":	"Prop",
+			"PropDistribution":	{
+				"$NodeId":	"Constant.PropDistribution-ca3f5dd9-ac69-4586-affd-6e6ecc537b25",
+				"Type":	"Constant",
+				"Skip":	false,
+				"Positions":	{
+					"$NodeId":	"FieldFunction.Positions-7802f1df-0f7b-403c-b4f6-a6e85d7e23bf",
+					"Type":	"FieldFunction",
+					"Skip":	false,
+					"FieldFunction":	{
+						"$NodeId":	"Imported.Density-b5eaaa56-d656-40f9-b860-00829ad9410e",
+						"Type":	"Imported",
+						"Skip":	false,
+						"Name":	"Snow_White"
+					},
+					"Delimiters":	[{
+							"$NodeId":	"Delimiter.Positions-0d76101a-8d8e-43bb-8767-1fa149d8f0d3",
+							"Min":	-1.0,
+							"Max":	0
+						}],
+					"Positions":	{
+						"$NodeId":	"FieldFunction.Positions-ce18be8a-738f-4f9f-9191-1f66d7bdd1b7",
+						"Type":	"FieldFunction",
+						"Skip":	false,
+						"FieldFunction":	{
+							"$NodeId":	"Imported.Density-01d1ca3c-ad54-452d-880b-cb3251e630ec",
+							"Type":	"Imported",
+							"Skip":	false,
+							"Name":	"Main_World_Density"
+						},
+						"Delimiters":	[{
+								"$NodeId":	"Delimiter.Positions-8cc1488e-8626-490c-9a7d-91ae311f2bc1",
+								"Min":	-1.0,
+								"Max":	-0.5
+							}],
+						"Positions":	{
+							"$NodeId":	"Scaler.Positions-f1a89ee4-ea1b-4373-bec1-ff00bfc12229",
+							"Type":	"Scaler",
+							"Skip":	false,
+							"Scale":	{
+								"$NodeId":	"Decimal.Vector3d-358da5bf-e55e-4f11-8a5b-f2dc770c6a02",
+								"X":	300.0,
+								"Y":	300.0,
+								"Z":	300.0
+							},
+							"Positions":	{
+								"$NodeId":	"Jitter2d.Positions-b60cbab0-ff95-4743-b3c0-4f60eb623076",
+								"Type":	"Jitter2d",
+								"Skip":	false,
+								"Magnitude":	0.3,
+								"Positions":	{
+									"$NodeId":	"TriangularGrid2d.Positions-75f8903e-c02c-4bb9-a2d2-e86f191534a9",
+									"Type":	"TriangularGrid2d",
+									"Skip":	false
+								}
+							}
+						}
+					}
+				},
+				"Prop":	{
+					"$NodeId":	"Locator.Prop-eb36a140-cc91-40eb-9875-235059ca5908",
+					"Type":	"Locator",
+					"Skip":	false,
+					"PlacementCap":	1,
+					"Prop":	{
+						"$NodeId":	"RandomRotator.Prop-aa201b7e-297a-47ab-8649-653447206f46",
+						"Type":	"RandomRotator",
+						"Skip":	false,
+						"HorizontalRotations":	true,
+						"Prop":	{
+							"$NodeId":	"Prefab.Prop-a08255c1-fcb8-4ad8-b7fd-e6c1e8146dcb",
+							"Type":	"Prefab",
+							"Skip":	false,
+							"WeightedPrefabPaths":	[{
+									"$NodeId":	"WeightedPath.Prefab.Prop-3d7f66f8-1769-496d-8bd3-89642718c4ae",
+									"Path":	"Ships/Small",
+									"Weight":	1
+								}],
+							"LegacyPath":	false,
+							"LoadEntities":	true,
+							"MoldingDirection":	"NONE",
+							"MoldingChildren":	false
+						},
+						"Rotations":	[]
+					},
+					"Pattern":	{
+						"$NodeId":	"Floor.Pattern-d6712469-5921-4556-825b-4381f62d95ab",
+						"Type":	"Floor",
+						"Skip":	false,
+						"Origin":	{
+							"$NodeId":	"BlockType.Pattern-5a669701-ebc6-4ed8-a007-80b664f34759",
+							"Type":	"BlockType",
+							"Skip":	false,
+							"Material":	{
+								"$NodeId":	"Material-cf520ff8-945a-4392-8652-30205728f121",
+								"SolidBottomUp":	false
+							}
+						},
+						"Floor":	{
+							"$NodeId":	"BlockSet.Pattern-90c0e784-7b79-4661-8588-66b19cb2c922",
+							"Type":	"BlockSet",
+							"Skip":	false,
+							"BlockSet":	{
+								"$NodeId":	"BlockSet.BlockMask-6decb2d2-99bb-4b1c-b8e3-3d8b1c5364bc",
+								"Inclusive":	true,
+								"Materials":	[{
+										"$NodeId":	"Material-88206752-1a00-4015-8b9e-8a2ee0e3667e",
+										"Solid":	"Rock_Ice_Fast",
+										"SolidBottomUp":	false
+									}]
+							}
+						}
+					},
+					"Scanner":	{
+						"$NodeId":	"Linear.Scanner-a25bf815-33fd-41b2-8eed-5900aca1964e",
+						"Type":	"Linear",
+						"Skip":	false,
+						"Axis":	"Y",
+						"AscendingOrder":	false,
+						"Range":	{
+							"$NodeId":	"Integer.Range-d8a73d0b-2858-439e-abca-95277ac8857b",
+							"MinInclusive":	99,
+							"MaxExclusive":	101
 						}
 					}
 				}
@@ -7416,6 +7589,14 @@
 							"Type":	"Prefab",
 							"Skip":	false,
 							"WeightedPrefabPaths":	[{
+									"$NodeId":	"WeightedPath.Prefab.Prop-109e5002-a605-47d9-85ca-26522f8f2e29",
+									"Path":	"Cave/Treasure_Rooms/Basalt",
+									"Weight":	0.03
+								}, {
+									"$NodeId":	"WeightedPath.Prefab.Prop-33929f0a-fbde-42a7-8525-56679bfa504e",
+									"Path":	"Cave/Crystal_Pits",
+									"Weight":	0.1
+								}, {
 									"$NodeId":	"WeightedPath.Prefab.Prop-d9483bc3-1d9c-4192-8e7e-6f06e65ef657",
 									"Path":	"Cave/Nodes/Rock_Shale_Thankmas/High",
 									"Weight":	0.4
@@ -11435,28 +11616,22 @@
 					"$y":	5931
 				}
 			},
-			"Imported.Density-f5adb191-22d2-4024-a19b-c458dd51ae35":	{
-				"$Position":	{
-					"$x":	7996,
-					"$y":	5798
-				}
-			},
 			"Delimiter.FieldFunction.MaterialProvider-19aa388d-d99a-4b82-b05c-63a52c78a659":	{
 				"$Position":	{
-					"$x":	7990,
-					"$y":	6042
+					"$x":	7993,
+					"$y":	6045
 				}
 			},
 			"Constant.MaterialProvider-0767c40f-052d-4976-941d-07685c0184c0":	{
 				"$Position":	{
-					"$x":	8436,
-					"$y":	6015
+					"$x":	8439,
+					"$y":	6018
 				}
 			},
 			"Material-27ab4c89-342c-4199-bd5d-05093c9820c4":	{
 				"$Position":	{
-					"$x":	9060,
-					"$y":	6042
+					"$x":	9077,
+					"$y":	6045
 				}
 			},
 			"SimpleHorizontal.MaterialProvider-621cfdb8-b283-49ed-97b1-98bd6131f43d":	{
@@ -17374,6 +17549,223 @@
 					"$x":	14033,
 					"$y":	31374
 				}
+			},
+			"Sum.Density-1b257a1d-0906-4430-afc6-4eb185c2442a":	{
+				"$Position":	{
+					"$x":	7993,
+					"$y":	5558
+				}
+			},
+			"Imported.Density-f196b26b-7048-4514-b466-733b0b8f5759":	{
+				"$Position":	{
+					"$x":	8667,
+					"$y":	5313
+				}
+			},
+			"CurveMapper.Density-96721328-689f-427f-a5b0-22c83ebe0b91":	{
+				"$Position":	{
+					"$x":	8699,
+					"$y":	5644
+				}
+			},
+			"Manual.Curve-26e6e2b2-53ff-4429-9331-8d36396af886":	{
+				"$Position":	{
+					"$x":	9363,
+					"$y":	5380
+				},
+				"$Title":	"Manua Curve"
+			},
+			"CurvePoint.Curve-70006f29-e971-4bff-b9a2-556b21c05ac7":	{
+				"$Position":	{
+					"$x":	10344,
+					"$y":	5380
+				}
+			},
+			"CurvePoint.Curve-ba744c80-5cd9-4acb-aaa1-fd4f8a243a8b":	{
+				"$Position":	{
+					"$x":	10344,
+					"$y":	5513
+				}
+			},
+			"CurvePoint.Curve-78d57193-df3e-4c4a-aaac-9acc44a468d4":	{
+				"$Position":	{
+					"$x":	10344,
+					"$y":	5646
+				}
+			},
+			"CurvePoint.Curve-b123281d-6f24-43a6-81f5-a8b1dd06f70b":	{
+				"$Position":	{
+					"$x":	10344,
+					"$y":	5779
+				}
+			},
+			"CurvePoint.Curve-7a34e1d4-79cb-45a7-86d0-933573998977":	{
+				"$Position":	{
+					"$x":	10344,
+					"$y":	5912
+				}
+			},
+			"BaseHeight.Density-5acd491d-2cc5-4bab-bdf5-1c25dd03cf54":	{
+				"$Position":	{
+					"$x":	9363,
+					"$y":	5153
+				}
+			},
+			"Runtime-8dda9d4f-0fff-4f80-8bcf-3d5054520ae1":	{
+				"$Position":	{
+					"$x":	-8536,
+					"$y":	20000
+				}
+			},
+			"Constant.PropDistribution-ca3f5dd9-ac69-4586-affd-6e6ecc537b25":	{
+				"$Position":	{
+					"$x":	-7801,
+					"$y":	20075
+				}
+			},
+			"Scaler.Positions-f1a89ee4-ea1b-4373-bec1-ff00bfc12229":	{
+				"$Position":	{
+					"$x":	-5009,
+					"$y":	19000
+				}
+			},
+			"Decimal.Vector3d-358da5bf-e55e-4f11-8a5b-f2dc770c6a02":	{
+				"$Position":	{
+					"$x":	-4312,
+					"$y":	19174
+				}
+			},
+			"Jitter2d.Positions-b60cbab0-ff95-4743-b3c0-4f60eb623076":	{
+				"$Position":	{
+					"$x":	-4312,
+					"$y":	18941
+				}
+			},
+			"TriangularGrid2d.Positions-75f8903e-c02c-4bb9-a2d2-e86f191534a9":	{
+				"$Position":	{
+					"$x":	-3562,
+					"$y":	18941
+				}
+			},
+			"Locator.Prop-eb36a140-cc91-40eb-9875-235059ca5908":	{
+				"$Position":	{
+					"$x":	-6881,
+					"$y":	20286
+				}
+			},
+			"RandomRotator.Prop-aa201b7e-297a-47ab-8649-653447206f46":	{
+				"$Position":	{
+					"$x":	-6181,
+					"$y":	19648
+				}
+			},
+			"Prefab.Prop-a08255c1-fcb8-4ad8-b7fd-e6c1e8146dcb":	{
+				"$Position":	{
+					"$x":	-5422,
+					"$y":	19648
+				}
+			},
+			"WeightedPath.Prefab.Prop-3d7f66f8-1769-496d-8bd3-89642718c4ae":	{
+				"$Position":	{
+					"$x":	-4575,
+					"$y":	19648
+				}
+			},
+			"Floor.Pattern-d6712469-5921-4556-825b-4381f62d95ab":	{
+				"$Position":	{
+					"$x":	-6081,
+					"$y":	20741
+				}
+			},
+			"BlockType.Pattern-5a669701-ebc6-4ed8-a007-80b664f34759":	{
+				"$Position":	{
+					"$x":	-5435,
+					"$y":	20676
+				}
+			},
+			"Material-cf520ff8-945a-4392-8652-30205728f121":	{
+				"$Position":	{
+					"$x":	-4819,
+					"$y":	20675
+				}
+			},
+			"BlockSet.Pattern-90c0e784-7b79-4661-8588-66b19cb2c922":	{
+				"$Position":	{
+					"$x":	-5440,
+					"$y":	20876
+				}
+			},
+			"BlockSet.BlockMask-6decb2d2-99bb-4b1c-b8e3-3d8b1c5364bc":	{
+				"$Position":	{
+					"$x":	-4819,
+					"$y":	20876
+				}
+			},
+			"Material-88206752-1a00-4015-8b9e-8a2ee0e3667e":	{
+				"$Position":	{
+					"$x":	-4345,
+					"$y":	20876
+				}
+			},
+			"Linear.Scanner-a25bf815-33fd-41b2-8eed-5900aca1964e":	{
+				"$Position":	{
+					"$x":	-6088,
+					"$y":	21098
+				}
+			},
+			"Integer.Range-d8a73d0b-2858-439e-abca-95277ac8857b":	{
+				"$Position":	{
+					"$x":	-5454,
+					"$y":	21136
+				}
+			},
+			"FieldFunction.Positions-ce18be8a-738f-4f9f-9191-1f66d7bdd1b7":	{
+				"$Position":	{
+					"$x":	-5722,
+					"$y":	19000
+				}
+			},
+			"Imported.Density-01d1ca3c-ad54-452d-880b-cb3251e630ec":	{
+				"$Position":	{
+					"$x":	-5009,
+					"$y":	19154
+				}
+			},
+			"Delimiter.Positions-8cc1488e-8626-490c-9a7d-91ae311f2bc1":	{
+				"$Position":	{
+					"$x":	-5009,
+					"$y":	19306
+				}
+			},
+			"FieldFunction.Positions-7802f1df-0f7b-403c-b4f6-a6e85d7e23bf":	{
+				"$Position":	{
+					"$x":	-6455,
+					"$y":	19000
+				}
+			},
+			"Imported.Density-b5eaaa56-d656-40f9-b860-00829ad9410e":	{
+				"$Position":	{
+					"$x":	-5723,
+					"$y":	19208
+				}
+			},
+			"Delimiter.Positions-0d76101a-8d8e-43bb-8767-1fa149d8f0d3":	{
+				"$Position":	{
+					"$x":	-5723,
+					"$y":	19374
+				}
+			},
+			"WeightedPath.Prefab.Prop-33929f0a-fbde-42a7-8525-56679bfa504e":	{
+				"$Position":	{
+					"$x":	-15726,
+					"$y":	36711
+				}
+			},
+			"WeightedPath.Prefab.Prop-109e5002-a605-47d9-85ca-26522f8f2e29":	{
+				"$Position":	{
+					"$x":	-15726,
+					"$y":	36578
+				}
 			}
 		},
 		"$FloatingNodes":	[{
@@ -17471,7 +17863,7 @@
 					"Skip":	false,
 					"Material":	{
 						"$NodeId":	"Material-39d9a295-bb5b-45dd-bbd1-479707c41139",
-						"Solid":	"",
+						"Solid":	"Rock_Basalt",
 						"SolidBottomUp":	false
 					}
 				}
@@ -17861,7 +18253,7 @@
 					"$y":	3589
 				},
 				"inputConnections":	["Biome-e24e5daf-dbc1-468c-aa4b-8175a5955181:PropsPin"],
-				"outputConnections":	["Runtime-febbef20-6b18-4278-abc8-3ceaa339c550:Output", "Runtime-62e473d2-e262-4d95-8967-006c689adb64:Output", "Runtime-5bdce241-d57c-4573-8ac1-cdddd402cc38:Output", "Runtime-6318795f-43f3-45d7-8cf0-07a92dc2c5f4:Output", "Runtime-7df42a71-b5aa-4a0b-9a1c-c804ffcdea3b:Output", "Runtime-a0c0bcac-b320-4466-a452-6874f80545fc:Output", "Runtime-f7a904ea-d63b-4cdb-a86c-9089a60f1f49:Output", "Runtime-d2fe5fe2-aa6d-4959-8f72-cd18d1c85730:Output", "Runtime-ec6d1c20-c399-46e3-a0f3-38ea3b512842:Output", "Runtime-aff50191-8e8c-47ed-bf2d-4798ddbdcc60:Output", "Runtime-cd3ee86b-1b7d-4e20-8abb-97bf3775c31f:Output", "Runtime-85d63958-e9d0-4b91-8a06-b6b525491fa5:Output", "Runtime-29472e0c-0b3a-4a9f-a35e-2ae2b9d87139:Output", "Runtime-b7c30580-a510-407e-ab78-b508da1067b9:Output", "Runtime-cd965a13-4c17-4cfb-91bf-1ea581b7f36f:Output", "Runtime-2620fb0a-ead1-45b1-89a1-b4da1f36c0b2:Output", "Runtime-d2eae6fe-92ca-4510-a297-b6970fcfc60e:Output", "Runtime-898ed1be-cd6a-403f-a260-62ec6f2ddfbd:Output", "Runtime-1e4a2f21-1c77-489d-a57a-25611da6963e:Output", "Runtime-20ec4cc3-b178-46b8-83f0-e4c689176641:Output", "Runtime-584f8f76-b1d5-4313-9af4-1540044ef634:Output", "Runtime-e3876311-5409-492e-a58e-9c0f050672ac:Output", "Runtime-14620311-9e02-43c9-a59a-b3133f6f730c:Output"],
+				"outputConnections":	["Runtime-febbef20-6b18-4278-abc8-3ceaa339c550:Output", "Runtime-62e473d2-e262-4d95-8967-006c689adb64:Output", "Runtime-5bdce241-d57c-4573-8ac1-cdddd402cc38:Output", "Runtime-6318795f-43f3-45d7-8cf0-07a92dc2c5f4:Output", "Runtime-7df42a71-b5aa-4a0b-9a1c-c804ffcdea3b:Output", "Runtime-a0c0bcac-b320-4466-a452-6874f80545fc:Output", "Runtime-f7a904ea-d63b-4cdb-a86c-9089a60f1f49:Output", "Runtime-d2fe5fe2-aa6d-4959-8f72-cd18d1c85730:Output", "Runtime-ec6d1c20-c399-46e3-a0f3-38ea3b512842:Output", "Runtime-8dda9d4f-0fff-4f80-8bcf-3d5054520ae1:Output", "Runtime-aff50191-8e8c-47ed-bf2d-4798ddbdcc60:Output", "Runtime-cd3ee86b-1b7d-4e20-8abb-97bf3775c31f:Output", "Runtime-85d63958-e9d0-4b91-8a06-b6b525491fa5:Output", "Runtime-29472e0c-0b3a-4a9f-a35e-2ae2b9d87139:Output", "Runtime-b7c30580-a510-407e-ab78-b508da1067b9:Output", "Runtime-cd965a13-4c17-4cfb-91bf-1ea581b7f36f:Output", "Runtime-2620fb0a-ead1-45b1-89a1-b4da1f36c0b2:Output", "Runtime-d2eae6fe-92ca-4510-a297-b6970fcfc60e:Output", "Runtime-898ed1be-cd6a-403f-a260-62ec6f2ddfbd:Output", "Runtime-1e4a2f21-1c77-489d-a57a-25611da6963e:Output", "Runtime-20ec4cc3-b178-46b8-83f0-e4c689176641:Output", "Runtime-584f8f76-b1d5-4313-9af4-1540044ef634:Output", "Runtime-e3876311-5409-492e-a58e-9c0f050672ac:Output", "Runtime-14620311-9e02-43c9-a59a-b3133f6f730c:Output"],
 				"sourceEndpoint":	"Biome-e24e5daf-dbc1-468c-aa4b-8175a5955181:PropsPin",
 				"targetEndpoint":	"Runtime-febbef20-6b18-4278-abc8-3ceaa339c550:Output"
 			}
@@ -18345,7 +18737,7 @@
 				},
 				"$width":	7257.8125,
 				"$height":	5245.0625,
-				"$name":	"Cave Prefabs"
+				"$name":	"Cave Cavern Prefabs"
 			}, {
 				"$Position":	{
 					"$x":	9345,
@@ -18362,6 +18754,30 @@
 				"$width":	690.3125,
 				"$height":	311.375,
 				"$name":	"Min in Caves"
+			}, {
+				"$Position":	{
+					"$x":	-8646.75,
+					"$y":	18869
+				},
+				"$width":	5644.6875,
+				"$height":	2505.4375,
+				"$name":	"Ships"
+			}, {
+				"$Position":	{
+					"$x":	13407.9375,
+					"$y":	-13432.25
+				},
+				"$width":	3280.5,
+				"$height":	1084.1875,
+				"$name":	"River"
+			}, {
+				"$Position":	{
+					"$x":	13403.625,
+					"$y":	-13992.5625
+				},
+				"$width":	3812.625,
+				"$height":	382.1875,
+				"$name":	"Lake"
 			}],
 		"$Comments":	[{
 				"$Position":	{
