@@ -10,6 +10,30 @@
   ],
   "SubCategory": "Trees",
   "Set": "Wood_Redwood",
+  "BlockType": {
+    "Textures": [
+      {
+        "Sides": "BlockTextures/Wood_Trunk_RedWood.png",
+        "UpDown": "BlockTextures/Wood_Trunk_RedWood_Top.png",
+        "Weight": 1
+      }
+    ],
+    "Gathering": {
+      "Breaking": {
+        "ItemId": "Wood_Redwood_Trunk",
+        "GatherType": "Woods"
+      }
+    },
+    "ParticleColor": "#6b3820",
+    "TextureComputedColor": "#6A341E",
+    "Support": {
+      "All": [
+        {
+          "Support": "Ignored"
+        }
+      ]
+    }
+  },
   "ResourceTypes": [
     {
       "Id": "Wood_Redwood"

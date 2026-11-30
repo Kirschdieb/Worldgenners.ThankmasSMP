@@ -15,7 +15,7 @@
     "Flags": {},
     "Gathering": {
       "Breaking": {
-        "DropList": "Rock_Ice",
+        "DropList": "Rock_Ice_Fast",
         "GatherType": "Rocks"
       }
     },
@@ -29,7 +29,7 @@
     "BlockSoundSetId": "Ice",
     "PhysicalMaterialId": "Ice",
     "MovementSettings": {
-      "HorizontalSpeedMultiplier": 4,
+      "HorizontalSpeedMultiplier": 3,
       "Drag": 0.99,
       "Friction": 0.025,
       "JumpForceMultiplier": 1
