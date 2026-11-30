@@ -11248,6 +11248,13 @@
     },
     {
       "x": -11,
+      "y": 8,
+      "z": -9,
+      "name": "Rubble_Basalt_Medium",
+      "support": 15
+    },
+    {
+      "x": -11,
       "y": 28,
       "z": -9,
       "name": "Plant_Leaves_Windwillow"
@@ -15049,6 +15056,13 @@
       "y": 7,
       "z": -11,
       "name": "Rock_Stone"
+    },
+    {
+      "x": -10,
+      "y": 8,
+      "z": -11,
+      "name": "Rubble_Stone",
+      "support": 15
     },
     {
       "x": -10,
@@ -19415,7 +19429,7 @@
       "x": -9,
       "y": 10,
       "z": -7,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -33144,7 +33158,7 @@
       "x": -6,
       "y": 9,
       "z": -11,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -33291,7 +33305,7 @@
       "x": -6,
       "y": 10,
       "z": -8,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -38141,7 +38155,7 @@
       "x": -5,
       "y": 9,
       "z": -11,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -38281,7 +38295,7 @@
       "x": -5,
       "y": 10,
       "z": -8,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -38397,7 +38411,7 @@
       "x": -5,
       "y": 10,
       "z": -6,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -43079,6 +43093,13 @@
     },
     {
       "x": -4,
+      "y": 7,
+      "z": -12,
+      "name": "Rubble_Stone",
+      "support": 15
+    },
+    {
+      "x": -4,
       "y": 4,
       "z": -11,
       "name": "Rock_Stone"
@@ -43291,7 +43312,7 @@
       "x": -4,
       "y": 10,
       "z": -7,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -43407,7 +43428,7 @@
       "x": -4,
       "y": 10,
       "z": -5,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -47720,7 +47741,7 @@
       "x": -3,
       "y": 8,
       "z": -11,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -48077,7 +48098,7 @@
       "x": -3,
       "y": 10,
       "z": -4,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -51989,7 +52010,7 @@
       "x": -2,
       "y": 8,
       "z": -11,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -65459,9 +65480,7 @@
       "x": 2,
       "y": 5,
       "z": -14,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 2
+      "name": "Rock_Stone"
     },
     {
       "x": 2,
@@ -68390,8 +68409,7 @@
       "x": 3,
       "y": 5,
       "z": -14,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15
+      "name": "Rock_Marble_Brick"
     },
     {
       "x": 3,
@@ -68417,8 +68435,7 @@
       "x": 3,
       "y": 6,
       "z": -13,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15
+      "name": "Rock_Marble_Brick"
     },
     {
       "x": 3,
@@ -68458,8 +68475,7 @@
       "x": 3,
       "y": 7,
       "z": -12,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15
+      "name": "Rock_Marble_Brick"
     },
     {
       "x": 3,
@@ -68497,8 +68513,7 @@
       "x": 3,
       "y": 8,
       "z": -11,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15
+      "name": "Rock_Marble_Brick"
     },
     {
       "x": 3,
@@ -68548,8 +68563,7 @@
       "x": 3,
       "y": 9,
       "z": -10,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15
+      "name": "Rock_Marble_Brick"
     },
     {
       "x": 3,
@@ -84457,8 +84471,7 @@
       "x": 9,
       "y": 5,
       "z": -14,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15
+      "name": "Rock_Marble_Brick"
     },
     {
       "x": 9,
@@ -84484,8 +84497,7 @@
       "x": 9,
       "y": 6,
       "z": -13,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15
+      "name": "Rock_Marble_Brick"
     },
     {
       "x": 9,
@@ -84525,8 +84537,7 @@
       "x": 9,
       "y": 7,
       "z": -12,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15
+      "name": "Rock_Marble_Brick"
     },
     {
       "x": 9,
@@ -84564,8 +84575,7 @@
       "x": 9,
       "y": 8,
       "z": -11,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15
+      "name": "Rock_Marble_Brick"
     },
     {
       "x": 9,
@@ -84609,8 +84619,7 @@
       "x": 9,
       "y": 9,
       "z": -10,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15
+      "name": "Rock_Marble_Brick"
     },
     {
       "x": 9,
@@ -84757,7 +84766,7 @@
       "x": 9,
       "y": 11,
       "z": -7,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -87558,7 +87567,7 @@
       "x": 10,
       "y": 10,
       "z": -7,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -90287,7 +90296,7 @@
       "x": 11,
       "y": 9,
       "z": -11,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -90406,7 +90415,7 @@
       "x": 11,
       "y": 12,
       "z": -9,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -90557,7 +90566,7 @@
       "x": 11,
       "y": 10,
       "z": -6,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -93298,7 +93307,7 @@
       "x": 12,
       "y": 13,
       "z": -9,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -96288,6 +96297,13 @@
     },
     {
       "x": 13,
+      "y": 8,
+      "z": -12,
+      "name": "Rubble_Stone",
+      "support": 15
+    },
+    {
+      "x": 13,
       "y": 4,
       "z": -11,
       "name": "Rock_Stone"
@@ -96538,7 +96554,7 @@
       "x": 13,
       "y": 13,
       "z": -8,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -99977,7 +99993,7 @@
       "x": 14,
       "y": 7,
       "z": -14,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -100000,14 +100016,6 @@
     },
     {
       "x": 14,
-      "y": 7,
-      "z": -13,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 2
-    },
-    {
-      "x": 14,
       "y": 4,
       "z": -12,
       "name": "Rock_Stone"
@@ -100029,14 +100037,6 @@
       "y": 7,
       "z": -12,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 14,
-      "y": 8,
-      "z": -12,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 2
     },
     {
       "x": 14,
@@ -100073,7 +100073,7 @@
       "x": 14,
       "y": 9,
       "z": -11,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -104163,14 +104163,6 @@
     },
     {
       "x": 15,
-      "y": 7,
-      "z": -13,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 2
-    },
-    {
-      "x": 15,
       "y": 4,
       "z": -12,
       "name": "Rock_Stone"
@@ -104197,8 +104189,8 @@
       "x": 15,
       "y": 8,
       "z": -12,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Left",
-      "rotation": 1
+      "name": "Rubble_Basalt_Medium",
+      "support": 15
     },
     {
       "x": 15,
@@ -104223,13 +104215,6 @@
       "y": 7,
       "z": -11,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 15,
-      "y": 8,
-      "z": -11,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Inverted_Corner_Right",
-      "rotation": 2
     },
     {
       "x": 15,
@@ -104272,7 +104257,7 @@
       "x": 15,
       "y": 9,
       "z": -10,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -108676,8 +108661,8 @@
       "x": 16,
       "y": 7,
       "z": -13,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Left",
-      "rotation": 1
+      "name": "Rubble_Stone",
+      "support": 15
     },
     {
       "x": 16,
@@ -108700,13 +108685,6 @@
     },
     {
       "x": 16,
-      "y": 7,
-      "z": -12,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Inverted_Corner_Left",
-      "rotation": 1
-    },
-    {
-      "x": 16,
       "y": 4,
       "z": -11,
       "name": "Rock_Stone"
@@ -108728,13 +108706,6 @@
       "y": 7,
       "z": -11,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 16,
-      "y": 8,
-      "z": -11,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Left",
-      "rotation": 1
     },
     {
       "x": 16,
@@ -108765,13 +108736,6 @@
       "y": 7,
       "z": -10,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 16,
-      "y": 8,
-      "z": -10,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Inverted_Corner_Right",
-      "rotation": 2
     },
     {
       "x": 16,
@@ -108814,7 +108778,7 @@
       "x": 16,
       "y": 9,
       "z": -9,
-      "name": "Plant_Bush_Wet",
+      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -113413,13 +113377,6 @@
     },
     {
       "x": 17,
-      "y": 7,
-      "z": -12,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Right",
-      "rotation": 2
-    },
-    {
-      "x": 17,
       "y": 4,
       "z": -11,
       "name": "Rock_Stone"
@@ -113435,13 +113392,6 @@
       "y": 6,
       "z": -11,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 17,
-      "y": 7,
-      "z": -11,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Inverted_Corner_Left",
-      "rotation": 1
     },
     {
       "x": 17,
@@ -113467,13 +113417,6 @@
       "z": -10,
       "name": "Rock_Stone",
       "support": 15
-    },
-    {
-      "x": 17,
-      "y": 8,
-      "z": -10,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Left",
-      "rotation": 1
     },
     {
       "x": 17,
@@ -113509,8 +113452,8 @@
       "x": 17,
       "y": 8,
       "z": -9,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Inverted_Corner_Right",
-      "rotation": 2
+      "name": "Rubble_Stone",
+      "support": 15
     },
     {
       "x": 17,
@@ -118446,13 +118389,6 @@
     },
     {
       "x": 18,
-      "y": 7,
-      "z": -11,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Right",
-      "rotation": 2
-    },
-    {
-      "x": 18,
       "y": 5,
       "z": -10,
       "name": "Rock_Stone"
@@ -118467,8 +118403,8 @@
       "x": 18,
       "y": 7,
       "z": -10,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Inverted_Corner_Left",
-      "rotation": 1
+      "name": "Rubble_Basalt",
+      "support": 15
     },
     {
       "x": 18,
@@ -118496,13 +118432,6 @@
     },
     {
       "x": 18,
-      "y": 8,
-      "z": -9,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Left",
-      "rotation": 1
-    },
-    {
-      "x": 18,
       "y": 4,
       "z": -8,
       "name": "Rock_Stone"
@@ -118524,13 +118453,6 @@
       "y": 7,
       "z": -8,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 18,
-      "y": 8,
-      "z": -8,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Inverted_Corner_Right",
-      "rotation": 2
     },
     {
       "x": 18,
@@ -123492,13 +123414,6 @@
     },
     {
       "x": 19,
-      "y": 7,
-      "z": -10,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Right",
-      "rotation": 2
-    },
-    {
-      "x": 19,
       "y": 5,
       "z": -9,
       "name": "Rock_Stone"
@@ -123508,13 +123423,6 @@
       "y": 6,
       "z": -9,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 19,
-      "y": 7,
-      "z": -9,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Inverted_Corner_Left",
-      "rotation": 1
     },
     {
       "x": 19,
@@ -123533,13 +123441,6 @@
       "y": 7,
       "z": -8,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 19,
-      "y": 8,
-      "z": -8,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Left",
-      "rotation": 1
     },
     {
       "x": 19,
@@ -123558,13 +123459,6 @@
       "y": 7,
       "z": -7,
       "name": "Soil_Grass_Full"
-    },
-    {
-      "x": 19,
-      "y": 8,
-      "z": -7,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Inverted_Corner_Right",
-      "rotation": 2
     },
     {
       "x": 19,
@@ -128473,13 +128367,6 @@
     },
     {
       "x": 20,
-      "y": 7,
-      "z": -9,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Right",
-      "rotation": 2
-    },
-    {
-      "x": 20,
       "y": 5,
       "z": -8,
       "name": "Rock_Stone"
@@ -128489,13 +128376,6 @@
       "y": 6,
       "z": -8,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 20,
-      "y": 7,
-      "z": -8,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Inverted_Corner_Left",
-      "rotation": 1
     },
     {
       "x": 20,
@@ -128517,13 +128397,6 @@
     },
     {
       "x": 20,
-      "y": 8,
-      "z": -7,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Left",
-      "rotation": 1
-    },
-    {
-      "x": 20,
       "y": 5,
       "z": -6,
       "name": "Rock_Stone"
@@ -128539,13 +128412,6 @@
       "y": 7,
       "z": -6,
       "name": "Soil_Grass_Full"
-    },
-    {
-      "x": 20,
-      "y": 8,
-      "z": -6,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Inverted_Corner_Right",
-      "rotation": 2
     },
     {
       "x": 20,
@@ -133226,8 +133092,8 @@
       "x": 21,
       "y": 7,
       "z": -8,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Right",
-      "rotation": 2
+      "name": "Rubble_Basalt",
+      "support": 15
     },
     {
       "x": 21,
@@ -133240,13 +133106,6 @@
       "y": 6,
       "z": -7,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 21,
-      "y": 7,
-      "z": -7,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Inverted_Corner_Left",
-      "rotation": 1
     },
     {
       "x": 21,
@@ -133268,13 +133127,6 @@
     },
     {
       "x": 21,
-      "y": 8,
-      "z": -6,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Left",
-      "rotation": 1
-    },
-    {
-      "x": 21,
       "y": 5,
       "z": -5,
       "name": "Rock_Stone"
@@ -133290,14 +133142,6 @@
       "y": 7,
       "z": -5,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 21,
-      "y": 8,
-      "z": -5,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 1
     },
     {
       "x": 21,
@@ -137564,13 +137408,6 @@
     },
     {
       "x": 22,
-      "y": 7,
-      "z": -7,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Right",
-      "rotation": 2
-    },
-    {
-      "x": 22,
       "y": 5,
       "z": -6,
       "name": "Rock_Stone",
@@ -137582,14 +137419,6 @@
       "z": -6,
       "name": "Rock_Stone",
       "support": 15
-    },
-    {
-      "x": 22,
-      "y": 7,
-      "z": -6,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 1
     },
     {
       "x": 22,
@@ -137606,14 +137435,6 @@
     },
     {
       "x": 22,
-      "y": 7,
-      "z": -5,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 1
-    },
-    {
-      "x": 22,
       "y": 5,
       "z": -4,
       "name": "Rock_Stone"
@@ -137623,14 +137444,6 @@
       "y": 6,
       "z": -4,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 22,
-      "y": 7,
-      "z": -4,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 1
     },
     {
       "x": 22,

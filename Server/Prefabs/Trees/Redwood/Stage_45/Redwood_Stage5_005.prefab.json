@@ -2028,7 +2028,7 @@
       "x": -3,
       "y": 24,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 5
     },
     {
@@ -2491,7 +2491,7 @@
       "x": -3,
       "y": 39,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 5
     },
     {
@@ -2952,35 +2952,35 @@
       "x": -2,
       "y": 4,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -2,
       "y": 5,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -2,
       "y": 6,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -2,
       "y": 7,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -2,
       "y": 8,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -3057,7 +3057,7 @@
       "x": -2,
       "y": 24,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 5
     },
     {
@@ -3361,7 +3361,7 @@
       "x": -2,
       "y": 39,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 5
     },
     {
@@ -3968,42 +3968,42 @@
       "x": -1,
       "y": 4,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 5,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 6,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 7,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 8,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 9,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -4067,63 +4067,63 @@
       "x": -1,
       "y": 2,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 3,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 4,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 5,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 6,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 7,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 8,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 9,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 10,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -4173,7 +4173,7 @@
       "x": -1,
       "y": 4,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -4181,56 +4181,56 @@
       "x": -1,
       "y": 5,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 6,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 7,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 8,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 9,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 10,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 11,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 24,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 5
     },
     {
@@ -4316,42 +4316,42 @@
       "x": -1,
       "y": 7,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 8,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 9,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 10,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 11,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 12,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -4423,7 +4423,7 @@
       "x": -1,
       "y": 51,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 5
     },
     {
@@ -4449,7 +4449,7 @@
       "x": -1,
       "y": 62,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 5
     },
     {
@@ -4482,35 +4482,35 @@
       "x": -1,
       "y": 8,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 9,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 10,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 11,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 30,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 5
     },
     {
@@ -4530,7 +4530,7 @@
       "x": -1,
       "y": 39,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 5
     },
     {
@@ -4582,14 +4582,14 @@
       "x": -1,
       "y": 9,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": -1,
       "y": 10,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -5454,28 +5454,28 @@
       "x": 0,
       "y": 5,
       "z": -3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 6,
       "z": -3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 7,
       "z": -3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 8,
       "z": -3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -5661,49 +5661,49 @@
       "x": 0,
       "y": 4,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 5,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 6,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 7,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 8,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 9,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 10,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -5837,63 +5837,63 @@
       "x": 0,
       "y": 4,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 5,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 6,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 7,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 8,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 9,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 10,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 11,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 12,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -5907,7 +5907,7 @@
       "x": 0,
       "y": 42,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 4
     },
     {
@@ -5965,28 +5965,28 @@
       "x": 0,
       "y": 6,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 7,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 8,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 9,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -5994,217 +5994,217 @@
       "x": 0,
       "y": 10,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 11,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 12,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 13,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 14,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 15,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 16,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 17,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 18,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 19,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 20,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 21,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 22,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 23,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 24,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 25,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 26,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 27,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 28,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 29,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 30,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 31,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 32,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 33,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 34,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 35,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 36,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 37,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 38,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 39,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 40,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -6226,147 +6226,147 @@
       "x": 0,
       "y": 6,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 7,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 8,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 9,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 10,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 11,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 12,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 13,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 14,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 15,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 16,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 17,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 18,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 19,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 20,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 21,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 22,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 23,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 24,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 25,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 26,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6374,77 +6374,77 @@
       "x": 0,
       "y": 27,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 28,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 29,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 30,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 31,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 32,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 33,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 34,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 35,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 36,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 37,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6452,70 +6452,70 @@
       "x": 0,
       "y": 38,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 39,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 40,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 41,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 42,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 43,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 44,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 45,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 46,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 47,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6523,7 +6523,7 @@
       "x": 0,
       "y": 48,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6531,35 +6531,35 @@
       "x": 0,
       "y": 49,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 50,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 51,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 52,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 53,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6567,63 +6567,63 @@
       "x": 0,
       "y": 54,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 55,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 56,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 57,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 58,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 59,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 60,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 61,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 62,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 5
     },
     {
@@ -6664,147 +6664,147 @@
       "x": 0,
       "y": 7,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 8,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 9,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 10,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 11,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 12,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 13,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 14,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 15,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 16,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 17,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 18,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 19,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 20,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 21,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 22,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 23,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 24,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 25,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 26,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 27,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6812,35 +6812,35 @@
       "x": 0,
       "y": 28,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 29,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 30,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 31,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 32,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6848,7 +6848,7 @@
       "x": 0,
       "y": 33,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6856,7 +6856,7 @@
       "x": 0,
       "y": 34,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6864,21 +6864,21 @@
       "x": 0,
       "y": 35,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 36,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 37,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6886,7 +6886,7 @@
       "x": 0,
       "y": 38,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6894,63 +6894,63 @@
       "x": 0,
       "y": 39,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 40,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 41,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 42,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 43,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 44,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 45,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 46,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 47,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6958,7 +6958,7 @@
       "x": 0,
       "y": 48,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6966,28 +6966,28 @@
       "x": 0,
       "y": 49,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 50,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 51,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 52,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -6995,7 +6995,7 @@
       "x": 0,
       "y": 53,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -7003,28 +7003,28 @@
       "x": 0,
       "y": 54,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 55,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 56,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 57,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -7032,7 +7032,7 @@
       "x": 0,
       "y": 58,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -7040,7 +7040,7 @@
       "x": 0,
       "y": 59,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -7048,21 +7048,21 @@
       "x": 0,
       "y": 60,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 61,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 62,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -7110,56 +7110,56 @@
       "x": 0,
       "y": 6,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 7,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 8,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 9,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 10,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 11,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 12,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 20,
       "z": 3,
-      "name": "Wood_Redwood_Trunk_Full",
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "rotation": 6
     },
     {
@@ -7195,7 +7195,7 @@
       "x": 0,
       "y": 53,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 6
     },
     {
@@ -7209,7 +7209,7 @@
       "x": 0,
       "y": 58,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 6
     },
@@ -7245,42 +7245,42 @@
       "x": 0,
       "y": 5,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 6,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 7,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 8,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 9,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 0,
       "y": 10,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -8471,28 +8471,28 @@
       "x": 1,
       "y": 6,
       "z": -3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 7,
       "z": -3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 8,
       "z": -3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 9,
       "z": -3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -8729,49 +8729,49 @@
       "x": 1,
       "y": 5,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 6,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 7,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 8,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 9,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 10,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 16,
       "z": -2,
-      "name": "Wood_Redwood_Trunk_Full",
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "rotation": 6
     },
     {
@@ -8792,7 +8792,7 @@
       "x": 1,
       "y": 32,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 4
     },
     {
@@ -8914,7 +8914,7 @@
       "x": 1,
       "y": 57,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 4
     },
@@ -8938,84 +8938,84 @@
       "x": 1,
       "y": 5,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 6,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 7,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 8,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 9,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 10,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 11,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 12,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 13,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 14,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 15,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 16,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -9036,7 +9036,7 @@
       "x": 1,
       "y": 32,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 4
     },
     {
@@ -9064,7 +9064,7 @@
       "x": 1,
       "y": 47,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 4
     },
     {
@@ -9092,7 +9092,7 @@
       "x": 1,
       "y": 57,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 4
     },
     {
@@ -9106,196 +9106,196 @@
       "x": 1,
       "y": 5,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 6,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 7,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 8,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 9,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 10,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 11,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 12,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 13,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 14,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 15,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 16,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 17,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 18,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 19,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 20,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 21,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 22,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 23,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 24,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 25,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 26,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 27,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 28,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 29,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 30,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 31,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 32,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 4
     },
@@ -9303,119 +9303,119 @@
       "x": 1,
       "y": 33,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 34,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 35,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 36,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 37,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 38,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 39,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 40,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 41,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 42,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 43,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 44,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 45,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 46,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 47,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 48,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 49,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -9438,7 +9438,7 @@
       "x": 1,
       "y": 57,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 4
     },
@@ -9470,49 +9470,49 @@
       "x": 1,
       "y": 7,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 8,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 9,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 10,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 11,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 12,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 13,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9520,7 +9520,7 @@
       "x": 1,
       "y": 14,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9528,7 +9528,7 @@
       "x": 1,
       "y": 15,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9536,7 +9536,7 @@
       "x": 1,
       "y": 16,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9544,70 +9544,70 @@
       "x": 1,
       "y": 17,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 18,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 19,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 20,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 21,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 22,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 23,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 24,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 25,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 26,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9615,7 +9615,7 @@
       "x": 1,
       "y": 27,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9623,35 +9623,35 @@
       "x": 1,
       "y": 28,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 29,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 30,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 31,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 32,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9659,7 +9659,7 @@
       "x": 1,
       "y": 33,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9667,63 +9667,63 @@
       "x": 1,
       "y": 34,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 35,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 36,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 37,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 38,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 39,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 40,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 41,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 42,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9731,7 +9731,7 @@
       "x": 1,
       "y": 43,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9739,28 +9739,28 @@
       "x": 1,
       "y": 44,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 45,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 46,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 47,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9768,7 +9768,7 @@
       "x": 1,
       "y": 48,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9776,28 +9776,28 @@
       "x": 1,
       "y": 49,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 50,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 51,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 52,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9805,7 +9805,7 @@
       "x": 1,
       "y": 53,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9813,28 +9813,28 @@
       "x": 1,
       "y": 54,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 55,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 56,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 57,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9842,7 +9842,7 @@
       "x": 1,
       "y": 58,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9850,56 +9850,56 @@
       "x": 1,
       "y": 59,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 60,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 61,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 62,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 5
     },
     {
       "x": 1,
       "y": 63,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 64,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 65,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 66,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -9920,70 +9920,70 @@
       "x": 1,
       "y": 7,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 8,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 9,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 10,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 11,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 12,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 13,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 14,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 15,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 16,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -9991,70 +9991,70 @@
       "x": 1,
       "y": 17,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 18,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 19,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 20,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 21,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 22,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 23,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 24,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 25,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 26,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10062,7 +10062,7 @@
       "x": 1,
       "y": 27,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10070,35 +10070,35 @@
       "x": 1,
       "y": 28,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 29,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 30,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 31,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 6
     },
     {
       "x": 1,
       "y": 32,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10106,7 +10106,7 @@
       "x": 1,
       "y": 33,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10114,7 +10114,7 @@
       "x": 1,
       "y": 34,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10122,28 +10122,28 @@
       "x": 1,
       "y": 35,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 36,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 37,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 38,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10151,28 +10151,28 @@
       "x": 1,
       "y": 39,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 40,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 41,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 42,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10180,7 +10180,7 @@
       "x": 1,
       "y": 43,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10188,28 +10188,28 @@
       "x": 1,
       "y": 44,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 45,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 46,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 47,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10217,7 +10217,7 @@
       "x": 1,
       "y": 48,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10225,7 +10225,7 @@
       "x": 1,
       "y": 49,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10233,21 +10233,21 @@
       "x": 1,
       "y": 50,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 51,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 52,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10255,7 +10255,7 @@
       "x": 1,
       "y": 53,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10263,28 +10263,28 @@
       "x": 1,
       "y": 54,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 55,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 56,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 57,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10292,7 +10292,7 @@
       "x": 1,
       "y": 58,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10300,7 +10300,7 @@
       "x": 1,
       "y": 59,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10308,49 +10308,49 @@
       "x": 1,
       "y": 60,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 61,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 62,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 63,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 64,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 65,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 66,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -10364,77 +10364,77 @@
       "x": 1,
       "y": 6,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 7,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 8,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 9,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 10,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 11,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 12,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 13,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 14,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 15,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 16,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -10442,49 +10442,49 @@
       "x": 1,
       "y": 17,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 18,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 19,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 20,
       "z": 3,
-      "name": "Wood_Redwood_Trunk_Full",
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "rotation": 6
     },
     {
       "x": 1,
       "y": 21,
       "z": 3,
-      "name": "Wood_Redwood_Trunk_Full",
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "rotation": 6
     },
     {
       "x": 1,
       "y": 22,
       "z": 3,
-      "name": "Wood_Redwood_Trunk_Full",
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 31,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 6
     },
     {
@@ -10593,63 +10593,63 @@
       "x": 1,
       "y": 4,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 5,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 6,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 7,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 8,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 9,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 10,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 11,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 22,
       "z": 4,
-      "name": "Wood_Redwood_Trunk_Full",
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "rotation": 6
     },
     {
@@ -10670,7 +10670,7 @@
       "x": 1,
       "y": 31,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 6
     },
     {
@@ -10812,49 +10812,49 @@
       "x": 1,
       "y": 3,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 4,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 5,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 6,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 7,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 8,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 1,
       "y": 22,
       "z": 5,
-      "name": "Wood_Redwood_Trunk_Full",
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "rotation": 6
     },
     {
@@ -11841,21 +11841,21 @@
       "x": 2,
       "y": 6,
       "z": -3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 7,
       "z": -3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 8,
       "z": -3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -11913,7 +11913,7 @@
       "x": 2,
       "y": 37,
       "z": -3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 4
     },
     {
@@ -12028,42 +12028,42 @@
       "x": 2,
       "y": 5,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 6,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 7,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 8,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 9,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 10,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -12126,7 +12126,7 @@
       "x": 2,
       "y": 37,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 4
     },
     {
@@ -12242,56 +12242,56 @@
       "x": 2,
       "y": 4,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 5,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 6,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 7,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 8,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 9,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 10,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 11,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -12312,7 +12312,7 @@
       "x": 2,
       "y": 37,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 4
     },
     {
@@ -12351,322 +12351,322 @@
       "x": 2,
       "y": 4,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 5,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 6,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 7,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 8,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 9,
       "z": 0,
-      "name": "Wood_Redwood_Trunk_Full",
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 10,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 11,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 12,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 13,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 14,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 15,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 16,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 17,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 18,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 19,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 20,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 21,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 22,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 23,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 24,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 25,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 26,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 27,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 28,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 29,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 30,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 31,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 32,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 33,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 34,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 35,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 36,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 37,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 38,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 39,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 40,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 41,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 42,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 43,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 44,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 45,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 46,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 47,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 48,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 49,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -12695,189 +12695,189 @@
       "x": 2,
       "y": 7,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 8,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 9,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 10,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 11,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 12,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 13,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 14,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 15,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 16,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 17,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 18,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 19,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 20,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 21,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 22,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 23,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 24,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 25,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 26,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 27,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 28,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 29,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 30,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 31,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 32,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 33,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -12885,63 +12885,63 @@
       "x": 2,
       "y": 34,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 35,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 36,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 37,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 38,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 39,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 40,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 41,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 42,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -12949,7 +12949,7 @@
       "x": 2,
       "y": 43,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -12957,28 +12957,28 @@
       "x": 2,
       "y": 44,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 45,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 46,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 47,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -12986,21 +12986,21 @@
       "x": 2,
       "y": 48,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 49,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 56,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -13050,133 +13050,133 @@
       "x": 2,
       "y": 8,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 9,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 10,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 11,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 12,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 13,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 14,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 15,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 16,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 17,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 18,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 19,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 20,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 21,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 22,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 23,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 24,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 25,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 26,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -13184,7 +13184,7 @@
       "x": 2,
       "y": 27,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -13192,35 +13192,35 @@
       "x": 2,
       "y": 28,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 29,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 30,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 31,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 32,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -13228,7 +13228,7 @@
       "x": 2,
       "y": 33,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -13236,56 +13236,56 @@
       "x": 2,
       "y": 34,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 35,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 36,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 37,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 38,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 39,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 40,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 47,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 6
     },
@@ -13293,7 +13293,7 @@
       "x": 2,
       "y": 62,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -13328,49 +13328,49 @@
       "x": 2,
       "y": 7,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 8,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 9,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 10,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 11,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 12,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 13,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -13398,14 +13398,14 @@
       "x": 2,
       "y": 39,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 6
     },
     {
       "x": 2,
       "y": 47,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 6
     },
@@ -13449,56 +13449,56 @@
       "x": 2,
       "y": 4,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 5,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 6,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 7,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 8,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 9,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 10,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 11,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -13534,7 +13534,7 @@
       "x": 2,
       "y": 39,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 6
     },
     {
@@ -13570,7 +13570,7 @@
       "x": 2,
       "y": 47,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 6
     },
     {
@@ -13635,49 +13635,49 @@
       "x": 2,
       "y": 2,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 3,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 4,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
       "x": 2,
       "y": 5,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 6,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 7,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 8,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -13706,7 +13706,7 @@
       "x": 2,
       "y": 39,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 6
     },
     {
@@ -13827,28 +13827,28 @@
       "x": 2,
       "y": 4,
       "z": 6,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 5,
       "z": 6,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 6,
       "z": 6,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 2,
       "y": 7,
       "z": 6,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -14393,7 +14393,7 @@
       "x": 3,
       "y": 7,
       "z": -3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -14528,21 +14528,21 @@
       "x": 3,
       "y": 6,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 7,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 8,
       "z": -2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -14634,49 +14634,49 @@
       "x": 3,
       "y": 3,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 4,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 5,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 6,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 7,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 8,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 9,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -14704,28 +14704,28 @@
       "x": 3,
       "y": 1,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 2,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 3,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 4,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -14733,7 +14733,7 @@
       "x": 3,
       "y": 5,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 2
     },
@@ -14741,21 +14741,21 @@
       "x": 3,
       "y": 6,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 7,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 8,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -14776,7 +14776,7 @@
       "x": 3,
       "y": 38,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -14790,7 +14790,7 @@
       "x": 3,
       "y": 43,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -14819,21 +14819,21 @@
       "x": 3,
       "y": 12,
       "z": 1,
-      "name": "Wood_Redwood_Trunk_Full",
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 13,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 14,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -14847,7 +14847,7 @@
       "x": 3,
       "y": 26,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -14875,7 +14875,7 @@
       "x": 3,
       "y": 49,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -14889,7 +14889,7 @@
       "x": 3,
       "y": 56,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -14918,42 +14918,42 @@
       "x": 3,
       "y": 10,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 11,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 12,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 13,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 17,
       "z": 2,
-      "name": "Wood_Redwood_Trunk_Full",
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "rotation": 7
     },
     {
       "x": 3,
       "y": 22,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -14967,7 +14967,7 @@
       "x": 3,
       "y": 34,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -15023,35 +15023,35 @@
       "x": 3,
       "y": 8,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 9,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 10,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 11,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 12,
       "z": 3,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -15100,28 +15100,28 @@
       "x": 3,
       "y": 6,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 7,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 8,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 9,
       "z": 4,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -15177,28 +15177,28 @@
       "x": 3,
       "y": 4,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 5,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 6,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 3,
       "y": 7,
       "z": 5,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -15566,7 +15566,7 @@
       "x": 4,
       "y": 7,
       "z": -1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -15632,56 +15632,56 @@
       "x": 4,
       "y": 0,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 4,
       "y": 1,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 4,
       "y": 2,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 4,
       "y": 3,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 4,
       "y": 4,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 4,
       "y": 5,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 4,
       "y": 6,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
       "x": 4,
       "y": 7,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 2
     },
     {
@@ -15730,7 +15730,7 @@
       "x": 4,
       "y": 43,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -15786,7 +15786,7 @@
       "x": 4,
       "y": 26,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -15856,7 +15856,7 @@
       "x": 4,
       "y": 56,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -15934,7 +15934,7 @@
       "x": 4,
       "y": 34,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -16360,7 +16360,7 @@
       "x": 5,
       "y": 43,
       "z": 0,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
@@ -16425,7 +16425,7 @@
       "x": 5,
       "y": 26,
       "z": 1,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "support": 15,
       "rotation": 7
     },
@@ -16611,7 +16611,7 @@
       "x": 5,
       "y": 34,
       "z": 2,
-      "name": "Wood_Redwood_Trunk",
+      "name": "Wood_Redwood_Trunk_Locked",
       "rotation": 7
     },
     {
