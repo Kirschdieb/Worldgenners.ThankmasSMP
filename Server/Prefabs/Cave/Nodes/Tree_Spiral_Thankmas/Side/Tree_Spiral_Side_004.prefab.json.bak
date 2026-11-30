@@ -1,9 +1,9 @@
 {
   "version": 8,
   "blockIdVersion": 11,
-  "anchorX": 4,
-  "anchorY": 4,
-  "anchorZ": -2,
+  "anchorX": 2,
+  "anchorY": 14,
+  "anchorZ": -3,
   "blocks": [
     {
       "x": -5,

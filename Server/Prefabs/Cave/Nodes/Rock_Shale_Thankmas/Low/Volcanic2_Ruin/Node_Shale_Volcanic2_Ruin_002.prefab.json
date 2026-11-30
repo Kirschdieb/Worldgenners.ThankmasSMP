@@ -23397,7 +23397,9 @@
       "name": "Plant_Crop_Mushroom_Common_Blue",
       "components": {
         "Components": {
-          "FarmingBlock": {}
+          "FarmingBlock": {
+            "LastTickGameTime": "0001-01-01T12:00:00Z"
+          }
         }
       }
     },
@@ -27078,7 +27080,9 @@
       "name": "Plant_Crop_Mushroom_Common_Blue",
       "components": {
         "Components": {
-          "FarmingBlock": {}
+          "FarmingBlock": {
+            "LastTickGameTime": "0001-01-01T12:00:00Z"
+          }
         }
       }
     },
