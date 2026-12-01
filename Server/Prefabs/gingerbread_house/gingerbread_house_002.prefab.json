@@ -16,8 +16,9 @@
       "x": -4,
       "y": 5,
       "z": -4,
-      "name": "Gingerbread_Icing_Rug",
-      "support": 15
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -4,
@@ -45,8 +46,9 @@
       "x": -4,
       "y": 6,
       "z": -3,
-      "name": "Gingerbread_Icing_Rug",
-      "support": 15
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -4,
@@ -74,8 +76,9 @@
       "x": -4,
       "y": 7,
       "z": -2,
-      "name": "Gingerbread_Icing_Rug",
-      "support": 15
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -4,
@@ -111,8 +114,9 @@
       "x": -4,
       "y": 8,
       "z": -1,
-      "name": "Gingerbread_Icing_Rug",
-      "support": 15
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -4,
@@ -214,7 +218,7 @@
       "x": -4,
       "y": 8,
       "z": 2,
-      "name": "Gingerbread_Icing_Rug",
+      "name": "Gingerbread_Roof",
       "support": 15
     },
     {
@@ -243,7 +247,7 @@
       "x": -4,
       "y": 7,
       "z": 3,
-      "name": "Gingerbread_Icing_Rug",
+      "name": "Gingerbread_Roof",
       "support": 15
     },
     {
@@ -272,7 +276,7 @@
       "x": -4,
       "y": 6,
       "z": 4,
-      "name": "Gingerbread_Icing_Rug",
+      "name": "Gingerbread_Roof",
       "support": 15
     },
     {
@@ -286,7 +290,7 @@
       "x": -4,
       "y": 5,
       "z": 5,
-      "name": "Gingerbread_Icing_Rug",
+      "name": "Gingerbread_Roof",
       "support": 15
     },
     {
@@ -300,8 +304,9 @@
       "x": -3,
       "y": 5,
       "z": -4,
-      "name": "Gingerbread_Icing_Rug",
-      "support": 15
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -3,
@@ -348,8 +353,9 @@
       "x": -3,
       "y": 6,
       "z": -3,
-      "name": "Gingerbread_Icing_Rug",
-      "support": 15
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -3,
@@ -404,8 +410,9 @@
       "x": -3,
       "y": 7,
       "z": -2,
-      "name": "Gingerbread_Icing_Rug",
-      "support": 15
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -3,
@@ -466,8 +473,9 @@
       "x": -3,
       "y": 8,
       "z": -1,
-      "name": "Gingerbread_Icing_Rug",
-      "support": 15
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -3,
@@ -479,14 +487,14 @@
       "x": -3,
       "y": 1,
       "z": 0,
-      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorIn",
+      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorOut",
       "rotation": 3
     },
     {
       "x": -3,
       "y": 2,
       "z": 0,
-      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorIn",
+      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorOut",
       "filler": 1024,
       "rotation": 3
     },
@@ -549,14 +557,14 @@
       "x": -3,
       "y": 1,
       "z": 1,
-      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorOut",
+      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorIn",
       "rotation": 1
     },
     {
       "x": -3,
       "y": 2,
       "z": 1,
-      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorOut",
+      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorIn",
       "filler": 1024,
       "rotation": 1
     },
@@ -668,7 +676,7 @@
       "x": -3,
       "y": 8,
       "z": 2,
-      "name": "Gingerbread_Icing_Rug",
+      "name": "Gingerbread_Roof",
       "support": 15
     },
     {
@@ -724,7 +732,7 @@
       "x": -3,
       "y": 7,
       "z": 3,
-      "name": "Gingerbread_Icing_Rug",
+      "name": "Gingerbread_Roof",
       "support": 15
     },
     {
@@ -773,7 +781,7 @@
       "x": -3,
       "y": 6,
       "z": 4,
-      "name": "Gingerbread_Icing_Rug",
+      "name": "Gingerbread_Roof",
       "support": 15
     },
     {
@@ -787,7 +795,7 @@
       "x": -3,
       "y": 5,
       "z": 5,
-      "name": "Gingerbread_Icing_Rug",
+      "name": "Gingerbread_Roof",
       "support": 15
     },
     {
@@ -801,8 +809,9 @@
       "x": -2,
       "y": 5,
       "z": -4,
-      "name": "Gingerbread_Icing_Rug",
-      "support": 15
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -2,
@@ -849,8 +858,9 @@
       "x": -2,
       "y": 6,
       "z": -3,
-      "name": "Gingerbread_Icing_Rug",
-      "support": 15
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -2,
@@ -877,8 +887,9 @@
       "x": -2,
       "y": 7,
       "z": -2,
-      "name": "Gingerbread_Icing_Rug",
-      "support": 15
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -2,
@@ -896,13 +907,6 @@
     },
     {
       "x": -2,
-      "y": 2,
-      "z": -1,
-      "name": "*Container_Bucket_State_Filled_Milk",
-      "support": 15
-    },
-    {
-      "x": -2,
       "y": 6,
       "z": -1,
       "name": "WinterHoliday_Garland",
@@ -920,8 +924,9 @@
       "x": -2,
       "y": 8,
       "z": -1,
-      "name": "Gingerbread_Icing_Rug",
-      "support": 15
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -2,
@@ -1018,7 +1023,7 @@
       "x": -2,
       "y": 8,
       "z": 2,
-      "name": "Gingerbread_Icing_Rug",
+      "name": "Gingerbread_Roof",
       "support": 15
     },
     {
@@ -1045,7 +1050,7 @@
       "x": -2,
       "y": 7,
       "z": 3,
-      "name": "Gingerbread_Icing_Rug",
+      "name": "Gingerbread_Roof",
       "support": 15
     },
     {
@@ -1091,7 +1096,7 @@
       "x": -2,
       "y": 6,
       "z": 4,
-      "name": "Gingerbread_Icing_Rug",
+      "name": "Gingerbread_Roof",
       "support": 15
     },
     {
@@ -1105,7 +1110,7 @@
       "x": -2,
       "y": 5,
       "z": 5,
-      "name": "Gingerbread_Icing_Rug",
+      "name": "Gingerbread_Roof",
       "support": 15
     },
     {
@@ -1133,7 +1138,9 @@
       "x": -1,
       "y": 5,
       "z": -4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -1,
@@ -1176,7 +1183,9 @@
       "x": -1,
       "y": 6,
       "z": -3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -1,
@@ -1196,7 +1205,7 @@
       "x": -1,
       "y": 2,
       "z": -2,
-      "name": "Deco_Shortcake_Plate",
+      "name": "Deco_Milk_Cup",
       "support": 15
     },
     {
@@ -1209,7 +1218,9 @@
       "x": -1,
       "y": 7,
       "z": -2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -1,
@@ -1227,6 +1238,14 @@
     },
     {
       "x": -1,
+      "y": 2,
+      "z": -1,
+      "name": "Deco_Cookie_Plate_Chocolate",
+      "support": 15,
+      "rotation": 1
+    },
+    {
+      "x": -1,
       "y": 7,
       "z": -1,
       "name": "Gingerbread"
@@ -1235,7 +1254,9 @@
       "x": -1,
       "y": 8,
       "z": -1,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": -1,
@@ -1321,7 +1342,8 @@
       "x": -1,
       "y": 8,
       "z": 2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": -1,
@@ -1340,7 +1362,8 @@
       "x": -1,
       "y": 7,
       "z": 3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": -1,
@@ -1385,7 +1408,8 @@
       "x": -1,
       "y": 6,
       "z": 4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": -1,
@@ -1410,7 +1434,8 @@
       "x": -1,
       "y": 5,
       "z": 5,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 0,
@@ -1437,7 +1462,9 @@
       "x": 0,
       "y": 5,
       "z": -4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 0,
@@ -1482,7 +1509,9 @@
       "x": 0,
       "y": 6,
       "z": -3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 0,
@@ -1516,7 +1545,9 @@
       "x": 0,
       "y": 7,
       "z": -2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 0,
@@ -1534,7 +1565,9 @@
       "x": 0,
       "y": 8,
       "z": -1,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 0,
@@ -1602,7 +1635,8 @@
       "x": 0,
       "y": 8,
       "z": 2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 0,
@@ -1620,7 +1654,8 @@
       "x": 0,
       "y": 7,
       "z": 3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 0,
@@ -1665,7 +1700,8 @@
       "x": 0,
       "y": 6,
       "z": 4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 0,
@@ -1690,7 +1726,8 @@
       "x": 0,
       "y": 5,
       "z": 5,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 1,
@@ -1717,7 +1754,9 @@
       "x": 1,
       "y": 5,
       "z": -4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 1,
@@ -1762,7 +1801,9 @@
       "x": 1,
       "y": 6,
       "z": -3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 1,
@@ -1796,7 +1837,9 @@
       "x": 1,
       "y": 7,
       "z": -2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 1,
@@ -1830,7 +1873,9 @@
       "x": 1,
       "y": 8,
       "z": -1,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 1,
@@ -1929,7 +1974,8 @@
       "x": 1,
       "y": 8,
       "z": 2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 1,
@@ -1963,7 +2009,8 @@
       "x": 1,
       "y": 7,
       "z": 3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 1,
@@ -2007,7 +2054,8 @@
       "x": 1,
       "y": 6,
       "z": 4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 1,
@@ -2032,7 +2080,8 @@
       "x": 1,
       "y": 5,
       "z": 5,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 2,
@@ -2059,7 +2108,9 @@
       "x": 2,
       "y": 5,
       "z": -4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 2,
@@ -2102,7 +2153,9 @@
       "x": 2,
       "y": 6,
       "z": -3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 2,
@@ -2136,7 +2189,9 @@
       "x": 2,
       "y": 7,
       "z": -2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 2,
@@ -2170,7 +2225,9 @@
       "x": 2,
       "y": 8,
       "z": -1,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 2,
@@ -2268,7 +2325,8 @@
       "x": 2,
       "y": 8,
       "z": 2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 2,
@@ -2302,7 +2360,8 @@
       "x": 2,
       "y": 7,
       "z": 3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 2,
@@ -2345,7 +2404,8 @@
       "x": 2,
       "y": 6,
       "z": 4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 2,
@@ -2370,7 +2430,8 @@
       "x": 2,
       "y": 5,
       "z": 5,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 3,
@@ -2382,7 +2443,9 @@
       "x": 3,
       "y": 5,
       "z": -4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 3,
@@ -2425,7 +2488,9 @@
       "x": 3,
       "y": 6,
       "z": -3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 3,
@@ -2478,7 +2543,9 @@
       "x": 3,
       "y": 7,
       "z": -2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 3,
@@ -2528,7 +2595,9 @@
       "x": 3,
       "y": 8,
       "z": -1,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 3,
@@ -2685,7 +2754,8 @@
       "x": 3,
       "y": 8,
       "z": 2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 3,
@@ -2727,7 +2797,8 @@
       "x": 3,
       "y": 7,
       "z": 3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 3,
@@ -2773,7 +2844,8 @@
       "x": 3,
       "y": 6,
       "z": 4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 3,
@@ -2785,7 +2857,8 @@
       "x": 3,
       "y": 5,
       "z": 5,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 4,
@@ -2797,7 +2870,9 @@
       "x": 4,
       "y": 5,
       "z": -4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 4,
@@ -2840,7 +2915,9 @@
       "x": 4,
       "y": 6,
       "z": -3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 4,
@@ -2893,7 +2970,9 @@
       "x": 4,
       "y": 7,
       "z": -2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 4,
@@ -2950,7 +3029,9 @@
       "x": 4,
       "y": 8,
       "z": -1,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 4,
@@ -3135,7 +3216,8 @@
       "x": 4,
       "y": 8,
       "z": 2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 4,
@@ -3186,7 +3268,8 @@
       "x": 4,
       "y": 7,
       "z": 3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 4,
@@ -3229,7 +3312,8 @@
       "x": 4,
       "y": 6,
       "z": 4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 4,
@@ -3241,7 +3325,8 @@
       "x": 4,
       "y": 5,
       "z": 5,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 5,
@@ -3253,7 +3338,9 @@
       "x": 5,
       "y": 5,
       "z": -4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 5,
@@ -3265,7 +3352,9 @@
       "x": 5,
       "y": 6,
       "z": -3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 5,
@@ -3277,7 +3366,9 @@
       "x": 5,
       "y": 7,
       "z": -2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 5,
@@ -3304,7 +3395,9 @@
       "x": 5,
       "y": 8,
       "z": -1,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15,
+      "rotation": 2
     },
     {
       "x": 5,
@@ -3385,7 +3478,8 @@
       "x": 5,
       "y": 8,
       "z": 2,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 5,
@@ -3397,7 +3491,8 @@
       "x": 5,
       "y": 7,
       "z": 3,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 5,
@@ -3409,7 +3504,8 @@
       "x": 5,
       "y": 6,
       "z": 4,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     },
     {
       "x": 5,
@@ -3421,7 +3517,8 @@
       "x": 5,
       "y": 5,
       "z": 5,
-      "name": "Gingerbread_Icing_Rug"
+      "name": "Gingerbread_Roof",
+      "support": 15
     }
   ],
   "fluids": [
@@ -4309,13 +4406,6 @@
     },
     {
       "x": -2,
-      "y": 2,
-      "z": -1,
-      "name": "Empty",
-      "level": 0
-    },
-    {
-      "x": -2,
       "y": 6,
       "z": -1,
       "name": "Empty",
@@ -4646,6 +4736,13 @@
     {
       "x": -1,
       "y": 1,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -1,
+      "y": 2,
       "z": -1,
       "name": "Empty",
       "level": 0
