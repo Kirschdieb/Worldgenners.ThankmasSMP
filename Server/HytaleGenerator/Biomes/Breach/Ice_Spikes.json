@@ -2277,6 +2277,10 @@
 						"Type":	"Prefab",
 						"Skip":	false,
 						"WeightedPrefabPaths":	[{
+								"$NodeId":	"WeightedPath.Prefab.Prop-9da0c0d1-ecee-4d1b-b80d-bdce7f4397d4",
+								"Path":	"breach_encounter/Meme",
+								"Weight":	0.1
+							}, {
 								"$NodeId":	"WeightedPath.Prefab.Prop-b0b535f0-c406-4b85-ab6e-d9dcb7b33979",
 								"Path":	"breach_encounter/Small",
 								"Weight":	15.0
@@ -4976,6 +4980,12 @@
 					"$y":	26293
 				}
 			},
+			"WeightedPath.Prefab.Prop-9da0c0d1-ecee-4d1b-b80d-bdce7f4397d4":	{
+				"$Position":	{
+					"$x":	6548,
+					"$y":	26135
+				}
+			},
 			"WeightedPath.Prefab.Prop-b0b535f0-c406-4b85-ab6e-d9dcb7b33979":	{
 				"$Position":	{
 					"$x":	6548,
@@ -5229,10 +5239,10 @@
 			}, {
 				"$Position":	{
 					"$x":	1086.8125,
-					"$y":	3020
+					"$y":	2709
 				},
 				"$width":	6278.125,
-				"$height":	2127.25,
+				"$height":	2438.25,
 				"$name":	"Foliage + Random Gift Boxes"
 			}, {
 				"$Position":	{
