@@ -34,9 +34,8 @@
     "VariantRotation": "NESW",
     "Gathering": {
       "Soft": {
-        "DropList": "Plant_Flower_White_Harvest"
-      },
-      "Harvest": {}
+        "DropList": "Empty"
+      }
     },
     "Support": {
       "Down": [

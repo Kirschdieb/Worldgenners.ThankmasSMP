@@ -1,6 +1,6 @@
 {
   "Group": "Worldgenners",
-  "Name": "Thankmas",
+  "Name": "ThankmasSMP",
   "Version": "1.0.0",
   "Authors": [
     {
@@ -12,6 +12,11 @@
       "Name": "SAMPL3R",
       "Email": "",
       "Url": "https://www.curseforge.com/members/sampl3r/projects"
+    },
+    {
+      "Name": "StrayTheDev",
+      "Email": "",
+      "Url": "https://www.curseforge.com/members/stray123/projects"
     },
     {
       "Name": "add-your-name-here",

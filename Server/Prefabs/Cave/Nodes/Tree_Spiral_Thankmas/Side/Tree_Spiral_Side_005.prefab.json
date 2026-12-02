@@ -637,6 +637,54 @@
       "name": "Empty"
     },
     {
+      "x": -7,
+      "y": 17,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -7,
+      "y": 18,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -7,
+      "y": 19,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -7,
+      "y": 16,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -7,
+      "y": 17,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -7,
+      "y": 18,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -7,
+      "y": 19,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -7,
+      "y": 20,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
       "x": -6,
       "y": 8,
       "z": -5,
@@ -1118,6 +1166,30 @@
     },
     {
       "x": -6,
+      "y": 17,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 18,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 19,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 20,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
       "y": 7,
       "z": 5,
       "name": "Soil_Dirt_Cold"
@@ -1155,8 +1227,116 @@
     },
     {
       "x": -6,
+      "y": 15,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 16,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 17,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 18,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 19,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 20,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 21,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
       "y": 13,
       "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 14,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 15,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 16,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 17,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 18,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 19,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 20,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 21,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 19,
+      "z": 7,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 20,
+      "z": 7,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -6,
+      "y": 21,
+      "z": 7,
       "name": "Rock_Shale"
     },
     {
@@ -1707,6 +1887,24 @@
     },
     {
       "x": -5,
+      "y": 19,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 20,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 21,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
       "y": 6,
       "z": 5,
       "name": "Soil_Dirt_Cold"
@@ -1756,6 +1954,54 @@
     },
     {
       "x": -5,
+      "y": 15,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 16,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 17,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 18,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 19,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 20,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 21,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 22,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
       "y": 7,
       "z": 6,
       "name": "Soil_Dirt_Cold"
@@ -1794,6 +2040,96 @@
       "x": -5,
       "y": 14,
       "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 15,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 16,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 17,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 18,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 19,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 20,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 21,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 22,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 14,
+      "z": 7,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 15,
+      "z": 7,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 16,
+      "z": 7,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 17,
+      "z": 7,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 18,
+      "z": 7,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 19,
+      "z": 7,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -5,
+      "y": 20,
+      "z": 7,
       "name": "Rock_Shale"
     },
     {
@@ -1960,6 +2296,30 @@
     },
     {
       "x": -4,
+      "y": 19,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 20,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 21,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 22,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
       "y": 6,
       "z": -3,
       "name": "Soil_Dirt_Cold"
@@ -2011,6 +2371,30 @@
       "y": 14,
       "z": -3,
       "name": "Empty"
+    },
+    {
+      "x": -4,
+      "y": 19,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 20,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 21,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 22,
+      "z": -3,
+      "name": "Rock_Shale"
     },
     {
       "x": -4,
@@ -2200,6 +2584,18 @@
     },
     {
       "x": -4,
+      "y": 19,
+      "z": 0,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 20,
+      "z": 0,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
       "y": 5,
       "z": 1,
       "name": "Soil_Dirt_Cold"
@@ -2272,6 +2668,30 @@
     },
     {
       "x": -4,
+      "y": 18,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 19,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 20,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 21,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
       "y": 5,
       "z": 2,
       "name": "Soil_Dirt_Cold"
@@ -2335,6 +2755,24 @@
       "y": 16,
       "z": 2,
       "name": "Wood_Spiral_Trunk_Full"
+    },
+    {
+      "x": -4,
+      "y": 20,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 21,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 22,
+      "z": 2,
+      "name": "Rock_Shale"
     },
     {
       "x": -4,
@@ -2515,6 +2953,42 @@
     },
     {
       "x": -4,
+      "y": 15,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 16,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 17,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 18,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 19,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 20,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
       "y": 6,
       "z": 6,
       "name": "Soil_Dirt_Cold"
@@ -2561,6 +3035,42 @@
     {
       "x": -4,
       "y": 14,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 15,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 16,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 17,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 18,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 19,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -4,
+      "y": 20,
       "z": 6,
       "name": "Rock_Shale"
     },
@@ -2794,6 +3304,36 @@
     },
     {
       "x": -3,
+      "y": 18,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 19,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 20,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 21,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 22,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
       "y": 6,
       "z": -3,
       "name": "Soil_Dirt_Cold"
@@ -2863,6 +3403,48 @@
     },
     {
       "x": -3,
+      "y": 17,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 18,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 19,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 20,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 21,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 22,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 23,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
       "y": 6,
       "z": -2,
       "name": "Soil_Dirt_Cold"
@@ -2925,6 +3507,42 @@
     {
       "x": -3,
       "y": 17,
+      "z": -2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 18,
+      "z": -2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 19,
+      "z": -2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 20,
+      "z": -2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 21,
+      "z": -2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 22,
+      "z": -2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 23,
       "z": -2,
       "name": "Rock_Shale"
     },
@@ -3064,6 +3682,24 @@
     {
       "x": -3,
       "y": 18,
+      "z": 0,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 19,
+      "z": 0,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 20,
+      "z": 0,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 21,
       "z": 0,
       "name": "Rock_Shale"
     },
@@ -3147,6 +3783,30 @@
     },
     {
       "x": -3,
+      "y": 19,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 20,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 21,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 22,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
       "y": 5,
       "z": 2,
       "name": "Soil_Dirt_Cold"
@@ -3219,6 +3879,36 @@
     },
     {
       "x": -3,
+      "y": 18,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 19,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 20,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 21,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 22,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
       "y": 5,
       "z": 3,
       "name": "Soil_Dirt_Cold"
@@ -3270,6 +3960,24 @@
       "y": 15,
       "z": 3,
       "name": "Empty"
+    },
+    {
+      "x": -3,
+      "y": 20,
+      "z": 3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 21,
+      "z": 3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -3,
+      "y": 22,
+      "z": 3,
+      "name": "Rock_Shale"
     },
     {
       "x": -3,
@@ -3724,6 +4432,36 @@
     },
     {
       "x": -2,
+      "y": 18,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 19,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 20,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 21,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 22,
+      "z": -3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
       "y": 6,
       "z": -2,
       "name": "Soil_Dirt_Cold"
@@ -3791,6 +4529,30 @@
     {
       "x": -2,
       "y": 17,
+      "z": -2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 18,
+      "z": -2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 19,
+      "z": -2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 20,
+      "z": -2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 21,
       "z": -2,
       "name": "Rock_Shale"
     },
@@ -4007,6 +4769,24 @@
     {
       "x": -2,
       "y": 18,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 19,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 20,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 21,
       "z": 1,
       "name": "Rock_Shale"
     },
@@ -4093,6 +4873,30 @@
     },
     {
       "x": -2,
+      "y": 19,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 20,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 21,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 22,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
       "y": 5,
       "z": 3,
       "name": "Soil_Dirt_Cold"
@@ -4154,6 +4958,18 @@
     {
       "x": -2,
       "y": 17,
+      "z": 3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 18,
+      "z": 3,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": -2,
+      "y": 19,
       "z": 3,
       "name": "Rock_Shale"
     },
@@ -5080,18 +5896,6 @@
       "y": 16,
       "z": 3,
       "name": "Empty"
-    },
-    {
-      "x": -1,
-      "y": 17,
-      "z": 3,
-      "name": "Rock_Shale"
-    },
-    {
-      "x": -1,
-      "y": 18,
-      "z": 3,
-      "name": "Rock_Shale"
     },
     {
       "x": -1,
@@ -6973,6 +7777,36 @@
     },
     {
       "x": 1,
+      "y": 18,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 1,
+      "y": 19,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 1,
+      "y": 20,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 1,
+      "y": 21,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 1,
+      "y": 22,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 1,
       "y": 5,
       "z": 5,
       "name": "Soil_Dirt_Cold"
@@ -7040,6 +7874,42 @@
     },
     {
       "x": 1,
+      "y": 18,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 1,
+      "y": 19,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 1,
+      "y": 20,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 1,
+      "y": 21,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 1,
+      "y": 22,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 1,
+      "y": 23,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 1,
       "y": 6,
       "z": 6,
       "name": "Soil_Dirt_Cold"
@@ -7067,6 +7937,24 @@
       "y": 12,
       "z": 6,
       "name": "Empty"
+    },
+    {
+      "x": 1,
+      "y": 20,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 1,
+      "y": 21,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 1,
+      "y": 22,
+      "z": 6,
+      "name": "Rock_Shale"
     },
     {
       "x": 1,
@@ -7740,6 +8628,30 @@
     },
     {
       "x": 2,
+      "y": 20,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 21,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 22,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 23,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
       "y": 2,
       "z": 2,
       "name": "Empty"
@@ -7846,6 +8758,24 @@
     {
       "x": 2,
       "y": 19,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 20,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 21,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 22,
       "z": 2,
       "name": "Rock_Shale"
     },
@@ -7996,6 +8926,42 @@
     },
     {
       "x": 2,
+      "y": 18,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 19,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 20,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 21,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 22,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 23,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
       "y": 7,
       "z": 5,
       "name": "Soil_Dirt_Cold"
@@ -8059,6 +9025,42 @@
     },
     {
       "x": 2,
+      "y": 18,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 19,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 20,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 21,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 22,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 23,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
       "y": 7,
       "z": 6,
       "name": "Soil_Dirt_Cold"
@@ -8086,6 +9088,42 @@
       "y": 12,
       "z": 6,
       "name": "Empty"
+    },
+    {
+      "x": 2,
+      "y": 18,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 19,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 20,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 21,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 22,
+      "z": 6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 2,
+      "y": 23,
+      "z": 6,
+      "name": "Rock_Shale"
     },
     {
       "x": 3,
@@ -8171,6 +9209,36 @@
     {
       "x": 3,
       "y": 18,
+      "z": -5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 19,
+      "z": -5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 20,
+      "z": -5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 21,
+      "z": -5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 22,
+      "z": -5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 23,
       "z": -5,
       "name": "Rock_Shale"
     },
@@ -8650,6 +9718,24 @@
     },
     {
       "x": 3,
+      "y": 22,
+      "z": 0,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 23,
+      "z": 0,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 24,
+      "z": 0,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
       "y": 2,
       "z": 1,
       "name": "Empty"
@@ -8764,6 +9850,36 @@
     },
     {
       "x": 3,
+      "y": 21,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 22,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 23,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 24,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 25,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
       "y": 2,
       "z": 2,
       "name": "Empty"
@@ -8873,6 +9989,36 @@
     },
     {
       "x": 3,
+      "y": 20,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 21,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 22,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 23,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 24,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
       "y": 3,
       "z": 3,
       "name": "Empty"
@@ -9011,6 +10157,18 @@
     },
     {
       "x": 3,
+      "y": 21,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 22,
+      "z": 4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
       "y": 8,
       "z": 5,
       "name": "Soil_Dirt_Cold"
@@ -9053,6 +10211,36 @@
     },
     {
       "x": 3,
+      "y": 19,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 20,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 21,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 22,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
+      "y": 23,
+      "z": 5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 3,
       "y": 8,
       "z": 6,
       "name": "Soil_Dirt_Cold"
@@ -9062,6 +10250,24 @@
       "y": 9,
       "z": 6,
       "name": "Empty"
+    },
+    {
+      "x": 4,
+      "y": 21,
+      "z": -6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 22,
+      "z": -6,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 23,
+      "z": -6,
+      "name": "Rock_Shale"
     },
     {
       "x": 4,
@@ -9121,6 +10327,42 @@
     {
       "x": 4,
       "y": 18,
+      "z": -5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 19,
+      "z": -5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 20,
+      "z": -5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 21,
+      "z": -5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 22,
+      "z": -5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 23,
+      "z": -5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 24,
       "z": -5,
       "name": "Rock_Shale"
     },
@@ -9189,6 +10431,36 @@
     },
     {
       "x": 4,
+      "y": 19,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 20,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 21,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 22,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 23,
+      "z": -4,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
       "y": 8,
       "z": -3,
       "name": "Soil_Dirt_Cold"
@@ -9702,6 +10974,36 @@
     },
     {
       "x": 4,
+      "y": 21,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 22,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 23,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 24,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 25,
+      "z": 1,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
       "y": 2,
       "z": 2,
       "name": "Empty"
@@ -9812,6 +11114,24 @@
     {
       "x": 4,
       "y": 20,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 21,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 22,
+      "z": 2,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 4,
+      "y": 23,
       "z": 2,
       "name": "Rock_Shale"
     },
@@ -9940,6 +11260,24 @@
       "y": 14,
       "z": -5,
       "name": "Empty"
+    },
+    {
+      "x": 5,
+      "y": 21,
+      "z": -5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 5,
+      "y": 22,
+      "z": -5,
+      "name": "Rock_Shale"
+    },
+    {
+      "x": 5,
+      "y": 23,
+      "z": -5,
+      "name": "Rock_Shale"
     },
     {
       "x": 5,

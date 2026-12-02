@@ -7,14 +7,29 @@
       "Max" : -0.8
     },
     {
-      "Biome" : "WinterMountains",
+      "Biome" : "CedarTundra",
       "Min" : -0.8,
+      "Max" : -0.5
+    },
+    {
+      "Biome" : "WinterMountains",
+      "Min" : -0.5,
       "Max" : 0
     },
     {
       "Biome" : "GlacierHills",
       "Min" : 0,
       "Max" : 1
+    },
+    {
+      "Biome" : "Spawn_Winterlands",
+      "Min" : 1.9,
+      "Max" : 2.1
+    },
+    {
+      "Biome" : "WinterLand_IntoVoid",
+      "Min" : 2.9,
+      "Max" : 3.1
     }
   ],
   "DefaultBiome": "Basic",
