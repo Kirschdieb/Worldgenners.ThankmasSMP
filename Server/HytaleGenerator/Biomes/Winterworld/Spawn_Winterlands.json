@@ -62,7 +62,7 @@
 						}, {
 							"$NodeId":	"MultiMix.Density-98156ca0-27d7-4b78-bece-31f9222650a8",
 							"Type":	"MultiMix",
-							"ExportAs":	"ThankmasMainTerrain_Spawn",
+							"ExportAs":	"",
 							"Skip":	false,
 							"Inputs":	[{
 									"$NodeId":	"Constant.Density-3c6845d5-0afd-4193-9b37-5bca7b89f32a",
@@ -2058,7 +2058,7 @@
 					"FieldFunction":	{
 						"$NodeId":	"Sum.Density-3e351b1d-8f77-4204-b506-aafa19652321",
 						"Type":	"Sum",
-						"ExportAs":	"IceOnWaterDensGlacier",
+						"ExportAs":	"",
 						"Skip":	false,
 						"Inputs":	[{
 								"$NodeId":	"Normalizer.Density-167f3fdd-a374-41fc-97db-cfa06197b886",
@@ -6080,7 +6080,7 @@
 				"Range":	{
 					"$NodeId":	"Decimal.Range-8d39d644-a760-47ab-9256-beabf7ab9044",
 					"MinInclusive":	-0.05,
-					"MaxExclusive":	0
+					"MaxExclusive":	0.0
 				}
 			}, {
 				"$NodeId":	"Delimiter.DensityDelimited.TintProvider-2b1baac1-f85d-4b7c-8087-2e451dd0c7b3",
@@ -6092,7 +6092,7 @@
 				},
 				"Range":	{
 					"$NodeId":	"Decimal.Range-5d7914fb-3a44-49f8-a453-b65f5d5b283a",
-					"MinInclusive":	0,
+					"MinInclusive":	0.0,
 					"MaxExclusive":	2.0
 				}
 			}]
@@ -7715,6 +7715,24 @@
 				"$Position":	{
 					"$x":	9154,
 					"$y":	3974
+				}
+			},
+			"SimpleHorizontal.MaterialProvider-bbdf5a64-cc5a-4a52-8959-5f6c35b1efd3":	{
+				"$Position":	{
+					"$x":	6691,
+					"$y":	4366
+				}
+			},
+			"Constant.MaterialProvider-f0a085ff-598d-4df9-b695-4f57e02f378d":	{
+				"$Position":	{
+					"$x":	7321,
+					"$y":	4366
+				}
+			},
+			"Material-a8a4212d-4019-4b3a-919d-b2e3a0e8f752":	{
+				"$Position":	{
+					"$x":	7952,
+					"$y":	4366
 				}
 			},
 			"Constant.MaterialProvider-47a5baea-7fc6-4378-a574-8cc25e2c8ba1":	{
@@ -13721,24 +13739,6 @@
 				"$Position":	{
 					"$x":	12257,
 					"$y":	-203
-				}
-			},
-			"SimpleHorizontal.MaterialProvider-bbdf5a64-cc5a-4a52-8959-5f6c35b1efd3":	{
-				"$Position":	{
-					"$x":	6691,
-					"$y":	4366
-				}
-			},
-			"Constant.MaterialProvider-f0a085ff-598d-4df9-b695-4f57e02f378d":	{
-				"$Position":	{
-					"$x":	7321,
-					"$y":	4366
-				}
-			},
-			"Material-a8a4212d-4019-4b3a-919d-b2e3a0e8f752":	{
-				"$Position":	{
-					"$x":	7952,
-					"$y":	4366
 				}
 			}
 		},
