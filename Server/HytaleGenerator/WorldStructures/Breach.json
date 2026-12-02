@@ -9,16 +9,22 @@
     {
       "Biome": "Candy_Cane_Forest",
       "Min": 0,
-      "Max": 0.3
+      "Max": 0.2
     },
     {
-      "Min": 0.3,
+      "Min": 0.2,
       "Biome": "Ice_Spikes",
+      "Max": 0.4
+    },
+    {
+      "Min": 0.4,
+      "Biome": "Floating-Islands",
       "Max": 0.6
     },
     {
+      "Biome": "Christmas-Forest",
       "Min": 0.6,
-      "Biome": "Floating-Islands"
+      "Max": 1
     },
     {
       "Biome": "Breach_Spawn",
