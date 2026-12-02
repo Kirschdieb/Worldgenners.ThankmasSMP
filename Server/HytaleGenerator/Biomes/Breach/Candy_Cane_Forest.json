@@ -2121,6 +2121,10 @@
 							"Type":	"Prefab",
 							"Skip":	false,
 							"WeightedPrefabPaths":	[{
+									"$NodeId":	"WeightedPath.Prefab.Prop-b3f9ee74-b706-4b21-b076-fec64cd7a380",
+									"Path":	"breach_encounter/Meme",
+									"Weight":	0.1
+								}, {
 									"$NodeId":	"WeightedPath.Prefab.Prop-d4323a1d-e64a-4a2f-8c3d-96857dce67ec",
 									"Path":	"breach_encounter/Small",
 									"Weight":	15.0
@@ -4753,6 +4757,12 @@
 				"$Position":	{
 					"$x":	4232,
 					"$y":	20480
+				}
+			},
+			"WeightedPath.Prefab.Prop-b3f9ee74-b706-4b21-b076-fec64cd7a380":	{
+				"$Position":	{
+					"$x":	4420,
+					"$y":	19722
 				}
 			}
 		},
