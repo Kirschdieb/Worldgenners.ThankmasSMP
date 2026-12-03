@@ -2273,26 +2273,36 @@
 					"Skip":	false,
 					"PlacementCap":	1,
 					"Prop":	{
-						"$NodeId":	"Prefab.Prop-128cdbdb-2b29-46b6-99b2-e64c88bf8995",
-						"Type":	"Prefab",
+						"$NodeId":	"RandomRotator.Prop-b989cc7d-97a3-48fd-b777-ad4e44e6fea2",
+						"Type":	"RandomRotator",
 						"Skip":	false,
-						"WeightedPrefabPaths":	[{
-								"$NodeId":	"WeightedPath.Prefab.Prop-9da0c0d1-ecee-4d1b-b80d-bdce7f4397d4",
-								"Path":	"breach_encounter/Meme",
-								"Weight":	0.1
-							}, {
-								"$NodeId":	"WeightedPath.Prefab.Prop-b0b535f0-c406-4b85-ab6e-d9dcb7b33979",
-								"Path":	"breach_encounter/Small",
-								"Weight":	15.0
-							}, {
-								"$NodeId":	"WeightedPath.Prefab.Prop-e4b17a52-7b24-43ce-b060-f10af5a57e76",
-								"Path":	"breach_encounter/Large",
-								"Weight":	1.0
-							}],
-						"LegacyPath":	false,
-						"LoadEntities":	true,
-						"MoldingDirection":	"NONE",
-						"MoldingChildren":	false
+						"HorizontalRotations":	true,
+						"Prop":	{
+							"$NodeId":	"Prefab.Prop-128cdbdb-2b29-46b6-99b2-e64c88bf8995",
+							"Type":	"Prefab",
+							"Skip":	false,
+							"WeightedPrefabPaths":	[{
+									"$NodeId":	"WeightedPath.Prefab.Prop-9da0c0d1-ecee-4d1b-b80d-bdce7f4397d4",
+									"Path":	"breach_encounter/Meme",
+									"Weight":	1
+								}, {
+									"$NodeId":	"WeightedPath.Prefab.Prop-b0b535f0-c406-4b85-ab6e-d9dcb7b33979",
+									"Path":	"breach_encounter/Small",
+									"Weight":	150
+								}, {
+									"$NodeId":	"WeightedPath.Prefab.Prop-e4b17a52-7b24-43ce-b060-f10af5a57e76",
+									"Path":	"breach_encounter/Large",
+									"Weight":	10
+								}, {
+									"$NodeId":	"WeightedPath.Prefab.Prop-f16ef868-f093-4ca3-9833-4f8356e3bfd3",
+									"Path":	"breach_encounter/Massive",
+									"Weight":	3
+								}],
+							"LegacyPath":	false,
+							"LoadEntities":	true,
+							"MoldingDirection":	"NONE",
+							"MoldingChildren":	false
+						}
 					},
 					"Pattern":	{
 						"$NodeId":	"Floor.Pattern-b4608969-c01b-4bf8-bd6b-2cd3ce52eb58",
@@ -4974,27 +4984,39 @@
 					"$y":	26847
 				}
 			},
+			"RandomRotator.Prop-b989cc7d-97a3-48fd-b777-ad4e44e6fea2":	{
+				"$Position":	{
+					"$x":	4547,
+					"$y":	26240
+				}
+			},
 			"Prefab.Prop-128cdbdb-2b29-46b6-99b2-e64c88bf8995":	{
 				"$Position":	{
-					"$x":	5768,
-					"$y":	26293
+					"$x":	5600,
+					"$y":	26140
 				}
 			},
 			"WeightedPath.Prefab.Prop-9da0c0d1-ecee-4d1b-b80d-bdce7f4397d4":	{
 				"$Position":	{
-					"$x":	6548,
-					"$y":	26135
+					"$x":	6380,
+					"$y":	25982
 				}
 			},
 			"WeightedPath.Prefab.Prop-b0b535f0-c406-4b85-ab6e-d9dcb7b33979":	{
 				"$Position":	{
-					"$x":	6548,
-					"$y":	26293
+					"$x":	6380,
+					"$y":	26140
 				}
 			},
 			"WeightedPath.Prefab.Prop-e4b17a52-7b24-43ce-b060-f10af5a57e76":	{
 				"$Position":	{
-					"$x":	6548,
+					"$x":	6380,
+					"$y":	26298
+				}
+			},
+			"WeightedPath.Prefab.Prop-f16ef868-f093-4ca3-9833-4f8356e3bfd3":	{
+				"$Position":	{
+					"$x":	6380,
 					"$y":	26451
 				}
 			},
@@ -5295,10 +5317,10 @@
 			}, {
 				"$Position":	{
 					"$x":	2026.6875,
-					"$y":	26047.4375
+					"$y":	25898.125
 				},
 				"$width":	5551.375,
-				"$height":	2069.3125,
+				"$height":	2218.625,
 				"$name":	"Encounters"
 			}, {
 				"$Position":	{

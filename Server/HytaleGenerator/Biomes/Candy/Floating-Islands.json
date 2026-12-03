@@ -4162,7 +4162,7 @@
 																			"$NodeId":	"PositionsCellNoise.Density-607f33ce-ba12-4d5a-ad08-112df36e9cd0",
 																			"Type":	"PositionsCellNoise",
 																			"Skip":	false,
-																			"MaxDistance":	16,
+																			"MaxDistance":	16.0,
 																			"Positions":	{
 																				"$NodeId":	"Imported.Positions-c35d5ed0-f9ae-4192-92b1-b544ad7bc08f",
 																				"Type":	"Imported",
@@ -4215,12 +4215,12 @@
 																					"Type":	"Manual",
 																					"Points":	[{
 																							"$NodeId":	"CurvePoint.Curve-312343d9-769d-4d93-a86d-53015e8d1e00",
-																							"In":	8,
-																							"Out":	1
+																							"In":	8.0,
+																							"Out":	1.0
 																						}, {
 																							"$NodeId":	"CurvePoint.Curve-6e20cd4b-da32-44b0-9d4f-8fbe26538848",
-																							"In":	12,
-																							"Out":	0
+																							"In":	12.0,
+																							"Out":	0.0
 																						}]
 																				}
 																			},
@@ -6032,30 +6032,40 @@
 					"Skip":	false,
 					"PlacementCap":	1,
 					"Prop":	{
-						"$NodeId":	"Prefab.Prop-55b198d0-ed56-43db-acd3-ee45311a356e",
-						"Type":	"Prefab",
+						"$NodeId":	"RandomRotator.Prop-cbb7684a-8874-4def-8444-5e4cf133b378",
+						"Type":	"RandomRotator",
 						"Skip":	false,
-						"WeightedPrefabPaths":	[{
-								"$NodeId":	"WeightedPath.Prefab.Prop-c5a53f00-7d1e-4756-a918-68f55414d2c2",
-								"Path":	"breach_encounter/Small",
-								"Weight":	15.0
-							}, {
-								"$NodeId":	"WeightedPath.Prefab.Prop-fa6aff2a-1818-4bb2-b5ee-2253f644d452",
-								"Path":	"breach_encounter/Large",
-								"Weight":	2.0
-							}, {
-								"$NodeId":	"WeightedPath.Prefab.Prop-ebd2e425-8b2b-4948-8642-3038d2dddae5",
-								"Path":	"breach_encounter/Meme",
-								"Weight":	0.1
-							}, {
-								"$NodeId":	"WeightedPath.Prefab.Prop-3d491167-bcdb-4328-84e1-174d5cd193a2",
-								"Path":	"Gingerbread_House",
-								"Weight":	15.0
-							}],
-						"LegacyPath":	false,
-						"LoadEntities":	true,
-						"MoldingDirection":	"NONE",
-						"MoldingChildren":	false
+						"HorizontalRotations":	true,
+						"Prop":	{
+							"$NodeId":	"Prefab.Prop-55b198d0-ed56-43db-acd3-ee45311a356e",
+							"Type":	"Prefab",
+							"Skip":	false,
+							"WeightedPrefabPaths":	[{
+									"$NodeId":	"WeightedPath.Prefab.Prop-744f8e35-b001-4627-8ff1-c1f3533defe8",
+									"Path":	"breach_encounter/Massive",
+									"Weight":	1
+								}, {
+									"$NodeId":	"WeightedPath.Prefab.Prop-c5a53f00-7d1e-4756-a918-68f55414d2c2",
+									"Path":	"breach_encounter/Small",
+									"Weight":	150
+								}, {
+									"$NodeId":	"WeightedPath.Prefab.Prop-fa6aff2a-1818-4bb2-b5ee-2253f644d452",
+									"Path":	"breach_encounter/Large",
+									"Weight":	20
+								}, {
+									"$NodeId":	"WeightedPath.Prefab.Prop-ebd2e425-8b2b-4948-8642-3038d2dddae5",
+									"Path":	"breach_encounter/Meme",
+									"Weight":	1
+								}, {
+									"$NodeId":	"WeightedPath.Prefab.Prop-3d491167-bcdb-4328-84e1-174d5cd193a2",
+									"Path":	"Gingerbread_House",
+									"Weight":	150
+								}],
+							"LegacyPath":	false,
+							"LoadEntities":	true,
+							"MoldingDirection":	"NONE",
+							"MoldingChildren":	false
+						}
 					},
 					"Pattern":	{
 						"$NodeId":	"Floor.Pattern-4f09bfc3-858f-498f-a55f-a0f9b8427268",
@@ -6113,7 +6123,7 @@
 		}, {
 			"$NodeId":	"Runtime-072a2673-7615-4cbb-9e68-24be734809b4",
 			"Skip":	false,
-			"Runtime":	0,
+			"Runtime":	1,
 			"ContextPrecision":	"Biome",
 			"PropDistribution":	{
 				"$NodeId":	"Union.PropDistribution-b5af6c46-557c-4f02-91ed-65884a654270",
@@ -12153,6 +12163,12 @@
 					"$y":	61167
 				}
 			},
+			"Mix.Density-11f300ea-a590-4a00-9939-cc318078839d":	{
+				"$Position":	{
+					"$x":	8425,
+					"$y":	61362
+				}
+			},
 			"Normalizer.Density-ed5ba72b-f152-4ec4-b98d-2a2878076edc":	{
 				"$Position":	{
 					"$x":	9940,
@@ -12163,6 +12179,102 @@
 				"$Position":	{
 					"$x":	10600,
 					"$y":	60991
+				}
+			},
+			"YOverride.Density-bd6f1733-9a67-446e-bf64-19ef6ea5059a":	{
+				"$Position":	{
+					"$x":	10397,
+					"$y":	61654
+				}
+			},
+			"Cache.Density-5f0dcddd-b0be-48d2-a56e-6803a6763faa":	{
+				"$Position":	{
+					"$x":	11065,
+					"$y":	61654
+				}
+			},
+			"PositionsCellNoise.Density-607f33ce-ba12-4d5a-ad08-112df36e9cd0":	{
+				"$Position":	{
+					"$x":	11679,
+					"$y":	61654
+				}
+			},
+			"Imported.Positions-c35d5ed0-f9ae-4192-92b1-b544ad7bc08f":	{
+				"$Position":	{
+					"$x":	12392,
+					"$y":	61560
+				}
+			},
+			"CellValue.ReturnType.PositionsCellNoise.Density-2ba6c4ee-7bfd-4718-b0e3-2300b5df3ec9":	{
+				"$Position":	{
+					"$x":	12394,
+					"$y":	61860
+				}
+			},
+			"Imported.Density-3e2b3818-71a7-4d93-bd84-36ee68d06b34":	{
+				"$Position":	{
+					"$x":	12837,
+					"$y":	61860
+				}
+			},
+			"DistanceFunction.PositionsCellNoise.Density-340b4258-70c5-4a3f-b634-e69b1a15da73":	{
+				"$Position":	{
+					"$x":	12432,
+					"$y":	61693
+				}
+			},
+			"YOverride.Density-0b1b1e69-54d5-4677-abd7-284d1ad811a4":	{
+				"$Position":	{
+					"$x":	10190,
+					"$y":	62594
+				}
+			},
+			"Cache.Density-da4eac60-1d34-49e2-a3a9-93e9dd08d655":	{
+				"$Position":	{
+					"$x":	10857,
+					"$y":	62594
+				}
+			},
+			"PositionsCellNoise.Density-d956357b-5103-4d82-89e7-f79f2f1d5b5b":	{
+				"$Position":	{
+					"$x":	11471,
+					"$y":	62594
+				}
+			},
+			"Imported.Positions-2c08a011-f7e3-4508-9b8b-3e8bf9eac82c":	{
+				"$Position":	{
+					"$x":	12184,
+					"$y":	62499
+				}
+			},
+			"Curve.ReturnType.PositionsCellNoise.Density-11846f57-512e-448c-b2ad-06114957f23e":	{
+				"$Position":	{
+					"$x":	12268,
+					"$y":	62834
+				}
+			},
+			"Manual.Curve-fca91cf2-82c5-4a94-b75d-71f8fe5ba71f":	{
+				"$Position":	{
+					"$x":	12517,
+					"$y":	62768
+				}
+			},
+			"CurvePoint.Curve-312343d9-769d-4d93-a86d-53015e8d1e00":	{
+				"$Position":	{
+					"$x":	13414,
+					"$y":	62765
+				}
+			},
+			"CurvePoint.Curve-6e20cd4b-da32-44b0-9d4f-8fbe26538848":	{
+				"$Position":	{
+					"$x":	13416,
+					"$y":	62969
+				}
+			},
+			"DistanceFunction.PositionsCellNoise.Density-79b1f7e1-c1d4-4f6c-acd0-c65bca5bf741":	{
+				"$Position":	{
+					"$x":	12224,
+					"$y":	62633
 				}
 			},
 			"CurveMapper.Density-078541e1-563e-4ac7-a15f-7786f6386cf5":	{
@@ -14171,14 +14283,26 @@
 			},
 			"Locator.Prop-0b15a3ff-f459-46b7-817d-623ab3e39948":	{
 				"$Position":	{
-					"$x":	-9942,
-					"$y":	68599
+					"$x":	-10040,
+					"$y":	68565
+				}
+			},
+			"RandomRotator.Prop-cbb7684a-8874-4def-8444-5e4cf133b378":	{
+				"$Position":	{
+					"$x":	-9059,
+					"$y":	68377
 				}
 			},
 			"Prefab.Prop-55b198d0-ed56-43db-acd3-ee45311a356e":	{
 				"$Position":	{
-					"$x":	-7957,
+					"$x":	-7956,
 					"$y":	68045
+				}
+			},
+			"WeightedPath.Prefab.Prop-744f8e35-b001-4627-8ff1-c1f3533defe8":	{
+				"$Position":	{
+					"$x":	-7177,
+					"$y":	67887
 				}
 			},
 			"WeightedPath.Prefab.Prop-c5a53f00-7d1e-4756-a918-68f55414d2c2":	{
@@ -17377,108 +17501,6 @@
 				"$Position":	{
 					"$x":	8549,
 					"$y":	77836
-				}
-			},
-			"Mix.Density-11f300ea-a590-4a00-9939-cc318078839d":	{
-				"$Position":	{
-					"$x":	8425,
-					"$y":	61362
-				}
-			},
-			"YOverride.Density-bd6f1733-9a67-446e-bf64-19ef6ea5059a":	{
-				"$Position":	{
-					"$x":	10397,
-					"$y":	61654
-				}
-			},
-			"Cache.Density-5f0dcddd-b0be-48d2-a56e-6803a6763faa":	{
-				"$Position":	{
-					"$x":	11065,
-					"$y":	61654
-				}
-			},
-			"PositionsCellNoise.Density-607f33ce-ba12-4d5a-ad08-112df36e9cd0":	{
-				"$Position":	{
-					"$x":	11679,
-					"$y":	61654
-				}
-			},
-			"Imported.Positions-c35d5ed0-f9ae-4192-92b1-b544ad7bc08f":	{
-				"$Position":	{
-					"$x":	12392,
-					"$y":	61560
-				}
-			},
-			"DistanceFunction.PositionsCellNoise.Density-340b4258-70c5-4a3f-b634-e69b1a15da73":	{
-				"$Position":	{
-					"$x":	12432,
-					"$y":	61693
-				}
-			},
-			"CellValue.ReturnType.PositionsCellNoise.Density-2ba6c4ee-7bfd-4718-b0e3-2300b5df3ec9":	{
-				"$Position":	{
-					"$x":	12394,
-					"$y":	61860
-				}
-			},
-			"Imported.Density-3e2b3818-71a7-4d93-bd84-36ee68d06b34":	{
-				"$Position":	{
-					"$x":	12837,
-					"$y":	61860
-				}
-			},
-			"YOverride.Density-0b1b1e69-54d5-4677-abd7-284d1ad811a4":	{
-				"$Position":	{
-					"$x":	10190,
-					"$y":	62594
-				}
-			},
-			"Cache.Density-da4eac60-1d34-49e2-a3a9-93e9dd08d655":	{
-				"$Position":	{
-					"$x":	10857,
-					"$y":	62594
-				}
-			},
-			"PositionsCellNoise.Density-d956357b-5103-4d82-89e7-f79f2f1d5b5b":	{
-				"$Position":	{
-					"$x":	11471,
-					"$y":	62594
-				}
-			},
-			"Imported.Positions-2c08a011-f7e3-4508-9b8b-3e8bf9eac82c":	{
-				"$Position":	{
-					"$x":	12184,
-					"$y":	62499
-				}
-			},
-			"DistanceFunction.PositionsCellNoise.Density-79b1f7e1-c1d4-4f6c-acd0-c65bca5bf741":	{
-				"$Position":	{
-					"$x":	12224,
-					"$y":	62633
-				}
-			},
-			"Curve.ReturnType.PositionsCellNoise.Density-11846f57-512e-448c-b2ad-06114957f23e":	{
-				"$Position":	{
-					"$x":	12268,
-					"$y":	62834
-				}
-			},
-			"Manual.Curve-fca91cf2-82c5-4a94-b75d-71f8fe5ba71f":	{
-				"$Position":	{
-					"$x":	12517,
-					"$y":	62768
-				}
-			},
-			"CurvePoint.Curve-312343d9-769d-4d93-a86d-53015e8d1e00":	{
-				"$Position":	{
-					"$x":	13414,
-					"$y":	62765
-				}
-			},
-			"CurvePoint.Curve-6e20cd4b-da32-44b0-9d4f-8fbe26538848":	{
-				"$Position":	{
-					"$x":	13416,
-					"$y":	62969
 				}
 			}
 		},
