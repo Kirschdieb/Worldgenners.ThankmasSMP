@@ -2123,15 +2123,19 @@
 							"WeightedPrefabPaths":	[{
 									"$NodeId":	"WeightedPath.Prefab.Prop-b3f9ee74-b706-4b21-b076-fec64cd7a380",
 									"Path":	"breach_encounter/Meme",
-									"Weight":	0.1
+									"Weight":	1
 								}, {
 									"$NodeId":	"WeightedPath.Prefab.Prop-d4323a1d-e64a-4a2f-8c3d-96857dce67ec",
 									"Path":	"breach_encounter/Small",
-									"Weight":	15.0
+									"Weight":	150
 								}, {
 									"$NodeId":	"WeightedPath.Prefab.Prop-fe11cfc7-7322-4ad9-9bb9-e0c4ea3bb68e",
 									"Path":	"breach_encounter/Large",
-									"Weight":	1.0
+									"Weight":	10
+								}, {
+									"$NodeId":	"WeightedPath.Prefab.Prop-33cdc546-d22b-44b6-b7ac-a7229460e3a7",
+									"Path":	"breach_encounter/Massive",
+									"Weight":	3
 								}],
 							"LegacyPath":	false,
 							"LoadEntities":	true,
@@ -4603,6 +4607,12 @@
 					"$y":	19873
 				}
 			},
+			"WeightedPath.Prefab.Prop-b3f9ee74-b706-4b21-b076-fec64cd7a380":	{
+				"$Position":	{
+					"$x":	4420,
+					"$y":	19722
+				}
+			},
 			"WeightedPath.Prefab.Prop-d4323a1d-e64a-4a2f-8c3d-96857dce67ec":	{
 				"$Position":	{
 					"$x":	4420,
@@ -4613,6 +4623,12 @@
 				"$Position":	{
 					"$x":	4420,
 					"$y":	20038
+				}
+			},
+			"WeightedPath.Prefab.Prop-33cdc546-d22b-44b6-b7ac-a7229460e3a7":	{
+				"$Position":	{
+					"$x":	4420,
+					"$y":	20196
 				}
 			},
 			"Floor.Pattern-3367ab07-ec31-4e65-b3de-3bbda54177b9":	{
@@ -4716,54 +4732,6 @@
 					"$x":	12416,
 					"$y":	-11593
 				}
-			},
-			"Mask.Prop-b79e6106-21f6-4fff-a3f5-55b26e12332f":	{
-				"$Position":	{
-					"$x":	2296,
-					"$y":	19958
-				}
-			},
-			"BlockMask-84551ddb-08a2-4e0c-bfe4-070e0df09363":	{
-				"$Position":	{
-					"$x":	2872,
-					"$y":	20327
-				}
-			},
-			"Rule.BlockMask-d3e37506-6cab-4e77-9acf-de309fd3a687":	{
-				"$Position":	{
-					"$x":	3501,
-					"$y":	20346
-				}
-			},
-			"BlockSet.BlockMask-9e700f38-a280-49e6-8fd1-e12decef6177":	{
-				"$Position":	{
-					"$x":	3772,
-					"$y":	20281
-				}
-			},
-			"Material-567f5752-0e3b-47a9-b0a0-4d5083b4268f":	{
-				"$Position":	{
-					"$x":	4232,
-					"$y":	20260
-				}
-			},
-			"BlockSet.BlockMask-13ba5b28-2f62-4d58-841e-5711b96085e5":	{
-				"$Position":	{
-					"$x":	3772,
-					"$y":	20480
-				}
-			},
-			"Material-3053deef-aaad-47bd-bf2c-cfa619991ea0":	{
-				"$Position":	{
-					"$x":	4232,
-					"$y":	20480
-				}
-			},
-			"WeightedPath.Prefab.Prop-b3f9ee74-b706-4b21-b076-fec64cd7a380":	{
-				"$Position":	{
-					"$x":	4420,
-					"$y":	19722
-				}
 			}
 		},
 		"$FloatingNodes":	[{
@@ -4800,44 +4768,16 @@
 				"Type":	"Imported",
 				"Skip":	false,
 				"Name":	"Candy_Cane_Terrain"
-			}, {
-				"$NodeId":	"Mask.Prop-b79e6106-21f6-4fff-a3f5-55b26e12332f",
-				"Type":	"Mask",
-				"Skip":	false,
-				"Mask":	{
-					"$NodeId":	"BlockMask-84551ddb-08a2-4e0c-bfe4-070e0df09363",
-					"Advanced":	[{
-							"$NodeId":	"Rule.BlockMask-d3e37506-6cab-4e77-9acf-de309fd3a687",
-							"Source":	{
-								"$NodeId":	"BlockSet.BlockMask-9e700f38-a280-49e6-8fd1-e12decef6177",
-								"Inclusive":	true,
-								"Materials":	[{
-										"$NodeId":	"Material-567f5752-0e3b-47a9-b0a0-4d5083b4268f",
-										"Solid":	"Empty",
-										"SolidBottomUp":	false
-									}]
-							},
-							"CanReplace":	{
-								"$NodeId":	"BlockSet.BlockMask-13ba5b28-2f62-4d58-841e-5711b96085e5",
-								"Inclusive":	true,
-								"Materials":	[{
-										"$NodeId":	"Material-3053deef-aaad-47bd-bf2c-cfa619991ea0",
-										"Solid":	"Rock_Shale",
-										"SolidBottomUp":	false
-									}]
-							}
-						}]
-				}
 			}],
 		"$Links":	{
 		},
 		"$Groups":	[{
 				"$Position":	{
 					"$x":	-116.125,
-					"$y":	19680
+					"$y":	19448.375
 				},
 				"$width":	5600.5,
-				"$height":	1906.125,
+				"$height":	2137.75,
 				"$name":	"Encounters"
 			}, {
 				"$Position":	{
