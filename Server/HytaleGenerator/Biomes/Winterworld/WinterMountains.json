@@ -6483,175 +6483,773 @@
 			"Runtime":	0,
 			"ContextPrecision":	"Biome",
 			"PropDistribution":	{
-				"$NodeId":	"Constant.PropDistribution-826a422d-5706-4046-aada-154b956a0538",
-				"Type":	"Constant",
+				"$NodeId":	"Union.PropDistribution-2dffc073-918c-45fa-a8ca-f9f3b7194c96",
+				"Type":	"Union",
+				"ExportAs":	"Winter_Mountains_Stalak",
 				"Skip":	false,
-				"Positions":	{
-					"$NodeId":	"Occurrence.Positions-b22ecaee-0a1c-4551-b4aa-8afc03f8da36",
-					"Type":	"Occurrence",
-					"ExportAs":	"WinterMountains_CaveFolliage_1",
-					"Skip":	false,
-					"FieldFunction":	{
-						"$NodeId":	"Sum.Density-4bffcc55-5b8a-4060-9bd3-99ec49e95e80",
-						"Type":	"Sum",
+				"PropDistributions":	[{
+						"$NodeId":	"Constant.PropDistribution-826a422d-5706-4046-aada-154b956a0538",
+						"Type":	"Constant",
 						"Skip":	false,
-						"Inputs":	[{
-								"$NodeId":	"Normalizer.Density-1f0c8509-2104-4fc2-9599-fffb0f5592d7",
-								"Type":	"Normalizer",
-								"Skip":	false,
-								"FromMin":	0.0,
-								"FromMax":	1.4,
-								"ToMin":	0.0,
-								"ToMax":	0.5,
-								"Inputs":	[{
-										"$NodeId":	"Imported.Density-3a3575da-8268-4a81-ac6d-e8415de58327",
-										"Type":	"Imported",
-										"Skip":	false,
-										"Name":	"WinterMountains_Stalak_Main"
-									}]
-							}, {
-								"$NodeId":	"Normalizer.Density-928c0e01-f776-4bc4-a7bd-d626d9a18046",
-								"Type":	"Normalizer",
-								"Skip":	false,
-								"FromMin":	-1.0,
-								"FromMax":	1.0,
-								"ToMin":	0.01,
-								"ToMax":	0.08,
-								"Inputs":	[{
-										"$NodeId":	"SimplexNoise2D.Density-19d3cbe8-5951-4fbf-bfaa-6a02122977f8",
-										"Type":	"SimplexNoise2D",
-										"Skip":	false,
-										"Lacunarity":	2.0,
-										"Persistence":	0.5,
-										"Octaves":	2,
-										"Scale":	50.0
-									}]
-							}]
-					},
-					"Positions":	{
-						"$NodeId":	"SquareGrid2d.Positions-97c0da86-209c-4dea-87dc-7c3b2fefa350",
-						"Type":	"SquareGrid2d",
-						"Skip":	false
-					}
-				},
-				"Prop":	{
-					"$NodeId":	"Locator.Prop-7ac9b423-b812-443a-b7ca-ffe262110b02",
-					"Type":	"Locator",
-					"Skip":	false,
-					"PlacementCap":	1,
-					"Prop":	{
-						"$NodeId":	"Weighted.Prop-ca10115b-e83f-4f34-900b-ca5f52b8749d",
-						"Type":	"Weighted",
-						"Skip":	false,
-						"Entries":	[{
-								"$NodeId":	"Entry.Weighted.Prop-516dd809-9f57-4949-9806-765e032cfdd2",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-bf7dbac0-f77b-4ffc-bd9c-2bb67f6ff6fc",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-99e53b5d-25c1-485d-84a0-a784d2f373b4",
-											"Material":	{
-												"$NodeId":	"Material-e7eb2a12-583b-483b-b280-621ac1a71e98",
-												"Solid":	"Rock_Stone_Stalactite_Small",
-												"SolidBottomUp":	false,
-												"SolidRotation":	{
-													"$NodeId":	"OrthogonalRotation.Rotation-30986a57-d993-4c46-9b7c-fecb094aa55c",
-													"Yaw":	"None",
-													"Pitch":	"OneEighty",
-													"Roll":	"None"
-												}
-											}
-										}]
-								},
-								"Weight":	0.5
-							}, {
-								"$NodeId":	"Entry.Weighted.Prop-99ae8a4c-d104-4138-b387-c6296875f47b",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-3a251ee2-099d-46b0-b062-84786717750b",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-5097c873-3b7e-42dc-86ef-fb0d45c81d33",
-											"Material":	{
-												"$NodeId":	"Material-4f74ec2a-05f7-491c-8355-e90d81129c30",
-												"Solid":	"Rock_Stone_Stalactite_Large",
-												"SolidBottomUp":	false,
-												"SolidRotation":	{
-													"$NodeId":	"OrthogonalRotation.Rotation-f5de41f2-f9b9-4b50-90d3-81143b82babe",
-													"Yaw":	"None",
-													"Pitch":	"OneEighty",
-													"Roll":	"None"
-												}
-											}
-										}]
-								},
-								"Weight":	0.35
-							}, {
-								"$NodeId":	"Entry.Weighted.Prop-88f7a3d3-c0eb-4e10-97c0-78b76db6fa6a",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-9e97f6aa-b501-4231-9efb-ee54c5bfb2f7",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-9fb38307-cc1b-4b75-872e-cd1cd57e122c",
-											"Material":	{
-												"$NodeId":	"Material-e2ad24e3-0fc3-4a65-bb81-8af88ba937de",
-												"Solid":	"Plant_Flower_Orchid_Blue",
-												"SolidBottomUp":	false,
-												"SolidRotation":	{
-													"$NodeId":	"OrthogonalRotation.Rotation-48666027-3fd0-4eef-ba40-cd408cfee0ef",
-													"Yaw":	"None",
-													"Pitch":	"OneEighty",
-													"Roll":	"None"
-												}
-											}
-										}]
-								},
-								"Weight":	0.03
-							}]
-					},
-					"Pattern":	{
-						"$NodeId":	"Ceiling.Pattern-400ebda1-0b3d-49a8-8ba5-4ddacff7a8d3",
-						"Type":	"Ceiling",
-						"Skip":	false,
-						"Ceiling":	{
-							"$NodeId":	"BlockSet.Pattern-83538b60-4572-413f-9140-f0cd53fa6b30",
-							"Type":	"BlockSet",
+						"Positions":	{
+							"$NodeId":	"Occurrence.Positions-b22ecaee-0a1c-4551-b4aa-8afc03f8da36",
+							"Type":	"Occurrence",
+							"ExportAs":	"WinterMountains_CaveFolliage_1",
 							"Skip":	false,
-							"BlockSet":	{
-								"$NodeId":	"BlockSet.BlockMask-4e536207-7880-458b-a943-e442b7a4acfe",
-								"Inclusive":	true,
-								"Materials":	[{
-										"$NodeId":	"Material-985bca79-a693-485e-aa97-ae3432879607",
-										"Solid":	"Rock_Stone",
-										"SolidBottomUp":	false
+							"FieldFunction":	{
+								"$NodeId":	"Sum.Density-4bffcc55-5b8a-4060-9bd3-99ec49e95e80",
+								"Type":	"Sum",
+								"Skip":	false,
+								"Inputs":	[{
+										"$NodeId":	"Normalizer.Density-1f0c8509-2104-4fc2-9599-fffb0f5592d7",
+										"Type":	"Normalizer",
+										"Skip":	false,
+										"FromMin":	0.0,
+										"FromMax":	1.4,
+										"ToMin":	0.0,
+										"ToMax":	0.5,
+										"Inputs":	[{
+												"$NodeId":	"Imported.Density-3a3575da-8268-4a81-ac6d-e8415de58327",
+												"Type":	"Imported",
+												"Skip":	false,
+												"Name":	"WinterMountains_Stalak_Main"
+											}]
+									}, {
+										"$NodeId":	"Normalizer.Density-928c0e01-f776-4bc4-a7bd-d626d9a18046",
+										"Type":	"Normalizer",
+										"Skip":	false,
+										"FromMin":	-1.0,
+										"FromMax":	1.0,
+										"ToMin":	0.01,
+										"ToMax":	0.08,
+										"Inputs":	[{
+												"$NodeId":	"SimplexNoise2D.Density-19d3cbe8-5951-4fbf-bfaa-6a02122977f8",
+												"Type":	"SimplexNoise2D",
+												"Skip":	false,
+												"Lacunarity":	2.0,
+												"Persistence":	0.5,
+												"Octaves":	2,
+												"Scale":	50.0
+											}]
 									}]
+							},
+							"Positions":	{
+								"$NodeId":	"SquareGrid2d.Positions-97c0da86-209c-4dea-87dc-7c3b2fefa350",
+								"Type":	"SquareGrid2d",
+								"Skip":	false
 							}
 						},
-						"Origin":	{
-							"$NodeId":	"BlockType.Pattern-69fa7d4a-ca7b-42da-8aa2-85da5dbaf9f6",
-							"Type":	"BlockType",
+						"Prop":	{
+							"$NodeId":	"Locator.Prop-7ac9b423-b812-443a-b7ca-ffe262110b02",
+							"Type":	"Locator",
 							"Skip":	false,
-							"Material":	{
-								"$NodeId":	"Material-60531e4f-3532-4321-8c68-9df044259ecc",
-								"SolidBottomUp":	false
+							"PlacementCap":	1,
+							"Prop":	{
+								"$NodeId":	"Weighted.Prop-ca10115b-e83f-4f34-900b-ca5f52b8749d",
+								"Type":	"Weighted",
+								"Skip":	false,
+								"Entries":	[{
+										"$NodeId":	"Entry.Weighted.Prop-516dd809-9f57-4949-9806-765e032cfdd2",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-bf7dbac0-f77b-4ffc-bd9c-2bb67f6ff6fc",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-99e53b5d-25c1-485d-84a0-a784d2f373b4",
+													"Material":	{
+														"$NodeId":	"Material-e7eb2a12-583b-483b-b280-621ac1a71e98",
+														"Solid":	"Rock_Stone_Stalactite_Small",
+														"SolidBottomUp":	false,
+														"SolidRotation":	{
+															"$NodeId":	"OrthogonalRotation.Rotation-30986a57-d993-4c46-9b7c-fecb094aa55c",
+															"Yaw":	"None",
+															"Pitch":	"OneEighty",
+															"Roll":	"None"
+														}
+													}
+												}]
+										},
+										"Weight":	0.5
+									}, {
+										"$NodeId":	"Entry.Weighted.Prop-99ae8a4c-d104-4138-b387-c6296875f47b",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-3a251ee2-099d-46b0-b062-84786717750b",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-5097c873-3b7e-42dc-86ef-fb0d45c81d33",
+													"Material":	{
+														"$NodeId":	"Material-4f74ec2a-05f7-491c-8355-e90d81129c30",
+														"Solid":	"Rock_Stone_Stalactite_Large",
+														"SolidBottomUp":	false,
+														"SolidRotation":	{
+															"$NodeId":	"OrthogonalRotation.Rotation-f5de41f2-f9b9-4b50-90d3-81143b82babe",
+															"Yaw":	"None",
+															"Pitch":	"OneEighty",
+															"Roll":	"None"
+														}
+													}
+												}]
+										},
+										"Weight":	0.35
+									}, {
+										"$NodeId":	"Entry.Weighted.Prop-88f7a3d3-c0eb-4e10-97c0-78b76db6fa6a",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-9e97f6aa-b501-4231-9efb-ee54c5bfb2f7",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-9fb38307-cc1b-4b75-872e-cd1cd57e122c",
+													"Material":	{
+														"$NodeId":	"Material-e2ad24e3-0fc3-4a65-bb81-8af88ba937de",
+														"Solid":	"Plant_Flower_Orchid_Blue",
+														"SolidBottomUp":	false,
+														"SolidRotation":	{
+															"$NodeId":	"OrthogonalRotation.Rotation-48666027-3fd0-4eef-ba40-cd408cfee0ef",
+															"Yaw":	"None",
+															"Pitch":	"OneEighty",
+															"Roll":	"None"
+														}
+													}
+												}]
+										},
+										"Weight":	0.03
+									}]
+							},
+							"Pattern":	{
+								"$NodeId":	"Ceiling.Pattern-400ebda1-0b3d-49a8-8ba5-4ddacff7a8d3",
+								"Type":	"Ceiling",
+								"Skip":	false,
+								"Ceiling":	{
+									"$NodeId":	"BlockSet.Pattern-83538b60-4572-413f-9140-f0cd53fa6b30",
+									"Type":	"BlockSet",
+									"Skip":	false,
+									"BlockSet":	{
+										"$NodeId":	"BlockSet.BlockMask-4e536207-7880-458b-a943-e442b7a4acfe",
+										"Inclusive":	true,
+										"Materials":	[{
+												"$NodeId":	"Material-985bca79-a693-485e-aa97-ae3432879607",
+												"Solid":	"Rock_Stone",
+												"SolidBottomUp":	false
+											}]
+									}
+								},
+								"Origin":	{
+									"$NodeId":	"BlockType.Pattern-69fa7d4a-ca7b-42da-8aa2-85da5dbaf9f6",
+									"Type":	"BlockType",
+									"Skip":	false,
+									"Material":	{
+										"$NodeId":	"Material-60531e4f-3532-4321-8c68-9df044259ecc",
+										"SolidBottomUp":	false
+									}
+								}
+							},
+							"Scanner":	{
+								"$NodeId":	"Linear.Scanner-d863e2a0-5bc8-486e-97fb-dc2931f2fe6d",
+								"Type":	"Linear",
+								"Skip":	false,
+								"Axis":	"Y",
+								"AscendingOrder":	false,
+								"Range":	{
+									"$NodeId":	"Integer.Range-61898ed1-a68d-4cea-95c0-2a22b980539f",
+									"MinInclusive":	70,
+									"MaxExclusive":	170
+								}
 							}
 						}
-					},
-					"Scanner":	{
-						"$NodeId":	"Linear.Scanner-d863e2a0-5bc8-486e-97fb-dc2931f2fe6d",
-						"Type":	"Linear",
+					}, {
+						"$NodeId":	"Constant.PropDistribution-85ca43fe-39b3-4d67-b7e2-eee5959d4c1a",
+						"Type":	"Constant",
+						"ExportAs":	"",
 						"Skip":	false,
-						"Axis":	"Y",
-						"AscendingOrder":	false,
-						"Range":	{
-							"$NodeId":	"Integer.Range-61898ed1-a68d-4cea-95c0-2a22b980539f",
-							"MinInclusive":	70,
-							"MaxExclusive":	170
+						"Positions":	{
+							"$NodeId":	"Imported.Positions-42733ed5-4352-4b5c-92d2-9786e5b75fff",
+							"Type":	"Imported",
+							"Name":	"WinterMountains_CaveFolliage_1",
+							"Skip":	false
+						},
+						"Prop":	{
+							"$NodeId":	"Locator.Prop-652eb94b-7954-4fbb-9de3-fb7ed0148456",
+							"Type":	"Locator",
+							"Skip":	false,
+							"PlacementCap":	1,
+							"Prop":	{
+								"$NodeId":	"Weighted.Prop-35d71d9d-f907-4f89-9e6d-10be08d4ab2e",
+								"Type":	"Weighted",
+								"Skip":	false,
+								"Entries":	[{
+										"$NodeId":	"Entry.Weighted.Prop-a6607e76-071d-47c0-a038-2677b89258d3",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-ef6a6849-b54c-41ab-953b-d741cce833f2",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-7a587c88-3cff-4b4f-adfb-a60ebe06b85e",
+													"Material":	{
+														"$NodeId":	"Material-7747d47a-4076-4639-8c98-5cb94ea08fc4",
+														"Solid":	"Rock_Stone_Stalactite_Small",
+														"SolidBottomUp":	false
+													}
+												}]
+										},
+										"Weight":	0.6
+									}, {
+										"$NodeId":	"Entry.Weighted.Prop-50ea5cf4-f39e-4d6b-baca-5965d62cced0",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-a43bf1b3-c91c-4fdc-ae94-76ddf65ffe10",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-ebe6cacf-30c5-4acc-a900-c4829fa59c0d",
+													"Material":	{
+														"$NodeId":	"Material-9df53292-2838-4655-a8aa-47e6a8216615",
+														"Solid":	"Rock_Stone_Stalactite_Large",
+														"SolidBottomUp":	false
+													}
+												}]
+										},
+										"Weight":	0.35
+									}, {
+										"$NodeId":	"Entry.Weighted.Prop-d89aac5a-46c1-4c1a-b76c-a200d19f6e05",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-4677d7ca-a0d7-4b66-b7bb-86db8787983c",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-dfc49af5-c6fc-4910-b992-5a008968eeb7",
+													"Material":	{
+														"$NodeId":	"Material-4a7b0ebd-b137-41af-bdeb-e89454a094a1",
+														"Solid":	"Rubble_Stone",
+														"SolidBottomUp":	false
+													}
+												}]
+										},
+										"Weight":	0.15
+									}]
+							},
+							"Pattern":	{
+								"$NodeId":	"Floor.Pattern-cf1b8fef-796e-410b-93d3-3fcd239a9213",
+								"Type":	"Floor",
+								"Skip":	false,
+								"Origin":	{
+									"$NodeId":	"BlockType.Pattern-e7815781-fb71-404c-ba12-569300c3f349",
+									"Type":	"BlockType",
+									"Skip":	false,
+									"Material":	{
+										"$NodeId":	"Material-f34983f7-8846-4969-a906-da40ff049d03",
+										"Solid":	"",
+										"SolidBottomUp":	false
+									}
+								},
+								"Floor":	{
+									"$NodeId":	"BlockSet.Pattern-26a67bf5-5821-4048-9c29-487732aa6ca9",
+									"Type":	"BlockSet",
+									"Skip":	false,
+									"BlockSet":	{
+										"$NodeId":	"BlockSet.BlockMask-befa9901-a4ba-4152-b51c-983a9ca1157b",
+										"Inclusive":	true,
+										"Materials":	[{
+												"$NodeId":	"Material-2951eb6e-0d2d-4fcd-99ea-a2ee11df7908",
+												"Solid":	"Rock_Stone",
+												"SolidBottomUp":	false
+											}]
+									}
+								}
+							},
+							"Scanner":	{
+								"$NodeId":	"Linear.Scanner-fec4fc86-9005-462c-83cd-e325cbcc7232",
+								"Type":	"Linear",
+								"Skip":	false,
+								"Axis":	"Y",
+								"AscendingOrder":	false,
+								"Range":	{
+									"$NodeId":	"Integer.Range-056f528f-2c3f-4245-aa30-5d8df5e6b5c2",
+									"MinInclusive":	60,
+									"MaxExclusive":	160
+								}
+							}
 						}
-					}
-				}
+					}, {
+						"$NodeId":	"Constant.PropDistribution-8b9b7d4f-17de-4aca-b392-dabc85385013",
+						"Type":	"Constant",
+						"Skip":	false,
+						"Positions":	{
+							"$NodeId":	"Imported.Positions-fd896601-620a-45b1-942d-33dfa517d725",
+							"Type":	"Imported",
+							"Name":	"WinterMountains_CaveFolliage_1",
+							"Skip":	false
+						},
+						"Prop":	{
+							"$NodeId":	"Locator.Prop-24f3301c-5fc7-400e-be85-52fd1f805757",
+							"Type":	"Locator",
+							"Skip":	false,
+							"PlacementCap":	1,
+							"Prop":	{
+								"$NodeId":	"Weighted.Prop-82f72146-5691-4817-b3f2-5d152b17f695",
+								"Type":	"Weighted",
+								"Skip":	false,
+								"Entries":	[{
+										"$NodeId":	"Entry.Weighted.Prop-6b98d27a-5852-401b-9f33-6c84a1557097",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-d3741a60-d116-498c-946f-e7550a9a5374",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-f99bba39-4f5e-4077-8d1e-28b75a0b3d8f",
+													"Material":	{
+														"$NodeId":	"Material-56423369-4d27-40b7-8194-c9fa4093a031",
+														"Solid":	"Rock_Basalt_Stalactite_Small",
+														"SolidBottomUp":	false,
+														"SolidRotation":	{
+															"$NodeId":	"OrthogonalRotation.Rotation-4b2c7875-9c9a-400a-90bf-89331df87704",
+															"Yaw":	"None",
+															"Pitch":	"OneEighty",
+															"Roll":	"None"
+														}
+													}
+												}]
+										},
+										"Weight":	0.5
+									}, {
+										"$NodeId":	"Entry.Weighted.Prop-8daf894d-4867-41ff-b8b1-74066c9b6319",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-730eb03f-9515-4a35-b51c-1497f57c4366",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-06e8a5f7-0e8d-4a54-a011-33b5b499b180",
+													"Material":	{
+														"$NodeId":	"Material-842b6ade-cd09-4a82-9662-d3429e0fc775",
+														"Solid":	"Rock_Basalt_Stalactite_Large",
+														"SolidBottomUp":	false,
+														"SolidRotation":	{
+															"$NodeId":	"OrthogonalRotation.Rotation-fd36b449-802e-41d0-b04f-3ff074567fe0",
+															"Yaw":	"None",
+															"Pitch":	"OneEighty",
+															"Roll":	"None"
+														}
+													}
+												}]
+										},
+										"Weight":	0.35
+									}, {
+										"$NodeId":	"Entry.Weighted.Prop-078d6270-c32b-4207-bed3-7fe40e26fcb5",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-d6501346-7e6f-423c-aff4-f1b8ca0c0ba3",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-9093ad29-0d8c-4104-a4b5-d92ca1a4a99b",
+													"Material":	{
+														"$NodeId":	"Material-5b8459be-7b3d-4d46-a033-b2a9c6157d46",
+														"Solid":	"Plant_Flower_Orchid_Blue",
+														"SolidBottomUp":	false,
+														"SolidRotation":	{
+															"$NodeId":	"OrthogonalRotation.Rotation-87f06e25-585f-4ebe-b2ab-37ed2b7caf09",
+															"Yaw":	"None",
+															"Pitch":	"OneEighty",
+															"Roll":	"None"
+														}
+													}
+												}]
+										},
+										"Weight":	0.03
+									}]
+							},
+							"Pattern":	{
+								"$NodeId":	"Ceiling.Pattern-e4ed4684-abd7-49d6-a6be-ff2b496a3535",
+								"Type":	"Ceiling",
+								"Skip":	false,
+								"Ceiling":	{
+									"$NodeId":	"BlockSet.Pattern-a3e863fc-aa68-4691-8310-0fc682bcd7f9",
+									"Type":	"BlockSet",
+									"Skip":	false,
+									"BlockSet":	{
+										"$NodeId":	"BlockSet.BlockMask-a2c774ba-4e48-4538-98c1-f62d7b955248",
+										"Inclusive":	true,
+										"Materials":	[{
+												"$NodeId":	"Material-978d676d-9389-4d3f-bd12-cff14e79790f",
+												"Solid":	"Rock_Basalt",
+												"SolidBottomUp":	false
+											}]
+									}
+								},
+								"Origin":	{
+									"$NodeId":	"BlockType.Pattern-6c6c9a0c-ea24-430e-a4a5-2cfdf366aabf",
+									"Type":	"BlockType",
+									"Skip":	false,
+									"Material":	{
+										"$NodeId":	"Material-ba437766-6de5-44c3-b218-6273f7063398",
+										"SolidBottomUp":	false
+									}
+								}
+							},
+							"Scanner":	{
+								"$NodeId":	"Linear.Scanner-9f1d20b0-e75f-4478-a9f2-1a58b2d75b0e",
+								"Type":	"Linear",
+								"Skip":	false,
+								"Axis":	"Y",
+								"AscendingOrder":	false,
+								"Range":	{
+									"$NodeId":	"Integer.Range-67c2017a-e0d8-4976-bfc5-d29070c07cfc",
+									"MinInclusive":	50,
+									"MaxExclusive":	170
+								}
+							}
+						}
+					}, {
+						"$NodeId":	"Constant.PropDistribution-048a1dfb-4fec-4344-bf7f-7eedb3189d23",
+						"Type":	"Constant",
+						"ExportAs":	"",
+						"Skip":	false,
+						"Positions":	{
+							"$NodeId":	"Imported.Positions-64a128a9-b7c6-49a3-81bd-a12e659c84e7",
+							"Type":	"Imported",
+							"Name":	"WinterMountains_CaveFolliage_1",
+							"Skip":	false
+						},
+						"Prop":	{
+							"$NodeId":	"Locator.Prop-a63e21f5-f766-445d-a900-69fe3a814df7",
+							"Type":	"Locator",
+							"Skip":	false,
+							"PlacementCap":	1,
+							"Prop":	{
+								"$NodeId":	"Weighted.Prop-11940d89-139d-410a-87a0-c61ddc71f799",
+								"Type":	"Weighted",
+								"Skip":	false,
+								"Entries":	[{
+										"$NodeId":	"Entry.Weighted.Prop-6f8b8247-5ad0-4e9a-a587-22bf270a9440",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-6f6632fb-2484-4696-a987-15a81493bee5",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-ac8b8005-bb5f-4467-8db8-e824dce800bb",
+													"Material":	{
+														"$NodeId":	"Material-c4236988-4be5-4d9e-b1e4-ed7b7899d1fd",
+														"Solid":	"Rock_Basalt_Stalactite_Small",
+														"SolidBottomUp":	false
+													}
+												}]
+										},
+										"Weight":	0.6
+									}, {
+										"$NodeId":	"Entry.Weighted.Prop-64949ea9-de9c-4a8e-9be9-a8e3ae397a9f",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-d7ffb00a-19b2-4b45-a3a8-d12ceef20fd4",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-46ed51d1-8a97-4665-805f-f873280f928b",
+													"Material":	{
+														"$NodeId":	"Material-aa5b6c4c-7531-43eb-9832-cd9e07d1c97a",
+														"Solid":	"Rock_Basalt_Stalactite_Large",
+														"SolidBottomUp":	false
+													}
+												}]
+										},
+										"Weight":	0.35
+									}, {
+										"$NodeId":	"Entry.Weighted.Prop-b4c0c116-cb29-4d1c-8d52-b71911f1d165",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-a0389e9f-9bef-4970-9784-ee135a7a0c9e",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-36d8d209-fb9e-4431-969a-d851f509df0e",
+													"Material":	{
+														"$NodeId":	"Material-449d467f-4801-47d3-9d2b-160950aed4f2",
+														"Solid":	"Rubble_Stone",
+														"SolidBottomUp":	false
+													}
+												}]
+										},
+										"Weight":	0.15
+									}]
+							},
+							"Pattern":	{
+								"$NodeId":	"Floor.Pattern-14301cce-03fe-414b-bd85-0e3b7e701305",
+								"Type":	"Floor",
+								"Skip":	false,
+								"Origin":	{
+									"$NodeId":	"BlockType.Pattern-89eb8566-5bbe-411c-a770-dcbec8faada4",
+									"Type":	"BlockType",
+									"Skip":	false,
+									"Material":	{
+										"$NodeId":	"Material-331be598-3bea-45a9-b313-7e6d4179d3d2",
+										"Solid":	"",
+										"SolidBottomUp":	false
+									}
+								},
+								"Floor":	{
+									"$NodeId":	"BlockSet.Pattern-f1774f03-4bae-4bec-9626-890f1ab7d523",
+									"Type":	"BlockSet",
+									"Skip":	false,
+									"BlockSet":	{
+										"$NodeId":	"BlockSet.BlockMask-fa5957b5-419c-4808-a816-0249531993e1",
+										"Inclusive":	true,
+										"Materials":	[{
+												"$NodeId":	"Material-15a864dd-4f74-4767-9ef0-a5db2ec6e99b",
+												"Solid":	"Rock_Basalt",
+												"SolidBottomUp":	false
+											}]
+									}
+								}
+							},
+							"Scanner":	{
+								"$NodeId":	"Linear.Scanner-73ebc41a-f07a-45c4-88da-e89d4ab77165",
+								"Type":	"Linear",
+								"Skip":	false,
+								"Axis":	"Y",
+								"AscendingOrder":	false,
+								"Range":	{
+									"$NodeId":	"Integer.Range-17b6da49-e9fe-4b26-b8aa-4bd68c669ba3",
+									"MinInclusive":	40,
+									"MaxExclusive":	160
+								}
+							}
+						}
+					}, {
+						"$NodeId":	"Constant.PropDistribution-f95e3126-652f-4df9-84d0-ee18f1599d16",
+						"Type":	"Constant",
+						"Skip":	false,
+						"Positions":	{
+							"$NodeId":	"Imported.Positions-6ef912af-b141-44fe-bc02-bdad9ff13fce",
+							"Type":	"Imported",
+							"Name":	"WinterMountains_CaveFolliage_1",
+							"Skip":	false
+						},
+						"Prop":	{
+							"$NodeId":	"Locator.Prop-f5060d5a-658f-44c7-b154-255b12d2f991",
+							"Type":	"Locator",
+							"Skip":	false,
+							"PlacementCap":	1,
+							"Prop":	{
+								"$NodeId":	"Weighted.Prop-1472e830-1267-46af-aafa-a02cc5fba09b",
+								"Type":	"Weighted",
+								"Skip":	false,
+								"Entries":	[{
+										"$NodeId":	"Entry.Weighted.Prop-347419c8-ec0a-495d-8890-1daee6138dc2",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-286e838f-23b7-4868-8303-ad9b7a515f2d",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-71c7932c-bc7f-4387-ad1d-34af1b75904d",
+													"Material":	{
+														"$NodeId":	"Material-f16c8966-71f4-4a7c-affc-c532e768a138",
+														"Solid":	"Rock_Shale_Stalactites_Small",
+														"SolidBottomUp":	false,
+														"SolidRotation":	{
+															"$NodeId":	"OrthogonalRotation.Rotation-b491577f-4ffc-42e8-943b-ef0fb84cee0f",
+															"Yaw":	"None",
+															"Pitch":	"OneEighty",
+															"Roll":	"None"
+														}
+													}
+												}]
+										},
+										"Weight":	0.5
+									}, {
+										"$NodeId":	"Entry.Weighted.Prop-c4c236e9-9a56-413e-8f3f-4fee1e5c7a90",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-62fb562b-965e-4691-8f3e-ab0dd31be8ec",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-e776a440-a9ee-4c0f-971e-8f041f9aa937",
+													"Material":	{
+														"$NodeId":	"Material-474d2f3f-4e3e-462f-b7fb-3267cb391869",
+														"Solid":	"Rock_Shale_Stalactites_Large",
+														"SolidBottomUp":	false,
+														"SolidRotation":	{
+															"$NodeId":	"OrthogonalRotation.Rotation-4ede7fd0-d53e-46a0-b6e8-f16c91b55d49",
+															"Yaw":	"None",
+															"Pitch":	"OneEighty",
+															"Roll":	"None"
+														}
+													}
+												}]
+										},
+										"Weight":	0.35
+									}, {
+										"$NodeId":	"Entry.Weighted.Prop-f37c8a0c-cb5e-4e6f-81af-8ca30b2153fc",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-f51ef878-60f4-4a61-9a6e-8422f9efa23f",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-8d0e32e6-ff2d-400a-90b5-a1b5769b2c73",
+													"Material":	{
+														"$NodeId":	"Material-f5f21a5c-3fb3-418c-98e8-fbfae21ba6e0",
+														"Solid":	"Plant_Flower_Orchid_Blue",
+														"SolidBottomUp":	false,
+														"SolidRotation":	{
+															"$NodeId":	"OrthogonalRotation.Rotation-fa489228-59f8-4931-b883-cd42234a70ea",
+															"Yaw":	"None",
+															"Pitch":	"OneEighty",
+															"Roll":	"None"
+														}
+													}
+												}]
+										},
+										"Weight":	0.03
+									}]
+							},
+							"Pattern":	{
+								"$NodeId":	"Ceiling.Pattern-82a5bff6-39ff-4a90-8ceb-f3cfca870b3f",
+								"Type":	"Ceiling",
+								"Skip":	false,
+								"Ceiling":	{
+									"$NodeId":	"BlockSet.Pattern-946759f3-bdff-4cc9-9b9f-1d6853e797e7",
+									"Type":	"BlockSet",
+									"Skip":	false,
+									"BlockSet":	{
+										"$NodeId":	"BlockSet.BlockMask-945529cd-c1f3-498d-901a-56b40b0cbd36",
+										"Inclusive":	true,
+										"Materials":	[{
+												"$NodeId":	"Material-b3a85971-089f-46c1-b246-e842390e6219",
+												"Solid":	"Rock_Shale",
+												"SolidBottomUp":	false
+											}]
+									}
+								},
+								"Origin":	{
+									"$NodeId":	"BlockType.Pattern-331cf29a-7847-4c1c-a5db-ec7d48546e92",
+									"Type":	"BlockType",
+									"Skip":	false,
+									"Material":	{
+										"$NodeId":	"Material-568abab4-93e5-4678-af2f-fbcf72f9ebeb",
+										"SolidBottomUp":	false
+									}
+								}
+							},
+							"Scanner":	{
+								"$NodeId":	"Linear.Scanner-e6945696-5a79-466a-bdac-83a5743a87a3",
+								"Type":	"Linear",
+								"Skip":	false,
+								"Axis":	"Y",
+								"AscendingOrder":	false,
+								"Range":	{
+									"$NodeId":	"Integer.Range-c29476cb-af15-49cd-a7b6-ce9366dbc615",
+									"MinInclusive":	15,
+									"MaxExclusive":	90
+								}
+							}
+						}
+					}, {
+						"$NodeId":	"Constant.PropDistribution-738c6382-9580-4bed-82fb-ee587394bc87",
+						"Type":	"Constant",
+						"ExportAs":	"",
+						"Skip":	false,
+						"Positions":	{
+							"$NodeId":	"Imported.Positions-f34c7934-770c-4fbf-bbac-f52784699910",
+							"Type":	"Imported",
+							"Name":	"WinterMountains_CaveFolliage_1",
+							"Skip":	false
+						},
+						"Prop":	{
+							"$NodeId":	"Locator.Prop-00f266ee-90fb-4b18-9233-418a76f08c5a",
+							"Type":	"Locator",
+							"Skip":	false,
+							"PlacementCap":	1,
+							"Prop":	{
+								"$NodeId":	"Weighted.Prop-9be9650f-a2ca-40fc-a080-d6d6d5da4449",
+								"Type":	"Weighted",
+								"Skip":	false,
+								"Entries":	[{
+										"$NodeId":	"Entry.Weighted.Prop-a9fb487d-2abc-4e06-9d56-aff3b3d58f75",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-15896d93-e54e-4c85-a127-3712bd2a26b3",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-8c2bd98e-7821-4f2e-b425-06dcd154a677",
+													"Material":	{
+														"$NodeId":	"Material-2b281c9e-659d-4d54-839f-e473bc593f37",
+														"Solid":	"Rock_Shale_Stalactites_Small",
+														"SolidBottomUp":	false
+													}
+												}]
+										},
+										"Weight":	0.6
+									}, {
+										"$NodeId":	"Entry.Weighted.Prop-08363aac-4858-41d5-9d9d-edcf8f37c215",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-6191ce22-3bff-4b4a-9fb9-a8aa3c28bb3a",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-9d749835-b8de-486e-9f28-1c21e926c80d",
+													"Material":	{
+														"$NodeId":	"Material-d5a62878-aece-41bd-a175-e93e68a91298",
+														"Solid":	"Rock_Shale_Stalactites_Large",
+														"SolidBottomUp":	false
+													}
+												}]
+										},
+										"Weight":	0.35
+									}, {
+										"$NodeId":	"Entry.Weighted.Prop-4ebccbb1-1575-48e6-8c9d-9dc7fdeb6484",
+										"Prop":	{
+											"$NodeId":	"Manual.Prop-66aa8e3e-6890-4f81-8846-3c13797a9597",
+											"Type":	"Manual",
+											"Skip":	false,
+											"Blocks":	[{
+													"$NodeId":	"Block.Manual.Prop-6f0dd73f-9348-4603-8b59-62a898f9ab33",
+													"Material":	{
+														"$NodeId":	"Material-64ef576b-9972-40a6-a226-03bd3d5c93d4",
+														"Solid":	"Rubble_Shale",
+														"SolidBottomUp":	false
+													}
+												}]
+										},
+										"Weight":	0.15
+									}]
+							},
+							"Pattern":	{
+								"$NodeId":	"Floor.Pattern-33e515a7-5f7d-4660-a0ea-6d535a2f013a",
+								"Type":	"Floor",
+								"Skip":	false,
+								"Origin":	{
+									"$NodeId":	"BlockType.Pattern-9ba71092-e0f2-40db-bc0d-29c680bce572",
+									"Type":	"BlockType",
+									"Skip":	false,
+									"Material":	{
+										"$NodeId":	"Material-2bd3f9a1-8e38-4e42-a245-cd05208259c6",
+										"Solid":	"",
+										"SolidBottomUp":	false
+									}
+								},
+								"Floor":	{
+									"$NodeId":	"BlockSet.Pattern-70669a75-253f-462a-a0cd-368c1299a967",
+									"Type":	"BlockSet",
+									"Skip":	false,
+									"BlockSet":	{
+										"$NodeId":	"BlockSet.BlockMask-c94b3731-2b2e-4a99-a3b2-5aeb6da8481e",
+										"Inclusive":	true,
+										"Materials":	[{
+												"$NodeId":	"Material-c441ac8d-53bb-4220-a90d-b44bf3d8283a",
+												"Solid":	"Rock_Shale",
+												"SolidBottomUp":	false
+											}]
+									}
+								}
+							},
+							"Scanner":	{
+								"$NodeId":	"Linear.Scanner-3fa23869-d14d-49f8-9370-511a52ff6418",
+								"Type":	"Linear",
+								"Skip":	false,
+								"Axis":	"Y",
+								"AscendingOrder":	false,
+								"Range":	{
+									"$NodeId":	"Integer.Range-88681546-5460-4f47-92f3-b6a1a22d6628",
+									"MinInclusive":	8,
+									"MaxExclusive":	80
+								}
+							}
+						}
+					}]
 			}
 		}, {
 			"$NodeId":	"Runtime-cd3ee86b-1b7d-4e20-8abb-97bf3775c31f",
@@ -6972,124 +7570,6 @@
 				}
 			}
 		}, {
-			"$NodeId":	"Runtime-b7c30580-a510-407e-ab78-b508da1067b9",
-			"Skip":	false,
-			"Runtime":	0,
-			"ContextPrecision":	"Biome",
-			"PropDistribution":	{
-				"$NodeId":	"Constant.PropDistribution-85ca43fe-39b3-4d67-b7e2-eee5959d4c1a",
-				"Type":	"Constant",
-				"ExportAs":	"",
-				"Skip":	false,
-				"Positions":	{
-					"$NodeId":	"Imported.Positions-42733ed5-4352-4b5c-92d2-9786e5b75fff",
-					"Type":	"Imported",
-					"Name":	"WinterMountains_CaveFolliage_1",
-					"Skip":	false
-				},
-				"Prop":	{
-					"$NodeId":	"Locator.Prop-652eb94b-7954-4fbb-9de3-fb7ed0148456",
-					"Type":	"Locator",
-					"Skip":	false,
-					"PlacementCap":	1,
-					"Prop":	{
-						"$NodeId":	"Weighted.Prop-35d71d9d-f907-4f89-9e6d-10be08d4ab2e",
-						"Type":	"Weighted",
-						"Skip":	false,
-						"Entries":	[{
-								"$NodeId":	"Entry.Weighted.Prop-a6607e76-071d-47c0-a038-2677b89258d3",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-ef6a6849-b54c-41ab-953b-d741cce833f2",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-7a587c88-3cff-4b4f-adfb-a60ebe06b85e",
-											"Material":	{
-												"$NodeId":	"Material-7747d47a-4076-4639-8c98-5cb94ea08fc4",
-												"Solid":	"Rock_Stone_Stalactite_Small",
-												"SolidBottomUp":	false
-											}
-										}]
-								},
-								"Weight":	0.6
-							}, {
-								"$NodeId":	"Entry.Weighted.Prop-50ea5cf4-f39e-4d6b-baca-5965d62cced0",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-a43bf1b3-c91c-4fdc-ae94-76ddf65ffe10",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-ebe6cacf-30c5-4acc-a900-c4829fa59c0d",
-											"Material":	{
-												"$NodeId":	"Material-9df53292-2838-4655-a8aa-47e6a8216615",
-												"Solid":	"Rock_Stone_Stalactite_Large",
-												"SolidBottomUp":	false
-											}
-										}]
-								},
-								"Weight":	0.35
-							}, {
-								"$NodeId":	"Entry.Weighted.Prop-d89aac5a-46c1-4c1a-b76c-a200d19f6e05",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-4677d7ca-a0d7-4b66-b7bb-86db8787983c",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-dfc49af5-c6fc-4910-b992-5a008968eeb7",
-											"Material":	{
-												"$NodeId":	"Material-4a7b0ebd-b137-41af-bdeb-e89454a094a1",
-												"Solid":	"Rubble_Stone",
-												"SolidBottomUp":	false
-											}
-										}]
-								},
-								"Weight":	0.15
-							}]
-					},
-					"Pattern":	{
-						"$NodeId":	"Floor.Pattern-cf1b8fef-796e-410b-93d3-3fcd239a9213",
-						"Type":	"Floor",
-						"Skip":	false,
-						"Origin":	{
-							"$NodeId":	"BlockType.Pattern-e7815781-fb71-404c-ba12-569300c3f349",
-							"Type":	"BlockType",
-							"Skip":	false,
-							"Material":	{
-								"$NodeId":	"Material-f34983f7-8846-4969-a906-da40ff049d03",
-								"Solid":	"",
-								"SolidBottomUp":	false
-							}
-						},
-						"Floor":	{
-							"$NodeId":	"BlockSet.Pattern-26a67bf5-5821-4048-9c29-487732aa6ca9",
-							"Type":	"BlockSet",
-							"Skip":	false,
-							"BlockSet":	{
-								"$NodeId":	"BlockSet.BlockMask-befa9901-a4ba-4152-b51c-983a9ca1157b",
-								"Inclusive":	true,
-								"Materials":	[{
-										"$NodeId":	"Material-2951eb6e-0d2d-4fcd-99ea-a2ee11df7908",
-										"Solid":	"Rock_Stone",
-										"SolidBottomUp":	false
-									}]
-							}
-						}
-					},
-					"Scanner":	{
-						"$NodeId":	"Linear.Scanner-fec4fc86-9005-462c-83cd-e325cbcc7232",
-						"Type":	"Linear",
-						"Skip":	false,
-						"Axis":	"Y",
-						"AscendingOrder":	false,
-						"Range":	{
-							"$NodeId":	"Integer.Range-056f528f-2c3f-4245-aa30-5d8df5e6b5c2",
-							"MinInclusive":	60,
-							"MaxExclusive":	160
-						}
-					}
-				}
-			}
-		}, {
 			"$NodeId":	"Runtime-29472e0c-0b3a-4a9f-a35e-2ae2b9d87139",
 			"Skip":	false,
 			"Runtime":	2,
@@ -7251,258 +7731,6 @@
 							"$NodeId":	"Integer.Range-34ab3300-4651-4dab-b47f-17debbe283a6",
 							"MinInclusive":	100,
 							"MaxExclusive":	190
-						}
-					}
-				}
-			}
-		}, {
-			"$NodeId":	"Runtime-2620fb0a-ead1-45b1-89a1-b4da1f36c0b2",
-			"Skip":	false,
-			"Runtime":	0,
-			"ContextPrecision":	"Biome",
-			"PropDistribution":	{
-				"$NodeId":	"Constant.PropDistribution-8b9b7d4f-17de-4aca-b392-dabc85385013",
-				"Type":	"Constant",
-				"Skip":	false,
-				"Positions":	{
-					"$NodeId":	"Imported.Positions-fd896601-620a-45b1-942d-33dfa517d725",
-					"Type":	"Imported",
-					"Name":	"WinterMountains_CaveFolliage_1",
-					"Skip":	false
-				},
-				"Prop":	{
-					"$NodeId":	"Locator.Prop-24f3301c-5fc7-400e-be85-52fd1f805757",
-					"Type":	"Locator",
-					"Skip":	false,
-					"PlacementCap":	1,
-					"Prop":	{
-						"$NodeId":	"Weighted.Prop-82f72146-5691-4817-b3f2-5d152b17f695",
-						"Type":	"Weighted",
-						"Skip":	false,
-						"Entries":	[{
-								"$NodeId":	"Entry.Weighted.Prop-6b98d27a-5852-401b-9f33-6c84a1557097",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-d3741a60-d116-498c-946f-e7550a9a5374",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-f99bba39-4f5e-4077-8d1e-28b75a0b3d8f",
-											"Material":	{
-												"$NodeId":	"Material-56423369-4d27-40b7-8194-c9fa4093a031",
-												"Solid":	"Rock_Basalt_Stalactite_Small",
-												"SolidBottomUp":	false,
-												"SolidRotation":	{
-													"$NodeId":	"OrthogonalRotation.Rotation-4b2c7875-9c9a-400a-90bf-89331df87704",
-													"Yaw":	"None",
-													"Pitch":	"OneEighty",
-													"Roll":	"None"
-												}
-											}
-										}]
-								},
-								"Weight":	0.5
-							}, {
-								"$NodeId":	"Entry.Weighted.Prop-8daf894d-4867-41ff-b8b1-74066c9b6319",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-730eb03f-9515-4a35-b51c-1497f57c4366",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-06e8a5f7-0e8d-4a54-a011-33b5b499b180",
-											"Material":	{
-												"$NodeId":	"Material-842b6ade-cd09-4a82-9662-d3429e0fc775",
-												"Solid":	"Rock_Basalt_Stalactite_Large",
-												"SolidBottomUp":	false,
-												"SolidRotation":	{
-													"$NodeId":	"OrthogonalRotation.Rotation-fd36b449-802e-41d0-b04f-3ff074567fe0",
-													"Yaw":	"None",
-													"Pitch":	"OneEighty",
-													"Roll":	"None"
-												}
-											}
-										}]
-								},
-								"Weight":	0.35
-							}, {
-								"$NodeId":	"Entry.Weighted.Prop-078d6270-c32b-4207-bed3-7fe40e26fcb5",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-d6501346-7e6f-423c-aff4-f1b8ca0c0ba3",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-9093ad29-0d8c-4104-a4b5-d92ca1a4a99b",
-											"Material":	{
-												"$NodeId":	"Material-5b8459be-7b3d-4d46-a033-b2a9c6157d46",
-												"Solid":	"Plant_Flower_Orchid_Blue",
-												"SolidBottomUp":	false,
-												"SolidRotation":	{
-													"$NodeId":	"OrthogonalRotation.Rotation-87f06e25-585f-4ebe-b2ab-37ed2b7caf09",
-													"Yaw":	"None",
-													"Pitch":	"OneEighty",
-													"Roll":	"None"
-												}
-											}
-										}]
-								},
-								"Weight":	0.03
-							}]
-					},
-					"Pattern":	{
-						"$NodeId":	"Ceiling.Pattern-e4ed4684-abd7-49d6-a6be-ff2b496a3535",
-						"Type":	"Ceiling",
-						"Skip":	false,
-						"Ceiling":	{
-							"$NodeId":	"BlockSet.Pattern-a3e863fc-aa68-4691-8310-0fc682bcd7f9",
-							"Type":	"BlockSet",
-							"Skip":	false,
-							"BlockSet":	{
-								"$NodeId":	"BlockSet.BlockMask-a2c774ba-4e48-4538-98c1-f62d7b955248",
-								"Inclusive":	true,
-								"Materials":	[{
-										"$NodeId":	"Material-978d676d-9389-4d3f-bd12-cff14e79790f",
-										"Solid":	"Rock_Basalt",
-										"SolidBottomUp":	false
-									}]
-							}
-						},
-						"Origin":	{
-							"$NodeId":	"BlockType.Pattern-6c6c9a0c-ea24-430e-a4a5-2cfdf366aabf",
-							"Type":	"BlockType",
-							"Skip":	false,
-							"Material":	{
-								"$NodeId":	"Material-ba437766-6de5-44c3-b218-6273f7063398",
-								"SolidBottomUp":	false
-							}
-						}
-					},
-					"Scanner":	{
-						"$NodeId":	"Linear.Scanner-9f1d20b0-e75f-4478-a9f2-1a58b2d75b0e",
-						"Type":	"Linear",
-						"Skip":	false,
-						"Axis":	"Y",
-						"AscendingOrder":	false,
-						"Range":	{
-							"$NodeId":	"Integer.Range-67c2017a-e0d8-4976-bfc5-d29070c07cfc",
-							"MinInclusive":	50,
-							"MaxExclusive":	170
-						}
-					}
-				}
-			}
-		}, {
-			"$NodeId":	"Runtime-d2eae6fe-92ca-4510-a297-b6970fcfc60e",
-			"Skip":	false,
-			"Runtime":	0,
-			"ContextPrecision":	"Biome",
-			"PropDistribution":	{
-				"$NodeId":	"Constant.PropDistribution-048a1dfb-4fec-4344-bf7f-7eedb3189d23",
-				"Type":	"Constant",
-				"ExportAs":	"",
-				"Skip":	false,
-				"Positions":	{
-					"$NodeId":	"Imported.Positions-64a128a9-b7c6-49a3-81bd-a12e659c84e7",
-					"Type":	"Imported",
-					"Name":	"WinterMountains_CaveFolliage_1",
-					"Skip":	false
-				},
-				"Prop":	{
-					"$NodeId":	"Locator.Prop-a63e21f5-f766-445d-a900-69fe3a814df7",
-					"Type":	"Locator",
-					"Skip":	false,
-					"PlacementCap":	1,
-					"Prop":	{
-						"$NodeId":	"Weighted.Prop-11940d89-139d-410a-87a0-c61ddc71f799",
-						"Type":	"Weighted",
-						"Skip":	false,
-						"Entries":	[{
-								"$NodeId":	"Entry.Weighted.Prop-6f8b8247-5ad0-4e9a-a587-22bf270a9440",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-6f6632fb-2484-4696-a987-15a81493bee5",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-ac8b8005-bb5f-4467-8db8-e824dce800bb",
-											"Material":	{
-												"$NodeId":	"Material-c4236988-4be5-4d9e-b1e4-ed7b7899d1fd",
-												"Solid":	"Rock_Basalt_Stalactite_Small",
-												"SolidBottomUp":	false
-											}
-										}]
-								},
-								"Weight":	0.6
-							}, {
-								"$NodeId":	"Entry.Weighted.Prop-64949ea9-de9c-4a8e-9be9-a8e3ae397a9f",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-d7ffb00a-19b2-4b45-a3a8-d12ceef20fd4",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-46ed51d1-8a97-4665-805f-f873280f928b",
-											"Material":	{
-												"$NodeId":	"Material-aa5b6c4c-7531-43eb-9832-cd9e07d1c97a",
-												"Solid":	"Rock_Basalt_Stalactite_Large",
-												"SolidBottomUp":	false
-											}
-										}]
-								},
-								"Weight":	0.35
-							}, {
-								"$NodeId":	"Entry.Weighted.Prop-b4c0c116-cb29-4d1c-8d52-b71911f1d165",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-a0389e9f-9bef-4970-9784-ee135a7a0c9e",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-36d8d209-fb9e-4431-969a-d851f509df0e",
-											"Material":	{
-												"$NodeId":	"Material-449d467f-4801-47d3-9d2b-160950aed4f2",
-												"Solid":	"Rubble_Stone",
-												"SolidBottomUp":	false
-											}
-										}]
-								},
-								"Weight":	0.15
-							}]
-					},
-					"Pattern":	{
-						"$NodeId":	"Floor.Pattern-14301cce-03fe-414b-bd85-0e3b7e701305",
-						"Type":	"Floor",
-						"Skip":	false,
-						"Origin":	{
-							"$NodeId":	"BlockType.Pattern-89eb8566-5bbe-411c-a770-dcbec8faada4",
-							"Type":	"BlockType",
-							"Skip":	false,
-							"Material":	{
-								"$NodeId":	"Material-331be598-3bea-45a9-b313-7e6d4179d3d2",
-								"Solid":	"",
-								"SolidBottomUp":	false
-							}
-						},
-						"Floor":	{
-							"$NodeId":	"BlockSet.Pattern-f1774f03-4bae-4bec-9626-890f1ab7d523",
-							"Type":	"BlockSet",
-							"Skip":	false,
-							"BlockSet":	{
-								"$NodeId":	"BlockSet.BlockMask-fa5957b5-419c-4808-a816-0249531993e1",
-								"Inclusive":	true,
-								"Materials":	[{
-										"$NodeId":	"Material-15a864dd-4f74-4767-9ef0-a5db2ec6e99b",
-										"Solid":	"Rock_Basalt",
-										"SolidBottomUp":	false
-									}]
-							}
-						}
-					},
-					"Scanner":	{
-						"$NodeId":	"Linear.Scanner-73ebc41a-f07a-45c4-88da-e89d4ab77165",
-						"Type":	"Linear",
-						"Skip":	false,
-						"Axis":	"Y",
-						"AscendingOrder":	false,
-						"Range":	{
-							"$NodeId":	"Integer.Range-17b6da49-e9fe-4b26-b8aa-4bd68c669ba3",
-							"MinInclusive":	40,
-							"MaxExclusive":	160
 						}
 					}
 				}
@@ -7710,258 +7938,6 @@
 				}
 			}
 		}, {
-			"$NodeId":	"Runtime-1e4a2f21-1c77-489d-a57a-25611da6963e",
-			"Skip":	false,
-			"Runtime":	0,
-			"ContextPrecision":	"Biome",
-			"PropDistribution":	{
-				"$NodeId":	"Constant.PropDistribution-f95e3126-652f-4df9-84d0-ee18f1599d16",
-				"Type":	"Constant",
-				"Skip":	false,
-				"Positions":	{
-					"$NodeId":	"Imported.Positions-6ef912af-b141-44fe-bc02-bdad9ff13fce",
-					"Type":	"Imported",
-					"Name":	"WinterMountains_CaveFolliage_1",
-					"Skip":	false
-				},
-				"Prop":	{
-					"$NodeId":	"Locator.Prop-f5060d5a-658f-44c7-b154-255b12d2f991",
-					"Type":	"Locator",
-					"Skip":	false,
-					"PlacementCap":	1,
-					"Prop":	{
-						"$NodeId":	"Weighted.Prop-1472e830-1267-46af-aafa-a02cc5fba09b",
-						"Type":	"Weighted",
-						"Skip":	false,
-						"Entries":	[{
-								"$NodeId":	"Entry.Weighted.Prop-347419c8-ec0a-495d-8890-1daee6138dc2",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-286e838f-23b7-4868-8303-ad9b7a515f2d",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-71c7932c-bc7f-4387-ad1d-34af1b75904d",
-											"Material":	{
-												"$NodeId":	"Material-f16c8966-71f4-4a7c-affc-c532e768a138",
-												"Solid":	"Rock_Shale_Stalactites_Small",
-												"SolidBottomUp":	false,
-												"SolidRotation":	{
-													"$NodeId":	"OrthogonalRotation.Rotation-b491577f-4ffc-42e8-943b-ef0fb84cee0f",
-													"Yaw":	"None",
-													"Pitch":	"OneEighty",
-													"Roll":	"None"
-												}
-											}
-										}]
-								},
-								"Weight":	0.5
-							}, {
-								"$NodeId":	"Entry.Weighted.Prop-c4c236e9-9a56-413e-8f3f-4fee1e5c7a90",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-62fb562b-965e-4691-8f3e-ab0dd31be8ec",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-e776a440-a9ee-4c0f-971e-8f041f9aa937",
-											"Material":	{
-												"$NodeId":	"Material-474d2f3f-4e3e-462f-b7fb-3267cb391869",
-												"Solid":	"Rock_Shale_Stalactites_Large",
-												"SolidBottomUp":	false,
-												"SolidRotation":	{
-													"$NodeId":	"OrthogonalRotation.Rotation-4ede7fd0-d53e-46a0-b6e8-f16c91b55d49",
-													"Yaw":	"None",
-													"Pitch":	"OneEighty",
-													"Roll":	"None"
-												}
-											}
-										}]
-								},
-								"Weight":	0.35
-							}, {
-								"$NodeId":	"Entry.Weighted.Prop-f37c8a0c-cb5e-4e6f-81af-8ca30b2153fc",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-f51ef878-60f4-4a61-9a6e-8422f9efa23f",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-8d0e32e6-ff2d-400a-90b5-a1b5769b2c73",
-											"Material":	{
-												"$NodeId":	"Material-f5f21a5c-3fb3-418c-98e8-fbfae21ba6e0",
-												"Solid":	"Plant_Flower_Orchid_Blue",
-												"SolidBottomUp":	false,
-												"SolidRotation":	{
-													"$NodeId":	"OrthogonalRotation.Rotation-fa489228-59f8-4931-b883-cd42234a70ea",
-													"Yaw":	"None",
-													"Pitch":	"OneEighty",
-													"Roll":	"None"
-												}
-											}
-										}]
-								},
-								"Weight":	0.03
-							}]
-					},
-					"Pattern":	{
-						"$NodeId":	"Ceiling.Pattern-82a5bff6-39ff-4a90-8ceb-f3cfca870b3f",
-						"Type":	"Ceiling",
-						"Skip":	false,
-						"Ceiling":	{
-							"$NodeId":	"BlockSet.Pattern-946759f3-bdff-4cc9-9b9f-1d6853e797e7",
-							"Type":	"BlockSet",
-							"Skip":	false,
-							"BlockSet":	{
-								"$NodeId":	"BlockSet.BlockMask-945529cd-c1f3-498d-901a-56b40b0cbd36",
-								"Inclusive":	true,
-								"Materials":	[{
-										"$NodeId":	"Material-b3a85971-089f-46c1-b246-e842390e6219",
-										"Solid":	"Rock_Shale",
-										"SolidBottomUp":	false
-									}]
-							}
-						},
-						"Origin":	{
-							"$NodeId":	"BlockType.Pattern-331cf29a-7847-4c1c-a5db-ec7d48546e92",
-							"Type":	"BlockType",
-							"Skip":	false,
-							"Material":	{
-								"$NodeId":	"Material-568abab4-93e5-4678-af2f-fbcf72f9ebeb",
-								"SolidBottomUp":	false
-							}
-						}
-					},
-					"Scanner":	{
-						"$NodeId":	"Linear.Scanner-e6945696-5a79-466a-bdac-83a5743a87a3",
-						"Type":	"Linear",
-						"Skip":	false,
-						"Axis":	"Y",
-						"AscendingOrder":	false,
-						"Range":	{
-							"$NodeId":	"Integer.Range-c29476cb-af15-49cd-a7b6-ce9366dbc615",
-							"MinInclusive":	15,
-							"MaxExclusive":	90
-						}
-					}
-				}
-			}
-		}, {
-			"$NodeId":	"Runtime-20ec4cc3-b178-46b8-83f0-e4c689176641",
-			"Skip":	false,
-			"Runtime":	0,
-			"ContextPrecision":	"Biome",
-			"PropDistribution":	{
-				"$NodeId":	"Constant.PropDistribution-738c6382-9580-4bed-82fb-ee587394bc87",
-				"Type":	"Constant",
-				"ExportAs":	"",
-				"Skip":	false,
-				"Positions":	{
-					"$NodeId":	"Imported.Positions-f34c7934-770c-4fbf-bbac-f52784699910",
-					"Type":	"Imported",
-					"Name":	"WinterMountains_CaveFolliage_1",
-					"Skip":	false
-				},
-				"Prop":	{
-					"$NodeId":	"Locator.Prop-00f266ee-90fb-4b18-9233-418a76f08c5a",
-					"Type":	"Locator",
-					"Skip":	false,
-					"PlacementCap":	1,
-					"Prop":	{
-						"$NodeId":	"Weighted.Prop-9be9650f-a2ca-40fc-a080-d6d6d5da4449",
-						"Type":	"Weighted",
-						"Skip":	false,
-						"Entries":	[{
-								"$NodeId":	"Entry.Weighted.Prop-a9fb487d-2abc-4e06-9d56-aff3b3d58f75",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-15896d93-e54e-4c85-a127-3712bd2a26b3",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-8c2bd98e-7821-4f2e-b425-06dcd154a677",
-											"Material":	{
-												"$NodeId":	"Material-2b281c9e-659d-4d54-839f-e473bc593f37",
-												"Solid":	"Rock_Shale_Stalactites_Small",
-												"SolidBottomUp":	false
-											}
-										}]
-								},
-								"Weight":	0.6
-							}, {
-								"$NodeId":	"Entry.Weighted.Prop-08363aac-4858-41d5-9d9d-edcf8f37c215",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-6191ce22-3bff-4b4a-9fb9-a8aa3c28bb3a",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-9d749835-b8de-486e-9f28-1c21e926c80d",
-											"Material":	{
-												"$NodeId":	"Material-d5a62878-aece-41bd-a175-e93e68a91298",
-												"Solid":	"Rock_Shale_Stalactites_Large",
-												"SolidBottomUp":	false
-											}
-										}]
-								},
-								"Weight":	0.35
-							}, {
-								"$NodeId":	"Entry.Weighted.Prop-4ebccbb1-1575-48e6-8c9d-9dc7fdeb6484",
-								"Prop":	{
-									"$NodeId":	"Manual.Prop-66aa8e3e-6890-4f81-8846-3c13797a9597",
-									"Type":	"Manual",
-									"Skip":	false,
-									"Blocks":	[{
-											"$NodeId":	"Block.Manual.Prop-6f0dd73f-9348-4603-8b59-62a898f9ab33",
-											"Material":	{
-												"$NodeId":	"Material-64ef576b-9972-40a6-a226-03bd3d5c93d4",
-												"Solid":	"Rubble_Shale",
-												"SolidBottomUp":	false
-											}
-										}]
-								},
-								"Weight":	0.15
-							}]
-					},
-					"Pattern":	{
-						"$NodeId":	"Floor.Pattern-33e515a7-5f7d-4660-a0ea-6d535a2f013a",
-						"Type":	"Floor",
-						"Skip":	false,
-						"Origin":	{
-							"$NodeId":	"BlockType.Pattern-9ba71092-e0f2-40db-bc0d-29c680bce572",
-							"Type":	"BlockType",
-							"Skip":	false,
-							"Material":	{
-								"$NodeId":	"Material-2bd3f9a1-8e38-4e42-a245-cd05208259c6",
-								"Solid":	"",
-								"SolidBottomUp":	false
-							}
-						},
-						"Floor":	{
-							"$NodeId":	"BlockSet.Pattern-70669a75-253f-462a-a0cd-368c1299a967",
-							"Type":	"BlockSet",
-							"Skip":	false,
-							"BlockSet":	{
-								"$NodeId":	"BlockSet.BlockMask-c94b3731-2b2e-4a99-a3b2-5aeb6da8481e",
-								"Inclusive":	true,
-								"Materials":	[{
-										"$NodeId":	"Material-c441ac8d-53bb-4220-a90d-b44bf3d8283a",
-										"Solid":	"Rock_Shale",
-										"SolidBottomUp":	false
-									}]
-							}
-						}
-					},
-					"Scanner":	{
-						"$NodeId":	"Linear.Scanner-3fa23869-d14d-49f8-9370-511a52ff6418",
-						"Type":	"Linear",
-						"Skip":	false,
-						"Axis":	"Y",
-						"AscendingOrder":	false,
-						"Range":	{
-							"$NodeId":	"Integer.Range-88681546-5460-4f47-92f3-b6a1a22d6628",
-							"MinInclusive":	8,
-							"MaxExclusive":	80
-						}
-					}
-				}
-			}
-		}, {
 			"$NodeId":	"Runtime-898ed1be-cd6a-403f-a260-62ec6f2ddfbd",
 			"Skip":	false,
 			"Runtime":	1,
@@ -8164,464 +8140,458 @@
 			"Runtime":	0,
 			"ContextPrecision":	"Chunk",
 			"PropDistribution":	{
-				"$NodeId":	"Constant.PropDistribution-811dfbcf-0ad4-4174-bbe9-15143cb08e88",
-				"Type":	"Constant",
+				"$NodeId":	"Union.PropDistribution-33dc2c99-02e2-4032-813b-5e7828032f8b",
+				"Type":	"Union",
+				"ExportAs":	"Winterlands_Cave_Mid_Big",
 				"Skip":	false,
-				"Positions":	{
-					"$NodeId":	"FieldFunction.Positions-d57a802d-3ea2-4e01-a866-f167b4bdec5b",
-					"Type":	"FieldFunction",
-					"Skip":	false,
-					"FieldFunction":	{
-						"$NodeId":	"Max.Density-4110f7b8-1456-4ab6-93e4-17396c0f01cd",
-						"Type":	"Max",
+				"PropDistributions":	[{
+						"$NodeId":	"Constant.PropDistribution-811dfbcf-0ad4-4174-bbe9-15143cb08e88",
+						"Type":	"Constant",
 						"Skip":	false,
-						"Inputs":	[{
-								"$NodeId":	"Imported.Density-f1b9b0c5-71c7-4e35-b7e6-167151159541",
-								"Type":	"Imported",
-								"Skip":	false,
-								"Name":	"WinterMountains_Cavern_1_Base"
-							}, {
-								"$NodeId":	"Imported.Density-9ebe7036-92a2-4885-923a-413203256d59",
-								"Type":	"Imported",
-								"Skip":	false,
-								"Name":	"WinterMountains_Cavern_2_Base"
-							}, {
-								"$NodeId":	"Imported.Density-bdc6252b-64d7-4574-96cd-d4a148a2aa65",
-								"Type":	"Imported",
-								"Skip":	false,
-								"Name":	"WinterMountains_Cavern_3_Base"
-							}, {
-								"$NodeId":	"Imported.Density-a1c83153-cca5-470b-93c4-2c95c374de31",
-								"Type":	"Imported",
-								"Skip":	false,
-								"Name":	"WinterMountains_Cavern_4_Base"
-							}]
-					},
-					"Delimiters":	[{
-							"$NodeId":	"Delimiter.Positions-c0f52b34-5aea-4c8f-92c9-6a5de7f3fb9e",
-							"Min":	-1.0,
-							"Max":	0.3
-						}],
-					"Positions":	{
-						"$NodeId":	"Scaler.Positions-82a32b63-6b04-4de7-808d-1dd963a5c33b",
-						"Type":	"Scaler",
-						"Skip":	false,
-						"Scale":	{
-							"$NodeId":	"Decimal.Vector3d-742c41c8-3e32-4e7d-a925-68a0dd25960a",
-							"X":	40.0,
-							"Y":	40.0,
-							"Z":	40.0
-						},
 						"Positions":	{
-							"$NodeId":	"Jitter2d.Positions-b5ed48fa-66df-4e17-b602-88335ea2d767",
-							"Type":	"Jitter2d",
+							"$NodeId":	"FieldFunction.Positions-d57a802d-3ea2-4e01-a866-f167b4bdec5b",
+							"Type":	"FieldFunction",
 							"Skip":	false,
-							"Magnitude":	0.3,
-							"Positions":	{
-								"$NodeId":	"TriangularGrid2d.Positions-2af15d4c-362d-44c0-87d7-625ef197d391",
-								"Type":	"TriangularGrid2d",
-								"Skip":	false
-							}
-						}
-					}
-				},
-				"Prop":	{
-					"$NodeId":	"Locator.Prop-e5459f09-d9e4-4cdb-bb80-96e1583220b0",
-					"Type":	"Locator",
-					"Skip":	false,
-					"PlacementCap":	1,
-					"Prop":	{
-						"$NodeId":	"RandomRotator.Prop-8b5cd8c0-79b9-4d0d-a40e-bf45c821b915",
-						"Type":	"RandomRotator",
-						"Skip":	false,
-						"HorizontalRotations":	true,
-						"Prop":	{
-							"$NodeId":	"Prefab.Prop-7e414ff3-1f30-489c-8047-98de3de8accd",
-							"Type":	"Prefab",
-							"Skip":	false,
-							"WeightedPrefabPaths":	[{
-									"$NodeId":	"WeightedPath.Prefab.Prop-33929f0a-fbde-42a7-8525-56679bfa504e",
-									"Path":	"Cave/Crystal_Pits",
-									"Weight":	0.03
-								}, {
-									"$NodeId":	"WeightedPath.Prefab.Prop-109e5002-a605-47d9-85ca-26522f8f2e29",
-									"Path":	"Cave/Treasure_Rooms/Basalt",
-									"Weight":	0.05
-								}, {
-									"$NodeId":	"WeightedPath.Prefab.Prop-d9483bc3-1d9c-4192-8e7e-6f06e65ef657",
-									"Path":	"Cave/Nodes/Rock_Shale_Thankmas/High",
-									"Weight":	0.4
-								}, {
-									"$NodeId":	"WeightedPath.Prefab.Prop-c5bb92b6-b917-4744-adab-bd9d39d27afd",
-									"Path":	"Cave/Nodes/Tree_Spiral_Thankmas",
-									"Weight":	0.4
-								}, {
-									"$NodeId":	"WeightedPath.Prefab.Prop-b75ee666-6b8f-456b-b097-312773620e6f",
-									"Path":	"Cave/Nodes/Rock_Stone/Crystal",
-									"Weight":	0.1
-								}, {
-									"$NodeId":	"WeightedPath.Prefab.Prop-9a35b17a-b5a0-4c38-9f9a-6e92394928fd",
-									"Path":	"Cave/Nodes/Rock_Stone/Goblin",
-									"Weight":	0.1
-								}],
-							"LegacyPath":	false,
-							"LoadEntities":	true,
-							"MoldingDirection":	"NONE",
-							"MoldingChildren":	false
-						},
-						"Rotations":	[]
-					},
-					"Pattern":	{
-						"$NodeId":	"Floor.Pattern-41394053-3fb6-4ff6-9b58-d382390905cf",
-						"Type":	"Floor",
-						"Skip":	false,
-						"Origin":	{
-							"$NodeId":	"BlockType.Pattern-3a0225a8-3bef-4c55-a6fd-2a5ae46308bc",
-							"Type":	"BlockType",
-							"Skip":	false,
-							"Material":	{
-								"$NodeId":	"Material-2eac6d6f-f749-4b37-a5f8-997c33ac388f",
-								"SolidBottomUp":	false
-							}
-						},
-						"Floor":	{
-							"$NodeId":	"BlockSet.Pattern-ff4113c7-4a9e-4309-a093-33001c0e9948",
-							"Type":	"BlockSet",
-							"Skip":	false,
-							"BlockSet":	{
-								"$NodeId":	"BlockSet.BlockMask-28f6502e-1644-499d-841c-50eddeed1955",
-								"Inclusive":	true,
-								"Materials":	[{
-										"$NodeId":	"Material-f633ad92-a4cc-49d2-bc93-dd5bf81033d6",
-										"Solid":	"Rock_Stone",
-										"SolidBottomUp":	false
+							"FieldFunction":	{
+								"$NodeId":	"Max.Density-4110f7b8-1456-4ab6-93e4-17396c0f01cd",
+								"Type":	"Max",
+								"Skip":	false,
+								"Inputs":	[{
+										"$NodeId":	"Imported.Density-f1b9b0c5-71c7-4e35-b7e6-167151159541",
+										"Type":	"Imported",
+										"Skip":	false,
+										"Name":	"WinterMountains_Cavern_1_Base"
 									}, {
-										"$NodeId":	"Material-7e0c92fe-270b-497b-ace6-4c46dc6c00e9",
-										"Solid":	"Rock_Shale",
-										"SolidBottomUp":	false
+										"$NodeId":	"Imported.Density-9ebe7036-92a2-4885-923a-413203256d59",
+										"Type":	"Imported",
+										"Skip":	false,
+										"Name":	"WinterMountains_Cavern_2_Base"
 									}, {
-										"$NodeId":	"Material-d43f0d8d-c6df-4c4b-95cf-5cd17dac89ea",
-										"Solid":	"Rock_Basalt",
-										"SolidBottomUp":	false
+										"$NodeId":	"Imported.Density-bdc6252b-64d7-4574-96cd-d4a148a2aa65",
+										"Type":	"Imported",
+										"Skip":	false,
+										"Name":	"WinterMountains_Cavern_3_Base"
+									}, {
+										"$NodeId":	"Imported.Density-a1c83153-cca5-470b-93c4-2c95c374de31",
+										"Type":	"Imported",
+										"Skip":	false,
+										"Name":	"WinterMountains_Cavern_4_Base"
 									}]
+							},
+							"Delimiters":	[{
+									"$NodeId":	"Delimiter.Positions-c0f52b34-5aea-4c8f-92c9-6a5de7f3fb9e",
+									"Min":	-1.0,
+									"Max":	0.3
+								}],
+							"Positions":	{
+								"$NodeId":	"Scaler.Positions-82a32b63-6b04-4de7-808d-1dd963a5c33b",
+								"Type":	"Scaler",
+								"Skip":	false,
+								"Scale":	{
+									"$NodeId":	"Decimal.Vector3d-742c41c8-3e32-4e7d-a925-68a0dd25960a",
+									"X":	40.0,
+									"Y":	40.0,
+									"Z":	40.0
+								},
+								"Positions":	{
+									"$NodeId":	"Jitter2d.Positions-b5ed48fa-66df-4e17-b602-88335ea2d767",
+									"Type":	"Jitter2d",
+									"Skip":	false,
+									"Magnitude":	0.3,
+									"Positions":	{
+										"$NodeId":	"TriangularGrid2d.Positions-2af15d4c-362d-44c0-87d7-625ef197d391",
+										"Type":	"TriangularGrid2d",
+										"Skip":	false
+									}
+								}
+							}
+						},
+						"Prop":	{
+							"$NodeId":	"Locator.Prop-e5459f09-d9e4-4cdb-bb80-96e1583220b0",
+							"Type":	"Locator",
+							"Skip":	false,
+							"PlacementCap":	1,
+							"Prop":	{
+								"$NodeId":	"RandomRotator.Prop-8b5cd8c0-79b9-4d0d-a40e-bf45c821b915",
+								"Type":	"RandomRotator",
+								"Skip":	false,
+								"HorizontalRotations":	true,
+								"Prop":	{
+									"$NodeId":	"Prefab.Prop-7e414ff3-1f30-489c-8047-98de3de8accd",
+									"Type":	"Prefab",
+									"Skip":	false,
+									"WeightedPrefabPaths":	[{
+											"$NodeId":	"WeightedPath.Prefab.Prop-33929f0a-fbde-42a7-8525-56679bfa504e",
+											"Path":	"Cave/Crystal_Pits",
+											"Weight":	0.03
+										}, {
+											"$NodeId":	"WeightedPath.Prefab.Prop-109e5002-a605-47d9-85ca-26522f8f2e29",
+											"Path":	"Cave/Treasure_Rooms/Basalt",
+											"Weight":	0.05
+										}, {
+											"$NodeId":	"WeightedPath.Prefab.Prop-d9483bc3-1d9c-4192-8e7e-6f06e65ef657",
+											"Path":	"Cave/Nodes/Rock_Shale_Thankmas/High",
+											"Weight":	0.4
+										}, {
+											"$NodeId":	"WeightedPath.Prefab.Prop-c5bb92b6-b917-4744-adab-bd9d39d27afd",
+											"Path":	"Cave/Nodes/Tree_Spiral_Thankmas",
+											"Weight":	0.4
+										}, {
+											"$NodeId":	"WeightedPath.Prefab.Prop-b75ee666-6b8f-456b-b097-312773620e6f",
+											"Path":	"Cave/Nodes/Rock_Stone/Crystal",
+											"Weight":	0.1
+										}, {
+											"$NodeId":	"WeightedPath.Prefab.Prop-9a35b17a-b5a0-4c38-9f9a-6e92394928fd",
+											"Path":	"Cave/Nodes/Rock_Stone/Goblin",
+											"Weight":	0.1
+										}],
+									"LegacyPath":	false,
+									"LoadEntities":	true,
+									"MoldingDirection":	"NONE",
+									"MoldingChildren":	false
+								},
+								"Rotations":	[]
+							},
+							"Pattern":	{
+								"$NodeId":	"Floor.Pattern-41394053-3fb6-4ff6-9b58-d382390905cf",
+								"Type":	"Floor",
+								"Skip":	false,
+								"Origin":	{
+									"$NodeId":	"BlockType.Pattern-3a0225a8-3bef-4c55-a6fd-2a5ae46308bc",
+									"Type":	"BlockType",
+									"Skip":	false,
+									"Material":	{
+										"$NodeId":	"Material-2eac6d6f-f749-4b37-a5f8-997c33ac388f",
+										"SolidBottomUp":	false
+									}
+								},
+								"Floor":	{
+									"$NodeId":	"BlockSet.Pattern-ff4113c7-4a9e-4309-a093-33001c0e9948",
+									"Type":	"BlockSet",
+									"Skip":	false,
+									"BlockSet":	{
+										"$NodeId":	"BlockSet.BlockMask-28f6502e-1644-499d-841c-50eddeed1955",
+										"Inclusive":	true,
+										"Materials":	[{
+												"$NodeId":	"Material-f633ad92-a4cc-49d2-bc93-dd5bf81033d6",
+												"Solid":	"Rock_Stone",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-7e0c92fe-270b-497b-ace6-4c46dc6c00e9",
+												"Solid":	"Rock_Shale",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-d43f0d8d-c6df-4c4b-95cf-5cd17dac89ea",
+												"Solid":	"Rock_Basalt",
+												"SolidBottomUp":	false
+											}]
+									}
+								}
+							},
+							"Scanner":	{
+								"$NodeId":	"Linear.Scanner-a1752d9b-d8db-4a5a-b01f-b6f0bafb4442",
+								"Type":	"Linear",
+								"Skip":	false,
+								"Axis":	"Y",
+								"AscendingOrder":	false,
+								"Range":	{
+									"$NodeId":	"Integer.Range-70ba11cd-4b1e-4f2a-8ff9-0323f76f0121",
+									"MinInclusive":	0,
+									"MaxExclusive":	90
+								}
 							}
 						}
-					},
-					"Scanner":	{
-						"$NodeId":	"Linear.Scanner-a1752d9b-d8db-4a5a-b01f-b6f0bafb4442",
-						"Type":	"Linear",
+					}, {
+						"$NodeId":	"Constant.PropDistribution-e87dcb91-aa19-4838-828d-f6aed839edb2",
+						"Type":	"Constant",
 						"Skip":	false,
-						"Axis":	"Y",
-						"AscendingOrder":	false,
-						"Range":	{
-							"$NodeId":	"Integer.Range-70ba11cd-4b1e-4f2a-8ff9-0323f76f0121",
-							"MinInclusive":	0,
-							"MaxExclusive":	90
-						}
-					}
-				}
-			}
-		}, {
-			"$NodeId":	"Runtime-e3876311-5409-492e-a58e-9c0f050672ac",
-			"Skip":	false,
-			"Runtime":	0,
-			"ContextPrecision":	"Chunk",
-			"PropDistribution":	{
-				"$NodeId":	"Constant.PropDistribution-e87dcb91-aa19-4838-828d-f6aed839edb2",
-				"Type":	"Constant",
-				"Skip":	false,
-				"Positions":	{
-					"$NodeId":	"FieldFunction.Positions-c5e7bb41-2a19-4232-9560-f57d665bb4d8",
-					"Type":	"FieldFunction",
-					"Skip":	false,
-					"FieldFunction":	{
-						"$NodeId":	"Max.Density-4c399d56-f35e-46b1-a324-a9dc10c513ea",
-						"Type":	"Max",
-						"Skip":	false,
-						"Inputs":	[{
-								"$NodeId":	"Imported.Density-500015cf-462e-4145-846d-235fcd4f8021",
-								"Type":	"Imported",
-								"Skip":	false,
-								"Name":	"WinterMountains_Cavern_1_Base"
-							}, {
-								"$NodeId":	"Imported.Density-e9f6991d-5784-4f68-97d6-a14e6606fd3d",
-								"Type":	"Imported",
-								"Skip":	false,
-								"Name":	"WinterMountains_Cavern_2_Base"
-							}, {
-								"$NodeId":	"Imported.Density-a4cf1d35-3d60-4420-b919-bea20fce4670",
-								"Type":	"Imported",
-								"Skip":	false,
-								"Name":	"WinterMountains_Cavern_3_Base"
-							}, {
-								"$NodeId":	"Imported.Density-d43c8226-3cc4-4526-83de-52244a64f5fb",
-								"Type":	"Imported",
-								"Skip":	false,
-								"Name":	"WinterMountains_Cavern_4_Base"
-							}]
-					},
-					"Delimiters":	[{
-							"$NodeId":	"Delimiter.Positions-ce27b874-3b36-46ee-9018-795bd6b03cc8",
-							"Min":	0.4,
-							"Max":	1.0
-						}],
-					"Positions":	{
-						"$NodeId":	"Scaler.Positions-84d3008e-f1cd-4f7c-91d1-946e7c95fe98",
-						"Type":	"Scaler",
-						"Skip":	false,
-						"Scale":	{
-							"$NodeId":	"Decimal.Vector3d-08d22c2a-c06c-4500-a52f-de9fcafd1865",
-							"X":	15.0,
-							"Y":	15.0,
-							"Z":	15.0
-						},
 						"Positions":	{
-							"$NodeId":	"Jitter2d.Positions-fa19d729-cd87-4f57-bf2e-5cedb52319d3",
-							"Type":	"Jitter2d",
+							"$NodeId":	"FieldFunction.Positions-c5e7bb41-2a19-4232-9560-f57d665bb4d8",
+							"Type":	"FieldFunction",
 							"Skip":	false,
-							"Magnitude":	0.3,
-							"Positions":	{
-								"$NodeId":	"TriangularGrid2d.Positions-5bc1af71-7a4f-4397-846f-c3d8601cbf82",
-								"Type":	"TriangularGrid2d",
-								"Skip":	false
-							}
-						}
-					}
-				},
-				"Prop":	{
-					"$NodeId":	"Locator.Prop-a1208f58-d296-419f-8337-4998a7d62d52",
-					"Type":	"Locator",
-					"Skip":	false,
-					"PlacementCap":	1,
-					"Prop":	{
-						"$NodeId":	"RandomRotator.Prop-c5ea3243-93a9-4295-b7bc-f81357f6b681",
-						"Type":	"RandomRotator",
-						"Skip":	false,
-						"HorizontalRotations":	true,
-						"Prop":	{
-							"$NodeId":	"Prefab.Prop-e291312e-5095-4df0-878f-917aee47c76c",
-							"Type":	"Prefab",
-							"Skip":	false,
-							"WeightedPrefabPaths":	[{
-									"$NodeId":	"WeightedPath.Prefab.Prop-ea9d8a34-33ae-4ff0-817d-c45c35b224a8",
-									"Path":	"Rock_Formations/Ice_Formations/Stalactites/Floor",
-									"Weight":	0.5
-								}, {
-									"$NodeId":	"WeightedPath.Prefab.Prop-b75b4b72-11ce-424c-ab3e-37ebb366c8bd",
-									"Path":	"Cave/Stalagmites/Rock_Ice/Floor",
-									"Weight":	0.5
-								}, {
-									"$NodeId":	"WeightedPath.Prefab.Prop-8b699707-740d-4f68-9cfc-105a239aa357",
-									"Path":	"Cave/Stalagmites/Rock_Basalt_Crystal/Blue/Floor",
-									"Weight":	0.4
-								}],
-							"LegacyPath":	false,
-							"LoadEntities":	true,
-							"MoldingDirection":	"NONE",
-							"MoldingChildren":	false
-						},
-						"Rotations":	[]
-					},
-					"Pattern":	{
-						"$NodeId":	"Floor.Pattern-3d81446f-39d5-40c5-b058-be678f010073",
-						"Type":	"Floor",
-						"Skip":	false,
-						"Origin":	{
-							"$NodeId":	"BlockType.Pattern-216494b6-4346-4102-b385-eb3e8aa92609",
-							"Type":	"BlockType",
-							"Skip":	false,
-							"Material":	{
-								"$NodeId":	"Material-a57d3f6b-c2a3-48b1-8738-c2481730af82",
-								"SolidBottomUp":	false
-							}
-						},
-						"Floor":	{
-							"$NodeId":	"BlockSet.Pattern-7920db75-8bcf-4013-adf6-4955deca04f5",
-							"Type":	"BlockSet",
-							"Skip":	false,
-							"BlockSet":	{
-								"$NodeId":	"BlockSet.BlockMask-fa116952-71ca-48f1-9aff-ee61a61de627",
-								"Inclusive":	true,
-								"Materials":	[{
-										"$NodeId":	"Material-c77ab31b-00cf-46f5-b8c9-4721dfe4320e",
-										"Solid":	"Rock_Stone",
-										"SolidBottomUp":	false
+							"FieldFunction":	{
+								"$NodeId":	"Max.Density-4c399d56-f35e-46b1-a324-a9dc10c513ea",
+								"Type":	"Max",
+								"Skip":	false,
+								"Inputs":	[{
+										"$NodeId":	"Imported.Density-500015cf-462e-4145-846d-235fcd4f8021",
+										"Type":	"Imported",
+										"Skip":	false,
+										"Name":	"WinterMountains_Cavern_1_Base"
 									}, {
-										"$NodeId":	"Material-2174fa47-e5e8-4f1e-ab96-c113658e69e4",
-										"Solid":	"Rock_Shale",
-										"SolidBottomUp":	false
+										"$NodeId":	"Imported.Density-e9f6991d-5784-4f68-97d6-a14e6606fd3d",
+										"Type":	"Imported",
+										"Skip":	false,
+										"Name":	"WinterMountains_Cavern_2_Base"
 									}, {
-										"$NodeId":	"Material-c7eed7c1-f0df-4f99-af7a-563f2e53a615",
-										"Solid":	"Rock_Basalt",
-										"SolidBottomUp":	false
+										"$NodeId":	"Imported.Density-a4cf1d35-3d60-4420-b919-bea20fce4670",
+										"Type":	"Imported",
+										"Skip":	false,
+										"Name":	"WinterMountains_Cavern_3_Base"
+									}, {
+										"$NodeId":	"Imported.Density-d43c8226-3cc4-4526-83de-52244a64f5fb",
+										"Type":	"Imported",
+										"Skip":	false,
+										"Name":	"WinterMountains_Cavern_4_Base"
 									}]
+							},
+							"Delimiters":	[{
+									"$NodeId":	"Delimiter.Positions-ce27b874-3b36-46ee-9018-795bd6b03cc8",
+									"Min":	0.4,
+									"Max":	1.0
+								}],
+							"Positions":	{
+								"$NodeId":	"Scaler.Positions-84d3008e-f1cd-4f7c-91d1-946e7c95fe98",
+								"Type":	"Scaler",
+								"Skip":	false,
+								"Scale":	{
+									"$NodeId":	"Decimal.Vector3d-08d22c2a-c06c-4500-a52f-de9fcafd1865",
+									"X":	15.0,
+									"Y":	15.0,
+									"Z":	15.0
+								},
+								"Positions":	{
+									"$NodeId":	"Jitter2d.Positions-fa19d729-cd87-4f57-bf2e-5cedb52319d3",
+									"Type":	"Jitter2d",
+									"Skip":	false,
+									"Magnitude":	0.3,
+									"Positions":	{
+										"$NodeId":	"TriangularGrid2d.Positions-5bc1af71-7a4f-4397-846f-c3d8601cbf82",
+										"Type":	"TriangularGrid2d",
+										"Skip":	false
+									}
+								}
+							}
+						},
+						"Prop":	{
+							"$NodeId":	"Locator.Prop-a1208f58-d296-419f-8337-4998a7d62d52",
+							"Type":	"Locator",
+							"Skip":	false,
+							"PlacementCap":	1,
+							"Prop":	{
+								"$NodeId":	"RandomRotator.Prop-c5ea3243-93a9-4295-b7bc-f81357f6b681",
+								"Type":	"RandomRotator",
+								"Skip":	false,
+								"HorizontalRotations":	true,
+								"Prop":	{
+									"$NodeId":	"Prefab.Prop-e291312e-5095-4df0-878f-917aee47c76c",
+									"Type":	"Prefab",
+									"Skip":	false,
+									"WeightedPrefabPaths":	[{
+											"$NodeId":	"WeightedPath.Prefab.Prop-ea9d8a34-33ae-4ff0-817d-c45c35b224a8",
+											"Path":	"Rock_Formations/Ice_Formations/Stalactites/Floor",
+											"Weight":	0.5
+										}, {
+											"$NodeId":	"WeightedPath.Prefab.Prop-b75b4b72-11ce-424c-ab3e-37ebb366c8bd",
+											"Path":	"Cave/Stalagmites/Rock_Ice/Floor",
+											"Weight":	0.5
+										}, {
+											"$NodeId":	"WeightedPath.Prefab.Prop-8b699707-740d-4f68-9cfc-105a239aa357",
+											"Path":	"Cave/Stalagmites/Rock_Basalt_Crystal/Blue/Floor",
+											"Weight":	0.4
+										}],
+									"LegacyPath":	false,
+									"LoadEntities":	true,
+									"MoldingDirection":	"NONE",
+									"MoldingChildren":	false
+								},
+								"Rotations":	[]
+							},
+							"Pattern":	{
+								"$NodeId":	"Floor.Pattern-3d81446f-39d5-40c5-b058-be678f010073",
+								"Type":	"Floor",
+								"Skip":	false,
+								"Origin":	{
+									"$NodeId":	"BlockType.Pattern-216494b6-4346-4102-b385-eb3e8aa92609",
+									"Type":	"BlockType",
+									"Skip":	false,
+									"Material":	{
+										"$NodeId":	"Material-a57d3f6b-c2a3-48b1-8738-c2481730af82",
+										"SolidBottomUp":	false
+									}
+								},
+								"Floor":	{
+									"$NodeId":	"BlockSet.Pattern-7920db75-8bcf-4013-adf6-4955deca04f5",
+									"Type":	"BlockSet",
+									"Skip":	false,
+									"BlockSet":	{
+										"$NodeId":	"BlockSet.BlockMask-fa116952-71ca-48f1-9aff-ee61a61de627",
+										"Inclusive":	true,
+										"Materials":	[{
+												"$NodeId":	"Material-c77ab31b-00cf-46f5-b8c9-4721dfe4320e",
+												"Solid":	"Rock_Stone",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-2174fa47-e5e8-4f1e-ab96-c113658e69e4",
+												"Solid":	"Rock_Shale",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-c7eed7c1-f0df-4f99-af7a-563f2e53a615",
+												"Solid":	"Rock_Basalt",
+												"SolidBottomUp":	false
+											}]
+									}
+								}
+							},
+							"Scanner":	{
+								"$NodeId":	"Linear.Scanner-0cee6a4c-a5af-4df2-af3a-080d940e891d",
+								"Type":	"Linear",
+								"Skip":	false,
+								"Axis":	"Y",
+								"AscendingOrder":	false,
+								"Range":	{
+									"$NodeId":	"Integer.Range-adc19813-45a7-4a58-900a-39fff2464076",
+									"MinInclusive":	0,
+									"MaxExclusive":	90
+								}
 							}
 						}
-					},
-					"Scanner":	{
-						"$NodeId":	"Linear.Scanner-0cee6a4c-a5af-4df2-af3a-080d940e891d",
-						"Type":	"Linear",
+					}, {
+						"$NodeId":	"Constant.PropDistribution-0c8f2b6f-e37a-449f-85ff-4045a5466354",
+						"Type":	"Constant",
 						"Skip":	false,
-						"Axis":	"Y",
-						"AscendingOrder":	false,
-						"Range":	{
-							"$NodeId":	"Integer.Range-adc19813-45a7-4a58-900a-39fff2464076",
-							"MinInclusive":	0,
-							"MaxExclusive":	90
-						}
-					}
-				}
-			}
-		}, {
-			"$NodeId":	"Runtime-14620311-9e02-43c9-a59a-b3133f6f730c",
-			"Skip":	false,
-			"Runtime":	0,
-			"ContextPrecision":	"Chunk",
-			"PropDistribution":	{
-				"$NodeId":	"Constant.PropDistribution-0c8f2b6f-e37a-449f-85ff-4045a5466354",
-				"Type":	"Constant",
-				"Skip":	false,
-				"Positions":	{
-					"$NodeId":	"FieldFunction.Positions-679c2339-d26e-49ed-8a26-b0caca9d72e3",
-					"Type":	"FieldFunction",
-					"Skip":	false,
-					"FieldFunction":	{
-						"$NodeId":	"Max.Density-e377b500-7dcb-4711-8f76-59ef901c6e23",
-						"Type":	"Max",
-						"Skip":	false,
-						"Inputs":	[{
-								"$NodeId":	"Imported.Density-e47dfd07-3c85-4c14-b3db-bf5d182d286b",
-								"Type":	"Imported",
-								"Skip":	false,
-								"Name":	"WinterMountains_Cavern_1_Base"
-							}, {
-								"$NodeId":	"Imported.Density-c4cbf591-7f10-42f0-843d-d0e48b1d331c",
-								"Type":	"Imported",
-								"Skip":	false,
-								"Name":	"WinterMountains_Cavern_2_Base"
-							}, {
-								"$NodeId":	"Imported.Density-acf131f7-7fb3-4628-9159-41e08684ce3e",
-								"Type":	"Imported",
-								"Skip":	false,
-								"Name":	"WinterMountains_Cavern_3_Base"
-							}, {
-								"$NodeId":	"Imported.Density-d9793ed5-44f7-4b4a-8ef1-374d13325b9d",
-								"Type":	"Imported",
-								"Skip":	false,
-								"Name":	"WinterMountains_Cavern_4_Base"
-							}]
-					},
-					"Delimiters":	[{
-							"$NodeId":	"Delimiter.Positions-1978d1d2-0dfc-451a-b871-57825aae8b2d",
-							"Min":	0.4,
-							"Max":	1.0
-						}],
-					"Positions":	{
-						"$NodeId":	"Scaler.Positions-044b7065-b841-4552-9db3-d22ec69972a5",
-						"Type":	"Scaler",
-						"Skip":	false,
-						"Scale":	{
-							"$NodeId":	"Decimal.Vector3d-a696366e-e286-4c25-8dad-b4bf041d39e3",
-							"X":	15.0,
-							"Y":	15.0,
-							"Z":	15.0
-						},
 						"Positions":	{
-							"$NodeId":	"Jitter2d.Positions-190c89a1-39f6-42c8-8ab6-de35acea230e",
-							"Type":	"Jitter2d",
+							"$NodeId":	"FieldFunction.Positions-679c2339-d26e-49ed-8a26-b0caca9d72e3",
+							"Type":	"FieldFunction",
 							"Skip":	false,
-							"Magnitude":	0.3,
-							"Positions":	{
-								"$NodeId":	"TriangularGrid2d.Positions-26d4d976-f93c-45e7-93ba-af65dc8f334d",
-								"Type":	"TriangularGrid2d",
-								"Skip":	false
-							}
-						}
-					}
-				},
-				"Prop":	{
-					"$NodeId":	"Locator.Prop-45ab0229-0a86-46f1-8006-dccc9d59c177",
-					"Type":	"Locator",
-					"Skip":	false,
-					"PlacementCap":	1,
-					"Prop":	{
-						"$NodeId":	"RandomRotator.Prop-807daa66-50d0-4743-ab1e-95a872726331",
-						"Type":	"RandomRotator",
-						"Skip":	false,
-						"HorizontalRotations":	true,
-						"Prop":	{
-							"$NodeId":	"Prefab.Prop-32a8095a-061c-45d3-9b97-2e269dd02036",
-							"Type":	"Prefab",
-							"Skip":	false,
-							"WeightedPrefabPaths":	[{
-									"$NodeId":	"WeightedPath.Prefab.Prop-3bad6558-7841-4857-9870-4493d378da22",
-									"Path":	"Rock_Formations/Ice_Formations/Stalactites/Ceiling",
-									"Weight":	0.5
-								}, {
-									"$NodeId":	"WeightedPath.Prefab.Prop-1ccc0fe7-1d25-48a2-ba3e-08132ff6041d",
-									"Path":	"Cave/Stalagmites/Rock_Ice/Ceiling",
-									"Weight":	0.5
-								}, {
-									"$NodeId":	"WeightedPath.Prefab.Prop-6de76284-8a90-46e4-9a51-b54fa6cb8563",
-									"Path":	"Cave/Stalagmites/Rock_Basalt_Crystal/Blue/Ceiling",
-									"Weight":	0.4
-								}],
-							"LegacyPath":	false,
-							"LoadEntities":	true,
-							"MoldingDirection":	"NONE",
-							"MoldingChildren":	false
-						},
-						"Rotations":	[]
-					},
-					"Pattern":	{
-						"$NodeId":	"Ceiling.Pattern-0663c458-2c97-4807-bcae-256f8aaa80ac",
-						"Type":	"Ceiling",
-						"Skip":	false,
-						"Ceiling":	{
-							"$NodeId":	"BlockSet.Pattern-46df83b8-5e97-45e0-946c-5087d0fc5521",
-							"Type":	"BlockSet",
-							"Skip":	false,
-							"BlockSet":	{
-								"$NodeId":	"BlockSet.BlockMask-e61729ee-dc20-47dc-9fd5-2cb857c97972",
-								"Inclusive":	true,
-								"Materials":	[{
-										"$NodeId":	"Material-5f001174-1171-44fe-93bd-c9b55b6e2696",
-										"Solid":	"Rock_Stone",
-										"SolidBottomUp":	false
+							"FieldFunction":	{
+								"$NodeId":	"Max.Density-e377b500-7dcb-4711-8f76-59ef901c6e23",
+								"Type":	"Max",
+								"Skip":	false,
+								"Inputs":	[{
+										"$NodeId":	"Imported.Density-e47dfd07-3c85-4c14-b3db-bf5d182d286b",
+										"Type":	"Imported",
+										"Skip":	false,
+										"Name":	"WinterMountains_Cavern_1_Base"
 									}, {
-										"$NodeId":	"Material-a3a0769f-a7c3-4aea-8abb-3269d2dd55ca",
-										"Solid":	"Rock_Shale",
-										"SolidBottomUp":	false
+										"$NodeId":	"Imported.Density-c4cbf591-7f10-42f0-843d-d0e48b1d331c",
+										"Type":	"Imported",
+										"Skip":	false,
+										"Name":	"WinterMountains_Cavern_2_Base"
 									}, {
-										"$NodeId":	"Material-5aae9623-1291-4bb5-a663-33b301cfb083",
-										"Solid":	"Rock_Basalt",
-										"SolidBottomUp":	false
+										"$NodeId":	"Imported.Density-acf131f7-7fb3-4628-9159-41e08684ce3e",
+										"Type":	"Imported",
+										"Skip":	false,
+										"Name":	"WinterMountains_Cavern_3_Base"
+									}, {
+										"$NodeId":	"Imported.Density-d9793ed5-44f7-4b4a-8ef1-374d13325b9d",
+										"Type":	"Imported",
+										"Skip":	false,
+										"Name":	"WinterMountains_Cavern_4_Base"
 									}]
+							},
+							"Delimiters":	[{
+									"$NodeId":	"Delimiter.Positions-1978d1d2-0dfc-451a-b871-57825aae8b2d",
+									"Min":	0.4,
+									"Max":	1.0
+								}],
+							"Positions":	{
+								"$NodeId":	"Scaler.Positions-044b7065-b841-4552-9db3-d22ec69972a5",
+								"Type":	"Scaler",
+								"Skip":	false,
+								"Scale":	{
+									"$NodeId":	"Decimal.Vector3d-a696366e-e286-4c25-8dad-b4bf041d39e3",
+									"X":	15.0,
+									"Y":	15.0,
+									"Z":	15.0
+								},
+								"Positions":	{
+									"$NodeId":	"Jitter2d.Positions-190c89a1-39f6-42c8-8ab6-de35acea230e",
+									"Type":	"Jitter2d",
+									"Skip":	false,
+									"Magnitude":	0.3,
+									"Positions":	{
+										"$NodeId":	"TriangularGrid2d.Positions-26d4d976-f93c-45e7-93ba-af65dc8f334d",
+										"Type":	"TriangularGrid2d",
+										"Skip":	false
+									}
+								}
 							}
 						},
-						"Origin":	{
-							"$NodeId":	"BlockType.Pattern-651cc7a8-44ab-430e-a7da-2454eea8a6b1",
-							"Type":	"BlockType",
+						"Prop":	{
+							"$NodeId":	"Locator.Prop-45ab0229-0a86-46f1-8006-dccc9d59c177",
+							"Type":	"Locator",
 							"Skip":	false,
-							"Material":	{
-								"$NodeId":	"Material-b67f9077-9aec-4e71-a5ab-1ff0aa845eb8",
-								"SolidBottomUp":	false
+							"PlacementCap":	1,
+							"Prop":	{
+								"$NodeId":	"RandomRotator.Prop-807daa66-50d0-4743-ab1e-95a872726331",
+								"Type":	"RandomRotator",
+								"Skip":	false,
+								"HorizontalRotations":	true,
+								"Prop":	{
+									"$NodeId":	"Prefab.Prop-32a8095a-061c-45d3-9b97-2e269dd02036",
+									"Type":	"Prefab",
+									"Skip":	false,
+									"WeightedPrefabPaths":	[{
+											"$NodeId":	"WeightedPath.Prefab.Prop-3bad6558-7841-4857-9870-4493d378da22",
+											"Path":	"Rock_Formations/Ice_Formations/Stalactites/Ceiling",
+											"Weight":	0.5
+										}, {
+											"$NodeId":	"WeightedPath.Prefab.Prop-1ccc0fe7-1d25-48a2-ba3e-08132ff6041d",
+											"Path":	"Cave/Stalagmites/Rock_Ice/Ceiling",
+											"Weight":	0.5
+										}, {
+											"$NodeId":	"WeightedPath.Prefab.Prop-6de76284-8a90-46e4-9a51-b54fa6cb8563",
+											"Path":	"Cave/Stalagmites/Rock_Basalt_Crystal/Blue/Ceiling",
+											"Weight":	0.4
+										}],
+									"LegacyPath":	false,
+									"LoadEntities":	true,
+									"MoldingDirection":	"NONE",
+									"MoldingChildren":	false
+								},
+								"Rotations":	[]
+							},
+							"Pattern":	{
+								"$NodeId":	"Ceiling.Pattern-0663c458-2c97-4807-bcae-256f8aaa80ac",
+								"Type":	"Ceiling",
+								"Skip":	false,
+								"Ceiling":	{
+									"$NodeId":	"BlockSet.Pattern-46df83b8-5e97-45e0-946c-5087d0fc5521",
+									"Type":	"BlockSet",
+									"Skip":	false,
+									"BlockSet":	{
+										"$NodeId":	"BlockSet.BlockMask-e61729ee-dc20-47dc-9fd5-2cb857c97972",
+										"Inclusive":	true,
+										"Materials":	[{
+												"$NodeId":	"Material-5f001174-1171-44fe-93bd-c9b55b6e2696",
+												"Solid":	"Rock_Stone",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-a3a0769f-a7c3-4aea-8abb-3269d2dd55ca",
+												"Solid":	"Rock_Shale",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-5aae9623-1291-4bb5-a663-33b301cfb083",
+												"Solid":	"Rock_Basalt",
+												"SolidBottomUp":	false
+											}]
+									}
+								},
+								"Origin":	{
+									"$NodeId":	"BlockType.Pattern-651cc7a8-44ab-430e-a7da-2454eea8a6b1",
+									"Type":	"BlockType",
+									"Skip":	false,
+									"Material":	{
+										"$NodeId":	"Material-b67f9077-9aec-4e71-a5ab-1ff0aa845eb8",
+										"SolidBottomUp":	false
+									}
+								}
+							},
+							"Scanner":	{
+								"$NodeId":	"Linear.Scanner-b4cd46db-3205-4d92-8a1f-7917dfb5a615",
+								"Type":	"Linear",
+								"Skip":	false,
+								"Axis":	"Y",
+								"AscendingOrder":	false,
+								"Range":	{
+									"$NodeId":	"Integer.Range-fe6ebc93-84ff-44e4-8650-fb6a7fd43d95",
+									"MinInclusive":	0,
+									"MaxExclusive":	90
+								}
 							}
 						}
-					},
-					"Scanner":	{
-						"$NodeId":	"Linear.Scanner-b4cd46db-3205-4d92-8a1f-7917dfb5a615",
-						"Type":	"Linear",
-						"Skip":	false,
-						"Axis":	"Y",
-						"AscendingOrder":	false,
-						"Range":	{
-							"$NodeId":	"Integer.Range-fe6ebc93-84ff-44e4-8650-fb6a7fd43d95",
-							"MinInclusive":	0,
-							"MaxExclusive":	90
-						}
-					}
-				}
+					}]
 			}
 		}],
 	"EnvironmentProvider":	{
@@ -10298,6 +10268,12 @@
 			"Normalizer.Density-1d24dc3d-ca56-486a-a0ab-252cc0f5acdb":	{
 				"$Position":	{
 					"$x":	8145,
+					"$y":	-22051
+				}
+			},
+			"Imported.Density-f237e67a-8c7a-4f98-a401-aecf12af01bc":	{
+				"$Position":	{
+					"$x":	8766,
 					"$y":	-22051
 				}
 			},
@@ -15940,8 +15916,8 @@
 			},
 			"Runtime-85d63958-e9d0-4b91-8a06-b6b525491fa5":	{
 				"$Position":	{
-					"$x":	-19577,
-					"$y":	24883
+					"$x":	-20745,
+					"$y":	24871
 				}
 			},
 			"Constant.PropDistribution-826a422d-5706-4046-aada-154b956a0538":	{
@@ -16532,12 +16508,6 @@
 					"$y":	27312
 				}
 			},
-			"Runtime-b7c30580-a510-407e-ab78-b508da1067b9":	{
-				"$Position":	{
-					"$x":	-19807,
-					"$y":	26986
-				}
-			},
 			"Constant.PropDistribution-85ca43fe-39b3-4d67-b7e2-eee5959d4c1a":	{
 				"$Position":	{
 					"$x":	-19045,
@@ -16880,12 +16850,6 @@
 					"$y":	30319
 				}
 			},
-			"Runtime-2620fb0a-ead1-45b1-89a1-b4da1f36c0b2":	{
-				"$Position":	{
-					"$x":	-19640,
-					"$y":	28932
-				}
-			},
 			"Constant.PropDistribution-8b9b7d4f-17de-4aca-b392-dabc85385013":	{
 				"$Position":	{
 					"$x":	-18911,
@@ -17046,12 +17010,6 @@
 				"$Position":	{
 					"$x":	-16896,
 					"$y":	29523
-				}
-			},
-			"Runtime-d2eae6fe-92ca-4510-a297-b6970fcfc60e":	{
-				"$Position":	{
-					"$x":	-19798,
-					"$y":	30056
 				}
 			},
 			"Constant.PropDistribution-048a1dfb-4fec-4344-bf7f-7eedb3189d23":	{
@@ -17456,12 +17414,6 @@
 					"$y":	32142
 				}
 			},
-			"Runtime-1e4a2f21-1c77-489d-a57a-25611da6963e":	{
-				"$Position":	{
-					"$x":	-19687,
-					"$y":	32102
-				}
-			},
 			"Constant.PropDistribution-f95e3126-652f-4df9-84d0-ee18f1599d16":	{
 				"$Position":	{
 					"$x":	-18958,
@@ -17622,12 +17574,6 @@
 				"$Position":	{
 					"$x":	-16943,
 					"$y":	32693
-				}
-			},
-			"Runtime-20ec4cc3-b178-46b8-83f0-e4c689176641":	{
-				"$Position":	{
-					"$x":	-19845,
-					"$y":	33226
 				}
 			},
 			"Constant.PropDistribution-738c6382-9580-4bed-82fb-ee587394bc87":	{
@@ -17992,8 +17938,8 @@
 			},
 			"Runtime-584f8f76-b1d5-4313-9af4-1540044ef634":	{
 				"$Position":	{
-					"$x":	-19972,
-					"$y":	35889
+					"$x":	-20785,
+					"$y":	35890
 				}
 			},
 			"Constant.PropDistribution-811dfbcf-0ad4-4174-bbe9-15143cb08e88":	{
@@ -18182,12 +18128,6 @@
 					"$y":	37037
 				}
 			},
-			"Runtime-e3876311-5409-492e-a58e-9c0f050672ac":	{
-				"$Position":	{
-					"$x":	-19885,
-					"$y":	38686
-				}
-			},
 			"Constant.PropDistribution-e87dcb91-aa19-4838-828d-f6aed839edb2":	{
 				"$Position":	{
 					"$x":	-19150,
@@ -18354,12 +18294,6 @@
 				"$Position":	{
 					"$x":	-16803,
 					"$y":	39834
-				}
-			},
-			"Runtime-14620311-9e02-43c9-a59a-b3133f6f730c":	{
-				"$Position":	{
-					"$x":	-19542,
-					"$y":	41310
 				}
 			},
 			"Constant.PropDistribution-0c8f2b6f-e37a-449f-85ff-4045a5466354":	{
@@ -19190,10 +19124,16 @@
 					"$y":	34588
 				}
 			},
-			"Imported.Density-f237e67a-8c7a-4f98-a401-aecf12af01bc":	{
+			"Union.PropDistribution-33dc2c99-02e2-4032-813b-5e7828032f8b":	{
 				"$Position":	{
-					"$x":	8766,
-					"$y":	-22051
+					"$x":	-19972,
+					"$y":	35977
+				}
+			},
+			"Union.PropDistribution-2dffc073-918c-45fa-a8ca-f9f3b7194c96":	{
+				"$Position":	{
+					"$x":	-19596,
+					"$y":	24955
 				}
 			}
 		},
@@ -19555,7 +19495,7 @@
 					"$y":	8805
 				},
 				"inputConnections":	["Biome-e24e5daf-dbc1-468c-aa4b-8175a5955181:PropsPin"],
-				"outputConnections":	["Runtime-febbef20-6b18-4278-abc8-3ceaa339c550:Output", "Runtime-62e473d2-e262-4d95-8967-006c689adb64:Output", "Runtime-5bdce241-d57c-4573-8ac1-cdddd402cc38:Output", "Runtime-6318795f-43f3-45d7-8cf0-07a92dc2c5f4:Output", "Runtime-7df42a71-b5aa-4a0b-9a1c-c804ffcdea3b:Output", "Runtime-a6e6f965-7a24-486a-834f-f76125caedd8:Output", "Runtime-a0c0bcac-b320-4466-a452-6874f80545fc:Output", "Runtime-f7a904ea-d63b-4cdb-a86c-9089a60f1f49:Output", "Runtime-d2fe5fe2-aa6d-4959-8f72-cd18d1c85730:Output", "Runtime-ec6d1c20-c399-46e3-a0f3-38ea3b512842:Output", "Runtime-8dda9d4f-0fff-4f80-8bcf-3d5054520ae1:Output", "Runtime-aff50191-8e8c-47ed-bf2d-4798ddbdcc60:Output", "Runtime-2c8c486a-da22-401b-95b7-cfd7753614b9:Output", "Runtime-85d63958-e9d0-4b91-8a06-b6b525491fa5:Output", "Runtime-cd3ee86b-1b7d-4e20-8abb-97bf3775c31f:Output", "Runtime-b7c30580-a510-407e-ab78-b508da1067b9:Output", "Runtime-29472e0c-0b3a-4a9f-a35e-2ae2b9d87139:Output", "Runtime-2620fb0a-ead1-45b1-89a1-b4da1f36c0b2:Output", "Runtime-d2eae6fe-92ca-4510-a297-b6970fcfc60e:Output", "Runtime-cd965a13-4c17-4cfb-91bf-1ea581b7f36f:Output", "Runtime-1e4a2f21-1c77-489d-a57a-25611da6963e:Output", "Runtime-20ec4cc3-b178-46b8-83f0-e4c689176641:Output", "Runtime-898ed1be-cd6a-403f-a260-62ec6f2ddfbd:Output", "Runtime-584f8f76-b1d5-4313-9af4-1540044ef634:Output", "Runtime-e3876311-5409-492e-a58e-9c0f050672ac:Output", "Runtime-14620311-9e02-43c9-a59a-b3133f6f730c:Output"],
+				"outputConnections":	["Runtime-febbef20-6b18-4278-abc8-3ceaa339c550:Output", "Runtime-62e473d2-e262-4d95-8967-006c689adb64:Output", "Runtime-5bdce241-d57c-4573-8ac1-cdddd402cc38:Output", "Runtime-6318795f-43f3-45d7-8cf0-07a92dc2c5f4:Output", "Runtime-7df42a71-b5aa-4a0b-9a1c-c804ffcdea3b:Output", "Runtime-a6e6f965-7a24-486a-834f-f76125caedd8:Output", "Runtime-a0c0bcac-b320-4466-a452-6874f80545fc:Output", "Runtime-f7a904ea-d63b-4cdb-a86c-9089a60f1f49:Output", "Runtime-d2fe5fe2-aa6d-4959-8f72-cd18d1c85730:Output", "Runtime-ec6d1c20-c399-46e3-a0f3-38ea3b512842:Output", "Runtime-8dda9d4f-0fff-4f80-8bcf-3d5054520ae1:Output", "Runtime-aff50191-8e8c-47ed-bf2d-4798ddbdcc60:Output", "Runtime-2c8c486a-da22-401b-95b7-cfd7753614b9:Output", "Runtime-85d63958-e9d0-4b91-8a06-b6b525491fa5:Output", "Runtime-cd3ee86b-1b7d-4e20-8abb-97bf3775c31f:Output", "Runtime-29472e0c-0b3a-4a9f-a35e-2ae2b9d87139:Output", "Runtime-cd965a13-4c17-4cfb-91bf-1ea581b7f36f:Output", "Runtime-898ed1be-cd6a-403f-a260-62ec6f2ddfbd:Output", "Runtime-584f8f76-b1d5-4313-9af4-1540044ef634:Output"],
 				"sourceEndpoint":	"Biome-e24e5daf-dbc1-468c-aa4b-8175a5955181:PropsPin",
 				"targetEndpoint":	"Runtime-febbef20-6b18-4278-abc8-3ceaa339c550:Output"
 			}
@@ -20019,10 +19959,10 @@
 			}, {
 				"$Position":	{
 					"$x":	-20098.75,
-					"$y":	28465.9375
+					"$y":	28495.125
 				},
 				"$width":	6769.25,
-				"$height":	2710.125,
+				"$height":	2680.9375,
 				"$name":	"Stalactides/Mites Basalt"
 			}, {
 				"$Position":	{
