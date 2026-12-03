@@ -19,7 +19,7 @@
       {
         "Type": "Single",
         "Item": {
-          "ItemId": "Ingredient_Motes_Light",
+          "ItemId": "Ice_Enchanted",
           "QuantityMin": 1,
           "QuantityMax": 3
         }

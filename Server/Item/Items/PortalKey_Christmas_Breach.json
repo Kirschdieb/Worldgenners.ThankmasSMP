@@ -9,7 +9,7 @@
   ],
   "PortalKey": {
     "PortalType": "PortalKey_Christmas_Breach",
-    "TimeLimitSeconds": 1200
+    "TimeLimitSeconds": 600
   },
   "BlockType": {
     "DrawType": "Model",
