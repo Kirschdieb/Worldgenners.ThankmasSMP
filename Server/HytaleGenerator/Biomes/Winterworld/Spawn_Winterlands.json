@@ -1095,7 +1095,7 @@
 															"Skip":	false,
 															"Material":	{
 																"$NodeId":	"Material-3b4357de-4bf8-41ab-90b7-cc51530b8000",
-																"Solid":	"Rock_Basalt",
+																"Solid":	"Rock_Basalt_Surface",
 																"SolidBottomUp":	false
 															}
 														}
@@ -2005,6 +2005,21 @@
 												"$NodeId":	"Material-fb6959e0-76ce-4200-9837-d7bbe0cfc37e",
 												"Fluid":	"Water_Source",
 												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-5f32cbba-acc5-46ac-b9fb-24707adbab8d",
+												"Solid":	"Rock_Ice_Fast",
+												"Fluid":	"",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-d1cc9bc0-2f12-467c-a0da-bee3ea6cc285",
+												"Solid":	"Rock_Ice",
+												"Fluid":	"",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-7c688c3f-35ea-48a5-ad63-5491849c9575",
+												"Solid":	"Rock_Ice_Permafrost",
+												"Fluid":	"",
+												"SolidBottomUp":	false
 											}]
 									},
 									"Advanced":	[]
@@ -2220,6 +2235,21 @@
 											}, {
 												"$NodeId":	"Material-8716fc06-55b7-42d8-9e76-9a20f2e02640",
 												"Fluid":	"Water_Source",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-64a0eb14-05ba-445f-b8db-127a360ecbb4",
+												"Solid":	"Rock_Ice_Fast",
+												"Fluid":	"",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-0a306248-3b8c-4b21-be8e-a8ebd750feaf",
+												"Solid":	"Rock_Ice",
+												"Fluid":	"",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-74350540-9186-442b-950b-db3b883e56c3",
+												"Solid":	"Rock_Ice_Permafrost",
+												"Fluid":	"",
 												"SolidBottomUp":	false
 											}]
 									},
@@ -6162,7 +6192,7 @@
 					"Type":	"Constant",
 					"ExportAs":	"",
 					"Skip":	false,
-					"Environment":	"Env_Zone3_Caves"
+					"Environment":	"Env_Winterlands_Caves_A"
 				},
 				"Range":	{
 					"$NodeId":	"Decimal.Range-1d20a2a4-9a61-4021-8bd8-9bfa69d5006f",
@@ -6316,56 +6346,56 @@
 			},
 			"Mix.Density-28c1aabf-fb60-4d9d-8cfa-429528abe2b8":	{
 				"$Position":	{
-					"$x":	-1231,
-					"$y":	-14310
+					"$x":	-985,
+					"$y":	-14344
 				}
 			},
 			"Imported.Density-ad2b1c4e-9af3-42db-81f9-7ae404bdeafc":	{
 				"$Position":	{
-					"$x":	-557,
-					"$y":	-14463
+					"$x":	-311,
+					"$y":	-14497
 				}
 			},
 			"Constant.Density-b3072efb-8f10-429c-8856-16b536263ecd":	{
 				"$Position":	{
-					"$x":	-557,
-					"$y":	-14310
+					"$x":	-311,
+					"$y":	-14344
 				}
 			},
 			"YOverride.Density-30a148b3-4c62-4365-8e29-54d92998d205":	{
 				"$Position":	{
-					"$x":	-552,
-					"$y":	-14120
+					"$x":	-306,
+					"$y":	-14154
 				}
 			},
 			"Cache.Density-6a64f24c-7154-486e-afd1-c53b80600e4d":	{
 				"$Position":	{
-					"$x":	51,
-					"$y":	-14120
+					"$x":	296,
+					"$y":	-14154
 				}
 			},
 			"Distance.Density-cc628d48-9512-4114-ba98-bc2fc550f3d8":	{
 				"$Position":	{
-					"$x":	705,
-					"$y":	-14120
+					"$x":	950,
+					"$y":	-14154
 				}
 			},
 			"Manual.Curve-029d84dd-f95f-4efe-8d43-a0b421cc39be":	{
 				"$Position":	{
-					"$x":	1322,
-					"$y":	-14120
+					"$x":	1567,
+					"$y":	-14154
 				}
 			},
 			"CurvePoint.Curve-b4ca0af1-6293-47b4-9eda-a5a7cb99020a":	{
 				"$Position":	{
-					"$x":	2251,
-					"$y":	-14120
+					"$x":	2496,
+					"$y":	-14154
 				}
 			},
 			"CurvePoint.Curve-93686a5c-29f8-4012-a8ff-6e6c3441cf5c":	{
 				"$Position":	{
-					"$x":	2251,
-					"$y":	-13987
+					"$x":	2496,
+					"$y":	-14021
 				}
 			},
 			"MultiMix.Density-98156ca0-27d7-4b78-bece-31f9222650a8":	{
@@ -6682,38 +6712,38 @@
 			},
 			"YOverride.Density-363f8386-8a8b-4748-a8f2-cf5416c7ea25":	{
 				"$Position":	{
-					"$x":	3776,
-					"$y":	-11685
+					"$x":	3845,
+					"$y":	-11958
 				}
 			},
 			"Cache.Density-20943021-9c2a-4a95-9c9a-659243ad92b5":	{
 				"$Position":	{
-					"$x":	4390,
-					"$y":	-11688
+					"$x":	4459,
+					"$y":	-11961
 				}
 			},
 			"Distance.Density-1c83db6d-2879-49e5-9a6f-03407a3b358d":	{
 				"$Position":	{
-					"$x":	5020,
-					"$y":	-11688
+					"$x":	5089,
+					"$y":	-11961
 				}
 			},
 			"Manual.Curve-0411c5f1-a351-4113-89ce-2f64371a19d6":	{
 				"$Position":	{
-					"$x":	5647,
-					"$y":	-11688
+					"$x":	5716,
+					"$y":	-11961
 				}
 			},
 			"CurvePoint.Curve-22c9c17e-5cf7-4369-936d-d3eb84f14f61":	{
 				"$Position":	{
-					"$x":	6599,
-					"$y":	-11688
+					"$x":	6668,
+					"$y":	-11961
 				}
 			},
 			"CurvePoint.Curve-d5206997-eb5c-4ea5-8dac-dac2af4dcc9e":	{
 				"$Position":	{
-					"$x":	6599,
-					"$y":	-11555
+					"$x":	6668,
+					"$y":	-11828
 				}
 			},
 			"Constant.Density-0145839f-99fc-404b-96e4-5a6a1cf5b52f":	{
@@ -8494,14 +8524,14 @@
 			},
 			"Material-0a476be0-41aa-49ef-abcc-192a6152d30e":	{
 				"$Position":	{
-					"$x":	-16382,
-					"$y":	14099
+					"$x":	-16308,
+					"$y":	14100
 				}
 			},
 			"Material-fb6959e0-76ce-4200-9837-d7bbe0cfc37e":	{
 				"$Position":	{
-					"$x":	-16382,
-					"$y":	14271
+					"$x":	-16308,
+					"$y":	14233
 				}
 			},
 			"Assigned.PropDistribution-871fa1a2-3120-4151-8816-272c285ad957":	{
@@ -8740,14 +8770,14 @@
 			},
 			"Material-8c78dc93-f679-42a9-bd85-7a1fc5e7eea5":	{
 				"$Position":	{
-					"$x":	-16427,
+					"$x":	-16368,
 					"$y":	18861
 				}
 			},
 			"Material-8716fc06-55b7-42d8-9e76-9a20f2e02640":	{
 				"$Position":	{
-					"$x":	-16425,
-					"$y":	19027
+					"$x":	-16368,
+					"$y":	18993
 				}
 			},
 			"Runtime-62e473d2-e262-4d95-8967-006c689adb64":	{
@@ -14017,6 +14047,42 @@
 					"$x":	12257,
 					"$y":	-203
 				}
+			},
+			"Material-5f32cbba-acc5-46ac-b9fb-24707adbab8d":	{
+				"$Position":	{
+					"$x":	-16308,
+					"$y":	14366
+				}
+			},
+			"Material-d1cc9bc0-2f12-467c-a0da-bee3ea6cc285":	{
+				"$Position":	{
+					"$x":	-16308,
+					"$y":	14499
+				}
+			},
+			"Material-7c688c3f-35ea-48a5-ad63-5491849c9575":	{
+				"$Position":	{
+					"$x":	-16308,
+					"$y":	14632
+				}
+			},
+			"Material-74350540-9186-442b-950b-db3b883e56c3":	{
+				"$Position":	{
+					"$x":	-16368,
+					"$y":	19392
+				}
+			},
+			"Material-0a306248-3b8c-4b21-be8e-a8ebd750feaf":	{
+				"$Position":	{
+					"$x":	-16368,
+					"$y":	19259
+				}
+			},
+			"Material-64a0eb14-05ba-445f-b8db-127a360ecbb4":	{
+				"$Position":	{
+					"$x":	-16368,
+					"$y":	19126
+				}
 			}
 		},
 		"$FloatingNodes":	[{
@@ -14532,7 +14598,7 @@
 					"$y":	-17881.8125
 				},
 				"$width":	11743.625,
-				"$height":	6122.9375,
+				"$height":	6600.1875,
 				"$name":	"Surface"
 			}, {
 				"$Position":	{
@@ -14548,7 +14614,7 @@
 					"$y":	10177.6875
 				},
 				"$width":	7551.5,
-				"$height":	4324,
+				"$height":	4637.25,
 				"$name":	"Gold Ore"
 			}, {
 				"$Position":	{

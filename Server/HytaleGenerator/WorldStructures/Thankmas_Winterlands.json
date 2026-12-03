@@ -41,7 +41,7 @@
 	},
   "SpawnPositions" : {
     "Type" : "Imported",
-    "Name" : "Portals-Drasslheim-Spawn"
+    "Name" : "Winterlands-Spawn"
   },
   "Framework" : [
     {
@@ -51,11 +51,11 @@
           "Name" : "Spawns",
           "Positions" : {
             "Type" : "List",
-            "ExportAs" : "Portals-Drasslheim-Spawn",
+            "ExportAs" : "Winterlands-Spawn",
             "Positions": [
               {
                 "X": 0,
-                "Y": 201,
+                "Y": 156,
                 "Z": 0
               }
             ]
