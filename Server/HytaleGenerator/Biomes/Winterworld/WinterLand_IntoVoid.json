@@ -1341,11 +1341,11 @@
 																	"Type":	"Manual",
 																	"Points":	[{
 																			"$NodeId":	"CurvePoint.Curve-27e96571-7dca-4116-ab54-fb327b390dc3",
-																			"In":	2000.0,
+																			"In":	1500.0,
 																			"Out":	1.0
 																		}, {
 																			"$NodeId":	"CurvePoint.Curve-59756487-ada6-4651-900b-a3ff80431b13",
-																			"In":	2300.0,
+																			"In":	1800.0,
 																			"Out":	0.0
 																		}]
 																}
