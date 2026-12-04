@@ -4581,10 +4581,37 @@
 																}]
 														},
 														"Pattern":	{
-															"$NodeId":	"Imported.Pattern-9f53b578-31ac-43ec-92a4-7a80b9261d16",
-															"Type":	"Imported",
+															"$NodeId":	"Floor.Pattern-5f1dcaac-16c1-4d8e-8625-d18139db93db",
+															"Type":	"Floor",
+															"ExportAs":	"Floor_Grass_Pattern_No_Snow",
 															"Skip":	false,
-															"Name":	"FloorGrassPattern"
+															"Origin":	{
+																"$NodeId":	"BlockType.Pattern-0fa7a1bb-19d4-4fcf-bc29-a2b022168027",
+																"Type":	"BlockType",
+																"Skip":	false
+															},
+															"Floor":	{
+																"$NodeId":	"BlockSet.Pattern-33bec033-bbca-432e-b412-8ae955b2a212",
+																"Type":	"BlockSet",
+																"Skip":	false,
+																"BlockSet":	{
+																	"$NodeId":	"BlockSet.BlockMask-4dee7b0f-c5c4-4666-8a2d-25d8cdd1defe",
+																	"Inclusive":	true,
+																	"Materials":	[{
+																			"$NodeId":	"Material-6db850ad-5a92-4992-9d52-6fbf56bb90d7",
+																			"Solid":	"Soil_Grass",
+																			"SolidBottomUp":	false
+																		}, {
+																			"$NodeId":	"Material-01390403-7373-44f4-bdb1-2be63ab8bbf0",
+																			"Solid":	"Soil_Grass_Full",
+																			"SolidBottomUp":	false
+																		}, {
+																			"$NodeId":	"Material-cce9bcab-3467-4c94-a3e1-15354e57f72c",
+																			"Solid":	"Soil_Leaves",
+																			"SolidBottomUp":	false
+																		}]
+																}
+															}
 														},
 														"Scanner":	{
 															"$NodeId":	"Linear.Scanner-a2216b4a-26ea-4c60-ab81-636fb368610d",
@@ -4704,7 +4731,7 @@
 															"$NodeId":	"Imported.Pattern-c1e028b7-1577-4aac-9b74-e2f2c39a23d1",
 															"Type":	"Imported",
 															"Skip":	false,
-															"Name":	"FloorGrassPattern"
+															"Name":	"Floor_Grass_Pattern_No_Snow"
 														},
 														"Scanner":	{
 															"$NodeId":	"Linear.Scanner-2249cc56-69ac-406b-9126-195e976b5183",
@@ -10110,8 +10137,8 @@
 			},
 			"Material-afb5ab3a-281d-4866-98db-5c3d0bdc9436":	{
 				"$Position":	{
-					"$x":	-1172,
-					"$y":	23797
+					"$x":	-2418,
+					"$y":	23794
 				}
 			},
 			"Material-183fc372-57af-4fcd-981d-83d94a245784":	{
@@ -10612,22 +10639,16 @@
 					"$y":	29324
 				}
 			},
-			"Imported.Pattern-9f53b578-31ac-43ec-92a4-7a80b9261d16":	{
-				"$Position":	{
-					"$x":	-2268,
-					"$y":	29315
-				}
-			},
 			"Linear.Scanner-a2216b4a-26ea-4c60-ab81-636fb368610d":	{
 				"$Position":	{
-					"$x":	-2265,
-					"$y":	29524
+					"$x":	-2268,
+					"$y":	30013
 				}
 			},
 			"Integer.Range-d6e1ce95-7618-4ba4-916d-9932f98036bc":	{
 				"$Position":	{
-					"$x":	-1610,
-					"$y":	29564
+					"$x":	-1613,
+					"$y":	30053
 				}
 			},
 			"Assigned.PropDistribution-b140bd93-b25a-431b-82f7-a6c7f9942334":	{
@@ -11908,12 +11929,6 @@
 					"$y":	15706
 				}
 			},
-			"Material-2c7ae3b2-c0f1-4232-80bc-d52f59574b67":	{
-				"$Position":	{
-					"$x":	-2354,
-					"$y":	23793
-				}
-			},
 			"Material-93c7c4ec-376b-4b69-8223-fd80bd1a7e83":	{
 				"$Position":	{
 					"$x":	-131,
@@ -12086,6 +12101,48 @@
 				"$Position":	{
 					"$x":	15935,
 					"$y":	23731
+				}
+			},
+			"Floor.Pattern-5f1dcaac-16c1-4d8e-8625-d18139db93db":	{
+				"$Position":	{
+					"$x":	-2174,
+					"$y":	29577
+				}
+			},
+			"BlockType.Pattern-0fa7a1bb-19d4-4fcf-bc29-a2b022168027":	{
+				"$Position":	{
+					"$x":	-1509,
+					"$y":	29595
+				}
+			},
+			"BlockSet.Pattern-33bec033-bbca-432e-b412-8ae955b2a212":	{
+				"$Position":	{
+					"$x":	-1503,
+					"$y":	29767
+				}
+			},
+			"BlockSet.BlockMask-4dee7b0f-c5c4-4666-8a2d-25d8cdd1defe":	{
+				"$Position":	{
+					"$x":	-857,
+					"$y":	29784
+				}
+			},
+			"Material-6db850ad-5a92-4992-9d52-6fbf56bb90d7":	{
+				"$Position":	{
+					"$x":	-345,
+					"$y":	29670
+				}
+			},
+			"Material-01390403-7373-44f4-bdb1-2be63ab8bbf0":	{
+				"$Position":	{
+					"$x":	-345,
+					"$y":	29830
+				}
+			},
+			"Material-cce9bcab-3467-4c94-a3e1-15354e57f72c":	{
+				"$Position":	{
+					"$x":	-345,
+					"$y":	29962
 				}
 			}
 		},
@@ -12382,10 +12439,6 @@
 			}, {
 				"$NodeId":	"Material-c8bed345-899e-414a-ac13-3e331268fbe2",
 				"Solid":	"Plant_Leaves_Redwood",
-				"SolidBottomUp":	false
-			}, {
-				"$NodeId":	"Material-2c7ae3b2-c0f1-4232-80bc-d52f59574b67",
-				"Solid":	"Soil_Needles",
 				"SolidBottomUp":	false
 			}, {
 				"$NodeId":	"Material-93c7c4ec-376b-4b69-8223-fd80bd1a7e83",

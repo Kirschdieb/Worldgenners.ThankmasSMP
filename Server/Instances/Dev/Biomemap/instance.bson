@@ -4,6 +4,7 @@
     "$binary": "atdOgqldRXqHnNhfxCEKbg==",
     "$type": "04"
   },
+  "Seed": 1795888986420,
   "WorldGen": {
     "Type": "HytaleGenerator",
     "WorldStructure": "Biomemap"
@@ -42,7 +43,7 @@
   "SaveNewChunks": false,
   "IsUnloadingChunks": true,
   "IsObjectiveMarkersEnabled": true,
-  "DeleteOnUniverseStart": false,
+  "DeleteOnUniverseStart": true,
   "DeleteOnRemove": true,
   "DisabledFluidTickers": [],
   "ResourceStorage": {

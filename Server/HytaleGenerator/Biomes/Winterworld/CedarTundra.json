@@ -2069,6 +2069,17 @@
 				}
 			}
 		}, {
+			"$NodeId":	"Runtime-a7487eef-272d-4d24-984a-25ccb98cf9da",
+			"Skip":	false,
+			"Runtime":	1,
+			"ContextPrecision":	"Biome",
+			"PropDistribution":	{
+				"$NodeId":	"Imported.PropDistribution-13a83f4f-9641-4257-bef0-7f8d49a4479a",
+				"Type":	"Imported",
+				"Skip":	false,
+				"Name":	"Winter_Mountains_Water_Plants"
+			}
+		}, {
 			"$NodeId":	"Runtime-75c430ab-429d-4402-8ae2-52d64a115a38",
 			"Skip":	false,
 			"Runtime":	2,
@@ -2943,6 +2954,17 @@
 							}
 						}
 					}]
+			}
+		}, {
+			"$NodeId":	"Runtime-cb1daf96-8faf-4ffe-aa92-386a9ab1e6e2",
+			"Skip":	false,
+			"Runtime":	0,
+			"ContextPrecision":	"Chunk",
+			"PropDistribution":	{
+				"$NodeId":	"Imported.PropDistribution-96070f86-3e40-4bd0-ab23-932c6a1749a0",
+				"Type":	"Imported",
+				"Skip":	false,
+				"Name":	"Gold_And_Mithril"
 			}
 		}, {
 			"$NodeId":	"Runtime-ca4fed7e-bc6f-466b-a608-c13d7b4e4a8c",
@@ -8253,13 +8275,13 @@
 			},
 			"Block.Manual.Prop-4a14623a-f743-44de-b599-f65cb0a1995d":	{
 				"$Position":	{
-					"$x":	2699,
+					"$x":	2720,
 					"$y":	10906
 				}
 			},
 			"Material-b6c96534-f6d3-4807-97e7-36fecc37d195":	{
 				"$Position":	{
-					"$x":	2953,
+					"$x":	3017,
 					"$y":	10908
 				}
 			},
@@ -8277,13 +8299,13 @@
 			},
 			"Block.Manual.Prop-c1bda61d-4a3c-45db-9b62-9050c2c9768a":	{
 				"$Position":	{
-					"$x":	2699,
+					"$x":	2720,
 					"$y":	11066
 				}
 			},
 			"Material-ff922f60-5a21-4961-b3b5-cb04f1eb0a89":	{
 				"$Position":	{
-					"$x":	2953,
+					"$x":	3017,
 					"$y":	11068
 				}
 			},
@@ -8957,6 +8979,18 @@
 				"$Position":	{
 					"$x":	-3850,
 					"$y":	11191
+				}
+			},
+			"Runtime-169230f9-8939-471d-ba56-b466f884f3ac":	{
+				"$Position":	{
+					"$x":	-4681,
+					"$y":	11729
+				}
+			},
+			"Imported.PropDistribution-7e46cc12-e107-4d3f-a0e0-7364fa43fb9a":	{
+				"$Position":	{
+					"$x":	-3917,
+					"$y":	11798
 				}
 			},
 			"Runtime-16f6db05-beb8-483e-a5d9-a292ca7fb6a2":	{
@@ -11551,16 +11585,28 @@
 					"$y":	-2392
 				}
 			},
-			"Runtime-169230f9-8939-471d-ba56-b466f884f3ac":	{
+			"Runtime-a7487eef-272d-4d24-984a-25ccb98cf9da":	{
 				"$Position":	{
-					"$x":	-4681,
-					"$y":	11729
+					"$x":	27365,
+					"$y":	7293
 				}
 			},
-			"Imported.PropDistribution-7e46cc12-e107-4d3f-a0e0-7364fa43fb9a":	{
+			"Imported.PropDistribution-13a83f4f-9641-4257-bef0-7f8d49a4479a":	{
 				"$Position":	{
-					"$x":	-3917,
-					"$y":	11798
+					"$x":	28110,
+					"$y":	7379
+				}
+			},
+			"Runtime-cb1daf96-8faf-4ffe-aa92-386a9ab1e6e2":	{
+				"$Position":	{
+					"$x":	-4600,
+					"$y":	9657
+				}
+			},
+			"Imported.PropDistribution-96070f86-3e40-4bd0-ab23-932c6a1749a0":	{
+				"$Position":	{
+					"$x":	-3864,
+					"$y":	9737
 				}
 			}
 		},
@@ -11922,7 +11968,7 @@
 					"$y":	5495
 				},
 				"inputConnections":	["Biome-e24e5daf-dbc1-468c-aa4b-8175a5955181:PropsPin"],
-				"outputConnections":	["Runtime-13c5a4d5-cc84-4124-b368-f2c2384af370:Output", "Runtime-75c430ab-429d-4402-8ae2-52d64a115a38:Output", "Runtime-eca291e5-1c32-4c16-9136-bc5be01bb1d6:Output", "Runtime-e68a24ca-70ea-49e7-aa39-a358e864fbf5:Output", "Runtime-ca4fed7e-bc6f-466b-a608-c13d7b4e4a8c:Output", "Runtime-b3b4f629-0d5e-48c6-8660-b7778741371e:Output", "Runtime-08c3fdc2-40b3-4480-8c12-5a4e94329d5d:Output", "Runtime-db73b98c-a042-4c4e-9702-d8f7afbeebc1:Output", "Runtime-169230f9-8939-471d-ba56-b466f884f3ac:Output", "Runtime-16f6db05-beb8-483e-a5d9-a292ca7fb6a2:Output", "Runtime-8fbcaecf-52d6-44c6-9961-859839923aa1:Output", "Runtime-651a35f8-bce7-4269-ae94-ad3e6a4f39df:Output", "Runtime-2e0ca86e-0701-4099-85a7-07573cf3ab38:Output", "Runtime-57547f2f-208a-4c09-a9ff-74e4eecba04a:Output", "Runtime-f612dac2-2e42-4516-8608-18539d021ef1:Output", "Runtime-63fb161a-ec4b-4b17-aca1-aef65445023c:Output", "Runtime-6a45aa36-3269-4f19-af31-b74707c920fa:Output"],
+				"outputConnections":	["Runtime-13c5a4d5-cc84-4124-b368-f2c2384af370:Output", "Runtime-a7487eef-272d-4d24-984a-25ccb98cf9da:Output", "Runtime-75c430ab-429d-4402-8ae2-52d64a115a38:Output", "Runtime-eca291e5-1c32-4c16-9136-bc5be01bb1d6:Output", "Runtime-e68a24ca-70ea-49e7-aa39-a358e864fbf5:Output", "Runtime-cb1daf96-8faf-4ffe-aa92-386a9ab1e6e2:Output", "Runtime-ca4fed7e-bc6f-466b-a608-c13d7b4e4a8c:Output", "Runtime-b3b4f629-0d5e-48c6-8660-b7778741371e:Output", "Runtime-08c3fdc2-40b3-4480-8c12-5a4e94329d5d:Output", "Runtime-db73b98c-a042-4c4e-9702-d8f7afbeebc1:Output", "Runtime-169230f9-8939-471d-ba56-b466f884f3ac:Output", "Runtime-16f6db05-beb8-483e-a5d9-a292ca7fb6a2:Output", "Runtime-8fbcaecf-52d6-44c6-9961-859839923aa1:Output", "Runtime-651a35f8-bce7-4269-ae94-ad3e6a4f39df:Output", "Runtime-2e0ca86e-0701-4099-85a7-07573cf3ab38:Output", "Runtime-57547f2f-208a-4c09-a9ff-74e4eecba04a:Output", "Runtime-f612dac2-2e42-4516-8608-18539d021ef1:Output", "Runtime-63fb161a-ec4b-4b17-aca1-aef65445023c:Output", "Runtime-6a45aa36-3269-4f19-af31-b74707c920fa:Output"],
 				"sourceEndpoint":	"Biome-e24e5daf-dbc1-468c-aa4b-8175a5955181:PropsPin",
 				"targetEndpoint":	"Runtime-13c5a4d5-cc84-4124-b368-f2c2384af370:Output"
 			}
@@ -12191,6 +12237,22 @@
 				"$width":	1582.75,
 				"$height":	348.25,
 				"$name":	"Cave Structural Prefabs"
+			}, {
+				"$Position":	{
+					"$x":	-4750,
+					"$y":	11648
+				},
+				"$width":	1513.0625,
+				"$height":	347,
+				"$name":	"Ships"
+			}, {
+				"$Position":	{
+					"$x":	-4671.875,
+					"$y":	9592.625
+				},
+				"$width":	1474.375,
+				"$height":	318.875,
+				"$name":	"Ores"
 			}],
 		"$Comments":	[],
 		"$WorkspaceID":	"HytaleGenerator - Biome"

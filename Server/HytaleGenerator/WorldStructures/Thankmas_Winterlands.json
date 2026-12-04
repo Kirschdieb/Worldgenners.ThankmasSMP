@@ -4,11 +4,11 @@
     {
       "Biome" : "RedwoodForest",
       "Min" : -1,
-      "Max" : -0.8
+      "Max" : -0.95
     },
     {
       "Biome" : "CedarTundra",
-      "Min" : -0.8,
+      "Min" : -0.95,
       "Max" : -0.5
     },
     {
@@ -37,7 +37,7 @@
   "MaxBiomeEdgeDistance" : 32,
   "Density": {
     "Type" : "Imported",
-    "Name" : "Biome-Map_Thankmas"
+    "Name" : "Biome-Map_Winterlands"
 	},
   "SpawnPositions" : {
     "Type" : "Imported",

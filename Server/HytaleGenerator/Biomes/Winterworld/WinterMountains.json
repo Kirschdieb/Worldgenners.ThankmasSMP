@@ -3717,26 +3717,57 @@
 									}
 								},
 								"Mask":	{
-									"$NodeId":	"BlockMask-16a6782d-985f-4ba2-a957-c598c6f4c697",
+									"$NodeId":	"BlockMask-2c73e5e3-dbe6-4742-b8e8-7e143704218d",
+									"ExportAs":	"BM_Ores",
 									"DontPlace":	{
-										"$NodeId":	"BlockSet.BlockMask-a7196e33-2edb-457d-b527-9616d6933965",
+										"$NodeId":	"BlockSet.BlockMask-ba0d95c0-bcca-4a17-a673-eec8a3af9bb7",
 										"Inclusive":	true,
 										"Materials":	[{
-												"$NodeId":	"Material-73163179-6d71-4512-8d11-9d046244c90c",
+												"$NodeId":	"Material-ed766a81-3904-400e-bb62-2097b97171fc",
 												"Solid":	"Empty",
 												"SolidBottomUp":	false
 											}]
 									},
 									"DontReplace":	{
-										"$NodeId":	"BlockSet.BlockMask-4cc9d774-674a-471b-b114-0ec100a51e2a",
+										"$NodeId":	"BlockSet.BlockMask-8d644e96-538a-4aa7-8b65-730d911328d8",
 										"Inclusive":	true,
 										"Materials":	[{
-												"$NodeId":	"Material-0a476be0-41aa-49ef-abcc-192a6152d30e",
+												"$NodeId":	"Material-e13bd7f4-6aea-4ed4-a552-71d72ea7a222",
 												"Solid":	"Empty",
 												"SolidBottomUp":	false
 											}, {
-												"$NodeId":	"Material-fb6959e0-76ce-4200-9837-d7bbe0cfc37e",
+												"$NodeId":	"Material-87b0e107-8bb1-4fb6-9333-c567397b5319",
 												"Fluid":	"Water_Source",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-322714eb-25d2-4987-ae40-ee97dbe1883e",
+												"Solid":	"Rock_Ice_Fast",
+												"Fluid":	"",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-0da15b75-f43c-499b-a4a5-264a4097c3c5",
+												"Solid":	"Rock_Ice",
+												"Fluid":	"",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-4dcf7e0e-0203-4200-bef3-2adc79ca4a42",
+												"Solid":	"Rock_Ice_Permafrost",
+												"Fluid":	"",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-35688b6d-5d44-4a52-963c-67a4576d5ed6",
+												"Solid":	"Wood_Ice_Trunk_Full_Locked",
+												"Fluid":	"",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-8a81f978-7c70-4d40-af61-e6fbad4df157",
+												"Solid":	"Plant_Leaves_Frostwood",
+												"Fluid":	"",
+												"SolidBottomUp":	false
+											}, {
+												"$NodeId":	"Material-b7b1b81d-edba-4027-8156-577713028c01",
+												"Solid":	"Soil_Snow",
+												"Fluid":	"",
 												"SolidBottomUp":	false
 											}]
 									},
@@ -3934,28 +3965,7 @@
 								},
 								"Mask":	{
 									"$NodeId":	"BlockMask-6862b98f-8aee-4c29-a331-cfd098a24d8b",
-									"DontPlace":	{
-										"$NodeId":	"BlockSet.BlockMask-c13edd66-1464-481d-becb-ccb56d5eafa8",
-										"Inclusive":	true,
-										"Materials":	[{
-												"$NodeId":	"Material-3b19c41e-0cc8-4397-b54f-e71f59af0eb7",
-												"Solid":	"Empty",
-												"SolidBottomUp":	false
-											}]
-									},
-									"DontReplace":	{
-										"$NodeId":	"BlockSet.BlockMask-183552aa-0424-47be-bef3-5d8e7da9a992",
-										"Inclusive":	true,
-										"Materials":	[{
-												"$NodeId":	"Material-8c78dc93-f679-42a9-bd85-7a1fc5e7eea5",
-												"Solid":	"Empty",
-												"SolidBottomUp":	false
-											}, {
-												"$NodeId":	"Material-8716fc06-55b7-42d8-9e76-9a20f2e02640",
-												"Fluid":	"Water_Source",
-												"SolidBottomUp":	false
-											}]
-									},
+									"Import":	"BM_Ores",
 									"Advanced":	[]
 								}
 							}
@@ -5070,24 +5080,24 @@
 										"Skip":	false,
 										"WeightedPrefabPaths":	[{
 												"$NodeId":	"WeightedPath.Prefab.Prop-32bd0b9b-686c-4f59-a8a7-cf9f1a6c2fb7",
-												"Path":	"Monuments/Encounter/Zone3/Tier2/Frozen/Outpost",
-												"Weight":	1
+												"Path":	"Ruins/Shale_Snow/Tier_2",
+												"Weight":	1.0
 											}, {
 												"$NodeId":	"WeightedPath.Prefab.Prop-69d23e4b-76db-4c2d-96a7-63809cc522c9",
 												"Path":	"Monuments/Encounter/Shale/Frozen",
-												"Weight":	2
+												"Weight":	2.0
 											}, {
 												"$NodeId":	"WeightedPath.Prefab.Prop-c2872de5-58a1-4f06-bfcc-ed9bef77f919",
 												"Path":	"Monuments/Encounter/Zone3/Tier3/Outpost_Boss",
-												"Weight":	1
+												"Weight":	1.0
 											}, {
 												"$NodeId":	"WeightedPath.Prefab.Prop-4337b3b8-bb68-4f09-86b3-163391701b81",
-												"Path":	"Monuments/Unique/Mage_Towers/Shale",
-												"Weight":	1
+												"Path":	"Ruins/Mage_Towers",
+												"Weight":	1.0
 											}, {
 												"$NodeId":	"WeightedPath.Prefab.Prop-3e94c85a-b747-416a-ae79-2f1caedf2413",
 												"Path":	"Monuments/Incidental/Shale/Ruins/Frozen",
-												"Weight":	10
+												"Weight":	10.0
 											}],
 										"LegacyPath":	false,
 										"LoadEntities":	true,
@@ -5107,7 +5117,7 @@
 										"Skip":	false,
 										"WeightedPrefabPaths":	[{
 												"$NodeId":	"WeightedPath.Prefab.Prop-adf78cc4-5e1b-4fde-8365-79fa6fa59d49",
-												"Path":	"Monuments/Encounter/Zone3/Tier2/Normal/Outpost",
+												"Path":	"Ruins/Shale",
 												"Weight":	0.05
 											}, {
 												"$NodeId":	"WeightedPath.Prefab.Prop-da50ebdc-1c42-4419-8449-a7f3614d5a4b",
@@ -12689,42 +12699,6 @@
 					"$y":	13658
 				}
 			},
-			"BlockMask-16a6782d-985f-4ba2-a957-c598c6f4c697":	{
-				"$Position":	{
-					"$x":	-17541,
-					"$y":	13927
-				}
-			},
-			"BlockSet.BlockMask-a7196e33-2edb-457d-b527-9616d6933965":	{
-				"$Position":	{
-					"$x":	-16853,
-					"$y":	13927
-				}
-			},
-			"Material-73163179-6d71-4512-8d11-9d046244c90c":	{
-				"$Position":	{
-					"$x":	-16383,
-					"$y":	13927
-				}
-			},
-			"BlockSet.BlockMask-4cc9d774-674a-471b-b114-0ec100a51e2a":	{
-				"$Position":	{
-					"$x":	-16853,
-					"$y":	14099
-				}
-			},
-			"Material-0a476be0-41aa-49ef-abcc-192a6152d30e":	{
-				"$Position":	{
-					"$x":	-16382,
-					"$y":	14099
-				}
-			},
-			"Material-fb6959e0-76ce-4200-9837-d7bbe0cfc37e":	{
-				"$Position":	{
-					"$x":	-16382,
-					"$y":	14271
-				}
-			},
 			"Assigned.PropDistribution-871fa1a2-3120-4151-8816-272c285ad957":	{
 				"$Position":	{
 					"$x":	-19575,
@@ -12939,36 +12913,6 @@
 				"$Position":	{
 					"$x":	-17586,
 					"$y":	18689
-				}
-			},
-			"BlockSet.BlockMask-c13edd66-1464-481d-becb-ccb56d5eafa8":	{
-				"$Position":	{
-					"$x":	-16898,
-					"$y":	18689
-				}
-			},
-			"Material-3b19c41e-0cc8-4397-b54f-e71f59af0eb7":	{
-				"$Position":	{
-					"$x":	-16428,
-					"$y":	18689
-				}
-			},
-			"BlockSet.BlockMask-183552aa-0424-47be-bef3-5d8e7da9a992":	{
-				"$Position":	{
-					"$x":	-16898,
-					"$y":	18861
-				}
-			},
-			"Material-8c78dc93-f679-42a9-bd85-7a1fc5e7eea5":	{
-				"$Position":	{
-					"$x":	-16427,
-					"$y":	18861
-				}
-			},
-			"Material-8716fc06-55b7-42d8-9e76-9a20f2e02640":	{
-				"$Position":	{
-					"$x":	-16425,
-					"$y":	19027
 				}
 			},
 			"Runtime-62e473d2-e262-4d95-8967-006c689adb64":	{
@@ -14367,6 +14311,12 @@
 				"$Position":	{
 					"$x":	-4192,
 					"$y":	18078
+				}
+			},
+			"Material-6205f960-b447-409d-9882-102219eb402e":	{
+				"$Position":	{
+					"$x":	-4192,
+					"$y":	18211
 				}
 			},
 			"Material-770ded23-6090-49a5-afe7-b1a3d5a6ba40":	{
@@ -18845,12 +18795,6 @@
 					"$y":	19881
 				}
 			},
-			"Material-6205f960-b447-409d-9882-102219eb402e":	{
-				"$Position":	{
-					"$x":	-4192,
-					"$y":	18211
-				}
-			},
 			"Delimiter.FieldFunction.MaterialProvider-0683d90e-f0b3-4427-9589-2ec8ee74948a":	{
 				"$Position":	{
 					"$x":	-16064,
@@ -19161,6 +19105,78 @@
 				"$Position":	{
 					"$x":	13724,
 					"$y":	34588
+				}
+			},
+			"BlockMask-2c73e5e3-dbe6-4742-b8e8-7e143704218d":	{
+				"$Position":	{
+					"$x":	-17541,
+					"$y":	13839
+				}
+			},
+			"BlockSet.BlockMask-ba0d95c0-bcca-4a17-a673-eec8a3af9bb7":	{
+				"$Position":	{
+					"$x":	-16853,
+					"$y":	13839
+				}
+			},
+			"Material-ed766a81-3904-400e-bb62-2097b97171fc":	{
+				"$Position":	{
+					"$x":	-16383,
+					"$y":	13839
+				}
+			},
+			"BlockSet.BlockMask-8d644e96-538a-4aa7-8b65-730d911328d8":	{
+				"$Position":	{
+					"$x":	-16853,
+					"$y":	14011
+				}
+			},
+			"Material-e13bd7f4-6aea-4ed4-a552-71d72ea7a222":	{
+				"$Position":	{
+					"$x":	-16323,
+					"$y":	14011
+				}
+			},
+			"Material-87b0e107-8bb1-4fb6-9333-c567397b5319":	{
+				"$Position":	{
+					"$x":	-16323,
+					"$y":	14143
+				}
+			},
+			"Material-322714eb-25d2-4987-ae40-ee97dbe1883e":	{
+				"$Position":	{
+					"$x":	-16323,
+					"$y":	14276
+				}
+			},
+			"Material-0da15b75-f43c-499b-a4a5-264a4097c3c5":	{
+				"$Position":	{
+					"$x":	-16323,
+					"$y":	14409
+				}
+			},
+			"Material-4dcf7e0e-0203-4200-bef3-2adc79ca4a42":	{
+				"$Position":	{
+					"$x":	-16323,
+					"$y":	14542
+				}
+			},
+			"Material-35688b6d-5d44-4a52-963c-67a4576d5ed6":	{
+				"$Position":	{
+					"$x":	-16323,
+					"$y":	14675
+				}
+			},
+			"Material-8a81f978-7c70-4d40-af61-e6fbad4df157":	{
+				"$Position":	{
+					"$x":	-16323,
+					"$y":	14808
+				}
+			},
+			"Material-b7b1b81d-edba-4027-8156-577713028c01":	{
+				"$Position":	{
+					"$x":	-16323,
+					"$y":	14941
 				}
 			}
 		},
