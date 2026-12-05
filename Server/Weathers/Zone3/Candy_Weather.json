@@ -1,5 +1,4 @@
 {
-  "Parent": "Cave_Goblin_Void_Event_Heavy_Surge",
   "FogDistance": [
     -52,
     1256
@@ -50,5 +49,11 @@
       "Hour": 15,
       "Color": "#fddffd"
     }
-  ]
+  ],
+  "Tags": {
+    "Zone3": [],
+    "Snow": [
+      "Heavy"
+    ]
+  }
 }

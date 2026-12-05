@@ -4,11 +4,11 @@
     {
       "Biome" : "RedwoodForest",
       "Min" : -1,
-      "Max" : -0.8
+      "Max" : -0.95
     },
     {
       "Biome" : "CedarTundra",
-      "Min" : -0.8,
+      "Min" : -0.95,
       "Max" : -0.5
     },
     {
@@ -37,11 +37,11 @@
   "MaxBiomeEdgeDistance" : 32,
   "Density": {
     "Type" : "Imported",
-    "Name" : "Biome-Map_Thankmas"
+    "Name" : "Biome-Map_Winterlands"
 	},
   "SpawnPositions" : {
     "Type" : "Imported",
-    "Name" : "Portals-Drasslheim-Spawn"
+    "Name" : "Winterlands-Spawn"
   },
   "Framework" : [
     {
@@ -51,11 +51,11 @@
           "Name" : "Spawns",
           "Positions" : {
             "Type" : "List",
-            "ExportAs" : "Portals-Drasslheim-Spawn",
+            "ExportAs" : "Winterlands-Spawn",
             "Positions": [
               {
                 "X": 0,
-                "Y": 201,
+                "Y": 156,
                 "Z": 0
               }
             ]

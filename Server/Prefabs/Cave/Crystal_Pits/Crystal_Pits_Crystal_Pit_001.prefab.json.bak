@@ -1,9 +1,9 @@
 {
   "version": 8,
   "blockIdVersion": 11,
-  "anchorX": 3,
-  "anchorY": 56,
-  "anchorZ": 4,
+  "anchorX": 4,
+  "anchorY": 14,
+  "anchorZ": 3,
   "blocks": [
     {
       "x": -8,
@@ -7882,7 +7882,9 @@
       "name": "Plant_Crop_Mushroom_Cap_Brown",
       "components": {
         "Components": {
-          "FarmingBlock": {}
+          "FarmingBlock": {
+            "LastTickGameTime": "0001-01-01T12:00:00Z"
+          }
         }
       }
     },
@@ -11328,7 +11330,9 @@
       "name": "Plant_Crop_Mushroom_Cap_Brown",
       "components": {
         "Components": {
-          "FarmingBlock": {}
+          "FarmingBlock": {
+            "LastTickGameTime": "0001-01-01T12:00:00Z"
+          }
         }
       }
     },
@@ -22390,7 +22394,9 @@
       "name": "Plant_Crop_Mushroom_Cap_Brown",
       "components": {
         "Components": {
-          "FarmingBlock": {}
+          "FarmingBlock": {
+            "LastTickGameTime": "0001-01-01T12:00:00Z"
+          }
         }
       }
     },
@@ -33684,7 +33690,9 @@
       "name": "Plant_Crop_Mushroom_Cap_Brown",
       "components": {
         "Components": {
-          "FarmingBlock": {}
+          "FarmingBlock": {
+            "LastTickGameTime": "0001-01-01T12:00:00Z"
+          }
         }
       }
     },

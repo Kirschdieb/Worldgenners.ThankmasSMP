@@ -1,6 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.Rock_Ice.name"
+    "Name": "Ice Fast"
   },
   "Icon": "Icons/ItemsGenerated/Rock_Ice.png",
   "Set": "Rock_Ice",
@@ -19,14 +19,15 @@
         "GatherType": "Rocks"
       }
     },
-    "BlockParticleSetId": "Ice",
+    "BlockParticleSetId": "Crystal",
     "Textures": [
       {
         "All": "BlockTextures/Rock_Ice.png",
         "Weight": 1
       }
     ],
-    "BlockSoundSetId": "Ice",
+    "ParticleColor": "#d2edf2",
+    "BlockSoundSetId": "Crystal",
     "PhysicalMaterialId": "Ice",
     "MovementSettings": {
       "HorizontalSpeedMultiplier": 2,
@@ -43,7 +44,6 @@
       "Ice",
       "Gravel"
     ],
-    "ParticleColor": "#d8fffe",
     "TransitionToTag": "Fluid=Water",
     "CubeShadingMode": "Standard",
     "Opacity": "Solid",

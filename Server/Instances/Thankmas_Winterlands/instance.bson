@@ -4,7 +4,7 @@
     "$binary": "QuffAJfHTESLCf7xQ4l1AA==",
     "$type": "04"
   },
-  "Seed": 3453468507678,
+  "Seed": 1795888986420,
   "RequiredPlugins": {},
   "ChunkStorage": {
     "Type": "Hytale"
@@ -15,7 +15,7 @@
   "IsGameTimePaused": true,
   "GameplayConfig": "Default",
   "IsCompassUpdating": true,
-  "IsTicking": true,
+  "IsTicking": true, 
   "IsObjectiveMarkersEnabled": true,
   "IsAllNPCFrozen": false,
   "IsSavingPlayers": true,
