@@ -1,0 +1,13 @@
+{
+  "Environments": [
+    "Env_Thankmas_SMP_Snowy_Mountains_Snowy"
+  ],
+  "NPCs": [
+    {
+      "Weight": 1,
+      "SpawnBlockSet": "Soil",
+      "Id": "Spirit_Frost",
+      "Flock": "One_Or_Two"
+    }
+  ]
+}
