@@ -1,0 +1,32 @@
+{
+  "Type": "Variant",
+  "Reference": "Gingerbread_Mace",
+  "Modify": {
+    "Appearance": "Gingerbread_Man",
+    "MemoriesNameOverride": "Goblin_Guardian",
+    "MaxHealth": 160,
+    "MaxSpeed": 4,
+    "NameTranslationKey": "Gingerbread Slammer",
+    "IdleWalkWeight": {
+      "Compute": "IdleWalkWeight"
+    },
+    "IdleRunWeight": {
+      "Compute": "IdleRunWeight"
+    },
+    "IsMemory": false
+  },
+  "Parameters": {
+    "IdleWalkWeight": {
+      "Value": 25,
+      "Description": "The weight of the walk behavior"
+    },
+    "IdleRunWeight": {
+      "Value": 0,
+      "Description": "The weight of the run behavior"
+    },
+    "NameTranslationKey": {
+      "Value": "Gingerbread Slammer",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}
