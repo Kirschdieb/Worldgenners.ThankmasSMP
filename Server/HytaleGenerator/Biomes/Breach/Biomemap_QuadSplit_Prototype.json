@@ -81,24 +81,24 @@
 																								"Skip":	false,
 																								"Positions":	[{
 																										"$NodeId":	"Decimal.Vector3d-64965670-1546-4ad2-91f8-33d8b87a3786",
-																										"X":	500.0,
+																										"X":	250.0,
 																										"Y":	0.0,
-																										"Z":	500.0
+																										"Z":	250.0
 																									}, {
 																										"$NodeId":	"Decimal.Vector3d-2c34b79f-3a4f-41ca-a8d2-49d3373d0cd0",
-																										"X":	500.0,
+																										"X":	250.0,
 																										"Y":	0.0,
-																										"Z":	-500.0
+																										"Z":	-250.0
 																									}, {
 																										"$NodeId":	"Decimal.Vector3d-070d0cf7-1b79-4aa1-a5f4-3302ce776897",
-																										"X":	-500.0,
+																										"X":	-250.0,
 																										"Y":	0.0,
-																										"Z":	500.0
+																										"Z":	250.0
 																									}, {
 																										"$NodeId":	"Decimal.Vector3d-dd7dc8cf-5cdf-4dc0-93b1-cb4eec2c0d07",
-																										"X":	-500.0,
+																										"X":	-250.0,
 																										"Y":	0.0,
-																										"Z":	-500.0
+																										"Z":	-250.0
 																									}]
 																							},
 																							"ReturnType":	{
@@ -275,8 +275,8 @@
 																												"Type":	"Manual",
 																												"Points":	[{
 																														"$NodeId":	"CurvePoint.Curve-7f1508dc-3b35-440a-98e8-c311eed2bfc3",
-																														"In":	100,
-																														"Out":	100
+																														"In":	100.0,
+																														"Out":	100.0
 																													}, {
 																														"$NodeId":	"CurvePoint.Curve-879884cd-3c41-4069-af37-bfa576e193c5",
 																														"In":	150.0,
