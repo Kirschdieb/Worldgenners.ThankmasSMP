@@ -9287,7 +9287,7 @@
             }
           },
           "BlockSpawner": {
-            "BlockSpawnerId": "Zone3_Encounters_Tier1"
+            "BlockSpawnerId": "Zone3_Encounters_Tier2"
           }
         }
       },
