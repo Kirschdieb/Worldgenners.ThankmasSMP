@@ -26,7 +26,7 @@
         "Weight": 1
       }
     ],
-    "ParticleColor": "#59a5ba",
+    "ParticleColor": "#d2edf2",
     "BlockSoundSetId": "Crystal",
     "PhysicalMaterialId": "Ice",
     "MovementSettings": {
