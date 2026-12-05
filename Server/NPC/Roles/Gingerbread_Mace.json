@@ -1,0 +1,1345 @@
+{
+  "Type": "Abstract",
+  "Appearance": "Gingerbread_Man",
+  "ApplySeparation": true,
+  "AttitudeGroup": "Goblin",
+  "DefaultNPCAttitude": "Ignore",
+  "Debug": "",
+  "DisableDamageGroups": [
+    "Goblin",
+    "Dungeon_Goblin_Pack"
+  ],
+  "DropList": {
+    "Compute": "DropList"
+  },
+  "HotbarItems": [
+    "SweetChristmas_Mace"
+  ],
+  "OffHandItems": [],
+  "IsMemory": {
+    "Compute": "IsMemory"
+  },
+  "KnockbackScale": 0.1,
+  "MaxHealth": {
+    "Compute": "MaxHealth"
+  },
+  "MemoriesCategory": {
+    "Compute": "MemoriesCategory"
+  },
+  "MemoriesNameOverride": {
+    "Compute": "MemoriesNameOverride"
+  },
+  "MemoriesUnlockedBy": {
+    "Compute": "MemoriesUnlockedBy"
+  },
+  "MemoriesKillRange": {
+    "Compute": "MemoriesKillRange"
+  },
+  "NameTranslationKey": {
+    "Compute": "NameTranslationKey"
+  },
+  "SeparationDistance": 2,
+  "SeparationMode": "Push",
+  "StartState": "Idle",
+  "Instructions": [
+    {
+      "$Comment": "No hit interrupt during the slam.",
+      "Continue": true,
+      "Sensor": {
+        "Type": "Not",
+        "Sensor": {
+          "Type": "Flag",
+          "Name": "Slam_Active"
+        }
+      },
+      "Instructions": [
+        {
+          "Reference": "Component_Instruction_Hit_Interrupt"
+        }
+      ]
+    },
+    {
+      "$Comment": "Scale health to the party size on first aggro.",
+      "Continue": true,
+      "Sensor": {
+        "Type": "Not",
+        "Sensor": {
+          "Type": "State",
+          "State": "Idle"
+        }
+      },
+      "Instructions": [
+        {
+          "Reference": "Component_Instruction_Dungeon_Goblin_Scale_Health"
+        }
+      ]
+    },
+    {
+      "Sensor": {
+        "Type": "State",
+        "State": "Idle"
+      },
+      "Instructions": [
+        {
+          "$Comment": "Reset the slam timer and latches between fights.",
+          "Continue": true,
+          "Sensor": {
+            "Type": "Flag",
+            "Name": "Slam_Armed"
+          },
+          "Actions": [
+            {
+              "Type": "SetFlag",
+              "Name": "Slam_Armed",
+              "SetTo": false
+            },
+            {
+              "Type": "SetFlag",
+              "Name": "Slam_Active",
+              "SetTo": false
+            },
+            {
+              "Type": "TimerStop",
+              "Name": "Slam_Ready"
+            }
+          ]
+        },
+        {
+          "$Comment": "Aggro on any attacker, at any range or without line of sight.",
+          "Sensor": {
+            "Type": "And",
+            "Sensors": [
+              {
+                "Type": "Not",
+                "Sensor": {
+                  "Type": "Damage",
+                  "Friendly": true
+                }
+              },
+              {
+                "Type": "Damage",
+                "Combat": true,
+                "TargetSlot": "LockedTarget"
+              }
+            ]
+          },
+          "Actions": [
+            {
+              "Type": "AddToHostileTargetMemory"
+            },
+            {
+              "Type": "State",
+              "State": "Combat.Default"
+            }
+          ]
+        },
+        {
+          "$Comment": "Standard detection component: listen for beacons and check for nearby hostiles",
+          "Reference": "Component_Instruction_Generic_Detection",
+          "Modify": {
+            "_ExportStates": [
+              "Alerted",
+              "Combat.Default",
+              "Combat.Default",
+              "Search"
+            ],
+            "ViewRange": {
+              "Compute": "ViewRange"
+            },
+            "ViewSector": {
+              "Compute": "ViewSector"
+            },
+            "HearingRange": {
+              "Compute": "HearingRange"
+            },
+            "AbsoluteDetectionRange": {
+              "Compute": "AbsoluteDetectionRange"
+            },
+            "AlertedRange": {
+              "Compute": "AlertedRange"
+            },
+            "BeaconMessage": "Goblin_Attack",
+            "Attitudes": [
+              "Hostile"
+            ]
+          }
+        },
+        {
+          "$Comment": "Stand in place until aggroed, playing an idle emote every 5-12 s.",
+          "Sensor": {
+            "Type": "Any"
+          },
+          "BodyMotion": {
+            "Type": "Nothing"
+          },
+          "ActionsBlocking": true,
+          "Actions": [
+            {
+              "Type": "Timeout",
+              "Delay": [
+                5,
+                12
+              ]
+            },
+            {
+              "Type": "Random",
+              "Actions": [
+                {
+                  "Weight": 2,
+                  "Action": {
+                    "Type": "Sequence",
+                    "Blocking": true,
+                    "Actions": [
+                      {
+                        "Type": "PlayAnimation",
+                        "Slot": "Status",
+                        "Animation": "Yawn"
+                      },
+                      {
+                        "Type": "PlaySound",
+                        "SoundEventId": "SFX_Goblin_Guardian_VO_Idle_Yawn"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "Weight": 2,
+                  "Action": {
+                    "Type": "Sequence",
+                    "Blocking": true,
+                    "Actions": [
+                      {
+                        "Type": "PlayAnimation",
+                        "Slot": "Status",
+                        "Animation": "ScratchButt"
+                      },
+                      {
+                        "Type": "PlaySound",
+                        "SoundEventId": "SFX_Goblin_Guardian_VO_Idle_Scratch_Butt"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "Weight": 2,
+                  "Action": {
+                    "Type": "Sequence",
+                    "Blocking": true,
+                    "Actions": [
+                      {
+                        "Type": "PlayAnimation",
+                        "Slot": "Status",
+                        "Animation": "KickGround"
+                      },
+                      {
+                        "Type": "PlaySound",
+                        "SoundEventId": "SFX_Goblin_Guardian_VO_Idle_Kick_Ground"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "Weight": 2,
+                  "Action": {
+                    "Type": "PlaySound",
+                    "SoundEventId": "SFX_Goblin_Guardian_VO_Idle_Phrases"
+                  }
+                },
+                {
+                  "Weight": 1,
+                  "Action": {
+                    "Type": "PlaySound",
+                    "SoundEventId": "SFX_Goblin_Guardian_VO_Idle_Singing"
+                  }
+                }
+              ]
+            },
+            {
+              "Type": "Timeout",
+              "Delay": [
+                3,
+                4
+              ]
+            },
+            {
+              "Type": "PlayAnimation",
+              "Slot": "Status"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Sensor": {
+        "Type": "State",
+        "State": "Alerted"
+      },
+      "Instructions": [
+        {
+          "$Comment": "Play alerted animation",
+          "Sensor": {
+            "Type": "Any",
+            "Once": true
+          },
+          "Actions": [
+            {
+              "Type": "PlayAnimation",
+              "Slot": "Status",
+              "Animation": "Alerted"
+            }
+          ],
+          "ActionsBlocking": true,
+          "Continue": true
+        },
+        {
+          "Sensor": {
+            "Type": "Damage"
+          },
+          "Actions": [
+            {
+              "Type": "State",
+              "State": "Combat.Message"
+            }
+          ],
+          "$Comment": "Switch to combat if attacked"
+        },
+        {
+          "$Comment": "Always watch the target and switch to combat after a timeout",
+          "Sensor": {
+            "Type": "Target",
+            "Range": {
+              "Compute": "AlertedRange"
+            }
+          },
+          "HeadMotion": {
+            "Type": "Watch"
+          },
+          "ActionsBlocking": true,
+          "Actions": [
+            {
+              "Type": "Timeout",
+              "Delay": {
+                "Compute": "AlertedTimeout"
+              },
+              "Action": {
+                "Type": "State",
+                "State": "Combat.Message"
+              }
+            }
+          ]
+        },
+        {
+          "$Comment": "No target, go back to idling",
+          "Actions": [
+            {
+              "Type": "Timeout",
+              "Delay": [
+                2,
+                2
+              ],
+              "Action": {
+                "Type": "State",
+                "State": "Idle"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Sensor": {
+        "Type": "State",
+        "State": "Combat"
+      },
+      "Instructions": [
+        {
+          "$Comment": "Flee from nearby Void creatures",
+          "Sensor": {
+            "Type": "And",
+            "Sensors": [
+              {
+                "Type": "Or",
+                "Sensors": [
+                  {
+                    "Type": "Target",
+                    "Filters": [
+                      {
+                        "Type": "Attitude",
+                        "Attitudes": [
+                          "Neutral"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Reference": "Component_Sensor_Standard_Detection",
+                    "Modify": {
+                      "ViewRange": {
+                        "Compute": "ViewRange"
+                      },
+                      "ViewSector": {
+                        "Compute": "ViewSector"
+                      },
+                      "HearingRange": {
+                        "Compute": "HearingRange"
+                      },
+                      "AbsoluteDetectionRange": {
+                        "Compute": "ViewRange"
+                      },
+                      "Attitudes": [
+                        "Neutral"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "Type": "Count",
+                "Count": {
+                  "Compute": "[0,VoidFleeGoblinNearbyCount]"
+                },
+                "IncludeGroups": [
+                  "Goblin"
+                ],
+                "Range": {
+                  "Compute": "VoidFleeGoblinNearbyRange"
+                }
+              }
+            ]
+          },
+          "HeadMotion": {
+            "Type": "Watch"
+          },
+          "ActionsBlocking": true,
+          "Actions": [
+            {
+              "Type": "Timeout",
+              "Delay": {
+                "Compute": "VoidFleeDelay"
+              }
+            },
+            {
+              "Type": "State",
+              "State": "Flee"
+            }
+          ]
+        },
+        {
+          "Reference": "Component_Instruction_Soft_Leash",
+          "Modify": {
+            "_ExportStates": [
+              "ReturnHome"
+            ],
+            "LeashDistance": {
+              "Compute": "LeashDistance"
+            },
+            "LeashMinPlayerDistance": {
+              "Compute": "LeashMinPlayerDistance"
+            },
+            "LeashTimer": {
+              "Compute": "LeashTimer"
+            },
+            "HardLeashDistance": {
+              "Compute": "HardLeashDistance"
+            }
+          }
+        },
+        {
+          "$Comment": "Check whether the target should be swapped for a closer one",
+          "Reference": "Component_Instruction_Combat_Target_Swap",
+          "Modify": {
+            "TargetRange": {
+              "Compute": "AttackDistance"
+            },
+            "NextTargetRangeView": {
+              "Compute": "ViewRange"
+            },
+            "NextTargetRangeHearing": {
+              "Compute": "HearingRange"
+            }
+          }
+        },
+        {
+          "$Comment": "Watch the target, except during the slam so the body does not turn.",
+          "Continue": true,
+          "Sensor": {
+            "Reference": "Component_Sensor_Target_Sight_Or_Sound",
+            "Modify": {
+              "HearingRange": {
+                "Compute": "HearingRange"
+              },
+              "ViewRange": {
+                "Compute": "ViewRange"
+              },
+              "ViewSector": {
+                "Compute": "ViewSector"
+              }
+            }
+          },
+          "Instructions": [
+            {
+              "Sensor": {
+                "Type": "And",
+                "Sensors": [
+                  {
+                    "Type": "Target",
+                    "Filters": []
+                  },
+                  {
+                    "Type": "Not",
+                    "Sensor": {
+                      "Type": "Flag",
+                      "Name": "Slam_Active"
+                    }
+                  }
+                ]
+              },
+              "HeadMotion": {
+                "Type": "Watch"
+              }
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "State",
+            "State": ".Default"
+          },
+          "Instructions": [
+            {
+              "$Comment": "Arm the slam timer once per fight. A flag, not Once: state flips clear Once sensors.",
+              "Continue": true,
+              "Sensor": {
+                "Type": "Not",
+                "Sensor": {
+                  "Type": "Flag",
+                  "Name": "Slam_Armed"
+                }
+              },
+              "Actions": [
+                {
+                  "Type": "TimerStart",
+                  "Name": "Slam_Ready",
+                  "StartValueRange": {
+                    "Compute": "SlamFirstDelayRange"
+                  },
+                  "RestartValueRange": {
+                    "Compute": "SlamCooldownRange"
+                  },
+                  "Repeating": false
+                },
+                {
+                  "Type": "TimerRestart",
+                  "Name": "Slam_Ready"
+                },
+                {
+                  "$Comment": "Pin the first slam delay. TimerRestart would roll the cooldown range.",
+                  "Type": "TimerModify",
+                  "Name": "Slam_Ready",
+                  "SetValue": 0.5
+                },
+                {
+                  "Type": "SetFlag",
+                  "Name": "Slam_Armed"
+                }
+              ]
+            },
+            {
+              "$Comment": "Interrupted: no new attack. An active slam keeps running.",
+              "Sensor": {
+                "Type": "And",
+                "Sensors": [
+                  {
+                    "Reference": "Component_Sensor_Hit_Interrupted"
+                  },
+                  {
+                    "Type": "Not",
+                    "Sensor": {
+                      "Type": "Flag",
+                      "Name": "Slam_Active"
+                    }
+                  }
+                ]
+              },
+              "Actions": [
+                {
+                  "Type": "Nothing"
+                }
+              ]
+            },
+            {
+              "Sensor": {
+                "Type": "Or",
+                "Sensors": [
+                  {
+                    "Type": "Flag",
+                    "Name": "Slam_Active"
+                  },
+                  {
+                    "Type": "And",
+                    "Sensors": [
+                      {
+                        "Type": "Timer",
+                        "Name": "Slam_Ready",
+                        "State": "Stopped"
+                      },
+                      {
+                        "Type": "Target",
+                        "Range": {
+                          "Compute": "SlamDistance"
+                        },
+                        "Filters": [
+                          {
+                            "Type": "LineOfSight"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              "BodyMotion": {
+                "Type": "Nothing"
+              },
+              "HeadMotion": {
+                "Type": "Nothing"
+              },
+              "ActionsBlocking": true,
+              "Actions": [
+                {
+                  "Type": "SetFlag",
+                  "Name": "Slam_Active",
+                  "SetTo": true
+                },
+                {
+                  "Type": "Attack",
+                  "Attack": {
+                    "Compute": "SlamAttack"
+                  },
+                  "AvoidFriendlyFire": false
+                },
+                {
+                  "Type": "Timeout",
+                  "Delay": [
+                    4.4,
+                    4.4
+                  ]
+                },
+                {
+                  "Type": "TimerRestart",
+                  "Name": "Slam_Ready"
+                },
+                {
+                  "Type": "SetFlag",
+                  "Name": "Slam_Active",
+                  "SetTo": false
+                }
+              ]
+            },
+            {
+              "$Comment": "Keep mace distance to the target",
+              "Continue": true,
+              "Sensor": {
+                "Type": "Target",
+                "Filters": [
+                  {
+                    "Type": "LineOfSight"
+                  }
+                ]
+              },
+              "BodyMotion": {
+                "Type": "MaintainDistance",
+                "DesiredDistanceRange": {
+                  "Compute": "makeRange(AttackDistance - 1)"
+                },
+                "RelativeBackwardsSpeed": {
+                  "Compute": "CombatMovingRelativeSpeed"
+                },
+                "RelativeForwardsSpeed": {
+                  "Compute": "CombatMovingRelativeSpeed"
+                }
+              }
+            },
+            {
+              "$Comment": "Enraged twin of the lane below with the shorter attack pause. Only while the slam timer runs.",
+              "Sensor": {
+                "Type": "And",
+                "Sensors": [
+                  {
+                    "Type": "Target",
+                    "Range": {
+                      "Compute": "AttackDistance"
+                    },
+                    "Filters": [
+                      {
+                        "Type": "LineOfSight"
+                      }
+                    ]
+                  },
+                  {
+                    "Type": "Self",
+                    "Filters": [
+                      {
+                        "Type": "ItemInHand",
+                        "Items": [
+                          "Weapon_Mace_Scrap"
+                        ],
+                        "Hand": "Main"
+                      }
+                    ]
+                  },
+                  {
+                    "Type": "Timer",
+                    "Name": "Slam_Ready",
+                    "State": "Running"
+                  },
+                  {
+                    "Type": "Self",
+                    "Filters": [
+                      {
+                        "Type": "EntityEffect",
+                        "EffectId": "Dungeon_Goblin_Enraged"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "Actions": [
+                {
+                  "Type": "Attack",
+                  "Attack": {
+                    "Compute": "ClubAttack"
+                  },
+                  "AttackPauseRange": {
+                    "Compute": "EnragedClubOnlyAttackPauseRange"
+                  },
+                  "InteractionVars": {
+                    "Club_Swing_Left_Damage": {
+                      "Interactions": [
+                        "Goblin_Guardian_Club_Swing_Left_Damage"
+                      ]
+                    },
+                    "Club_Swing_Right_Damage": {
+                      "Interactions": [
+                        "Goblin_Guardian_Club_Swing_Right_Damage"
+                      ]
+                    },
+                    "Club_Swing_Down_Damage": {
+                      "Interactions": [
+                        "Goblin_Guardian_Club_Swing_Down_Damage"
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "$Comment": "Mace combo on a close target. Only while the slam timer runs so the slam gets a window.",
+              "Sensor": {
+                "Type": "And",
+                "Sensors": [
+                  {
+                    "Type": "Target",
+                    "Range": {
+                      "Compute": "AttackDistance"
+                    },
+                    "Filters": [
+                      {
+                        "Type": "LineOfSight"
+                      }
+                    ]
+                  },
+                  {
+                    "Type": "Self",
+                    "Filters": [
+                      {
+                        "Type": "ItemInHand",
+                        "Items": [
+                          "Weapon_Mace_Scrap"
+                        ],
+                        "Hand": "Main"
+                      }
+                    ]
+                  },
+                  {
+                    "Type": "Timer",
+                    "Name": "Slam_Ready",
+                    "State": "Running"
+                  }
+                ]
+              },
+              "Actions": [
+                {
+                  "Type": "Attack",
+                  "Attack": {
+                    "Compute": "ClubAttack"
+                  },
+                  "AttackPauseRange": {
+                    "Compute": "ClubOnlyAttackPauseRange"
+                  },
+                  "InteractionVars": {
+                    "Club_Swing_Left_Damage": {
+                      "Interactions": [
+                        "Goblin_Guardian_Club_Swing_Left_Damage"
+                      ]
+                    },
+                    "Club_Swing_Right_Damage": {
+                      "Interactions": [
+                        "Goblin_Guardian_Club_Swing_Right_Damage"
+                      ]
+                    },
+                    "Club_Swing_Down_Damage": {
+                      "Interactions": [
+                        "Goblin_Guardian_Club_Swing_Down_Damage"
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "$Comment": "Fallback: go to .Chase (target loss is handled there)",
+              "Actions": [
+                {
+                  "Type": "State",
+                  "State": ".Chase"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$Comment": "Send a message to nearby allies",
+          "Sensor": {
+            "Type": "State",
+            "State": ".Message"
+          },
+          "Instructions": [
+            {
+              "$Comment": "If damaged, go straight to combat",
+              "Sensor": {
+                "Type": "Damage"
+              },
+              "Actions": [
+                {
+                  "Type": "State",
+                  "State": ".Default"
+                }
+              ]
+            },
+            {
+              "$Comment": "Rally friendlies within 5 blocks, then engage.",
+              "Sensor": {
+                "Type": "Mob",
+                "ExcludeOwnType": false,
+                "Range": {
+                  "Compute": "CombatMessageRange"
+                },
+                "Filters": [
+                  {
+                    "Type": "NPCGroup",
+                    "IncludeGroups": {
+                      "Compute": "CombatMessageTargetGroups"
+                    }
+                  }
+                ]
+              },
+              "ActionsBlocking": true,
+              "Actions": [
+                {
+                  "Type": "Beacon",
+                  "Message": "Goblin_Attack",
+                  "TargetGroups": {
+                    "Compute": "CombatMessageTargetGroups"
+                  },
+                  "SendTargetSlot": "LockedTarget",
+                  "Range": {
+                    "Compute": "CombatMessageRange"
+                  }
+                },
+                {
+                  "Type": "State",
+                  "State": ".Default"
+                }
+              ]
+            },
+            {
+              "$Comment": "Otherwise, go straight to combat",
+              "Actions": [
+                {
+                  "Type": "State",
+                  "State": ".Default"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$Comment": "Chase the target",
+          "Sensor": {
+            "Type": "State",
+            "State": ".Chase"
+          },
+          "Instructions": [
+            {
+              "$Comment": "Enter mace range: back to .Default to swing",
+              "Sensor": {
+                "Type": "Target",
+                "Range": {
+                  "Compute": "AttackDistance"
+                },
+                "Filters": [
+                  {
+                    "Type": "LineOfSight"
+                  }
+                ]
+              },
+              "Actions": [
+                {
+                  "Type": "State",
+                  "State": ".Default"
+                }
+              ]
+            },
+            {
+              "Reference": "Component_Instruction_Intelligent_Chase",
+              "Modify": {
+                "_ExportStates": [
+                  "Search",
+                  "Search",
+                  "Idle"
+                ],
+                "ViewRange": {
+                  "Compute": "AlertedRange"
+                },
+                "HearingRange": {
+                  "Compute": "HearingRange"
+                },
+                "SlowDownDistance": 1,
+                "StopDistance": 0.5,
+                "RelativeSpeed": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Sensor": {
+        "Type": "State",
+        "State": "Flee"
+      },
+      "Instructions": [
+        {
+          "Reference": "Component_Instruction_Goblin_Flee_Void",
+          "Modify": {
+            "_ExportStates": [
+              "Combat.Default",
+              "Idle"
+            ],
+            "AlertedRange": {
+              "Compute": "AlertedRange"
+            },
+            "AttackDistance": {
+              "Compute": "AttackDistance"
+            },
+            "VoidFleeGoblinNearbyCount": {
+              "Compute": "VoidFleeGoblinNearbyCount"
+            },
+            "VoidFleeGoblinNearbyRange": {
+              "Compute": "VoidFleeGoblinNearbyRange"
+            },
+            "VoidFleeDistance": {
+              "Compute": "VoidFleeDistance"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "$TODO": "Maybe we can transfer some of this logic over to the Generic Search macro element instead since it's mostly duplicated from the Predator template.",
+      "Sensor": {
+        "Type": "State",
+        "State": "Search"
+      },
+      "Instructions": [
+        {
+          "Reference": "Component_Instruction_Generic_Search",
+          "Modify": {
+            "_ExportStates": [
+              "Alerted",
+              "Combat",
+              "Combat.Message",
+              "Idle",
+              "Search"
+            ],
+            "ViewRange": {
+              "Compute": "ViewRange"
+            },
+            "ViewSector": {
+              "Compute": "ViewSector"
+            },
+            "HearingRange": {
+              "Compute": "HearingRange"
+            },
+            "AbsoluteDetectionRange": {
+              "Compute": "AbsoluteDetectionRange"
+            },
+            "AlertedRange": {
+              "Compute": "AlertedRange"
+            },
+            "ConfusedTimeRange": {
+              "Compute": "ConfusedTimeRange"
+            },
+            "SearchTimeRange": {
+              "Compute": "SearchTimeRange"
+            },
+            "SearchRadius": {
+              "Compute": "WanderRadius"
+            },
+            "ConfusedSoundEventId": "SFX_Goblin_Guardian_VO_Search_Confused",
+            "Attitudes": [
+              "Hostile",
+              "Neutral"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "Sensor": {
+        "Type": "State",
+        "State": "ReturnHome"
+      },
+      "Instructions": [
+        {
+          "Sensor": {
+            "Type": "And",
+            "Sensors": [
+              {
+                "Type": "Damage",
+                "Combat": true,
+                "TargetSlot": "LockedTarget"
+              },
+              {
+                "Type": "Target",
+                "TargetSlot": "LockedTarget",
+                "Range": {
+                  "Compute": "AbsoluteDetectionRange"
+                }
+              }
+            ]
+          },
+          "Actions": [
+            {
+              "Type": "AddToHostileTargetMemory"
+            },
+            {
+              "Type": "State",
+              "State": "Combat"
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "Leash",
+            "Range": 2
+          },
+          "BodyMotion": {
+            "Type": "Seek",
+            "SlowDownDistance": 1,
+            "StopDistance": 0.5,
+            "RelativeSpeed": 1.5,
+            "UsePathfinder": true
+          }
+        },
+        {
+          "Actions": [
+            {
+              "Type": "State",
+              "State": "Idle"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Dungeon_Goblin_Mace.name",
+      "Description": "Translation key for NPC name display"
+    },
+    "LeashDistance": {
+      "Value": 30,
+      "Description": "Distance from the leash point before the NPC wants to return home"
+    },
+    "LeashMinPlayerDistance": {
+      "Value": 6,
+      "Description": "The NPC will not give up the chase while the player is closer than this"
+    },
+    "LeashTimer": {
+      "Value": [
+        4,
+        4
+      ],
+      "Description": "Seconds beyond leash range, without damage or a close player, before the NPC returns home"
+    },
+    "HardLeashDistance": {
+      "Value": 60,
+      "Description": "Absolute maximum distance from the leash point before the NPC returns home unconditionally"
+    },
+    "Appearance": {
+      "Value": "Goblin_Guardian",
+      "Description": "Model to be used"
+    },
+    "MaxHealth": {
+      "Value": 200,
+      "Description": "Max health for the NPC"
+    },
+    "MaxSpeed": {
+      "Description": "The NPC's max speed",
+      "TypeHint": "Double",
+      "Value": 4
+    },
+    "ViewRange": {
+      "Value": 8,
+      "Description": "The view range of the NPC",
+      "TypeHint": "Double"
+    },
+    "ViewSector": {
+      "Value": 160,
+      "Description": "The view sector of the NPC",
+      "TypeHint": "Double"
+    },
+    "HearingRange": {
+      "Value": 8,
+      "Description": "The hearing range of the NPC",
+      "TypeHint": "Double"
+    },
+    "AbsoluteDetectionRange": {
+      "Value": 2,
+      "Description": "The range at which an entity is guaranteed to be detected",
+      "TypeHint": "Double"
+    },
+    "WanderRadius": {
+      "Description": "The wander radius of the NPC",
+      "Value": 5
+    },
+    "IdleWalkWeight": {
+      "Description": "The weight of the walk behavior",
+      "Value": 10
+    },
+    "IdleRunWeight": {
+      "Description": "The weight of the run behavior",
+      "Value": 0
+    },
+    "IdleFlavorWeight": {
+      "Description": "The weight of the standalone idle vocalisation behavior",
+      "Value": 10
+    },
+    "IdleAnimationWeight": {
+      "Description": "The weight of the animation behavior (with the NPC standing still)",
+      "Value": 20
+    },
+    "AlertedRange": {
+      "Value": 25,
+      "Description": "The alerted range of the NPC",
+      "TypeHint": "Double"
+    },
+    "VoidFleeGoblinNearbyCount": {
+      "Value": 1,
+      "Description": "The maximum nearby Goblin count that causes this Goblin to flee"
+    },
+    "VoidFleeGoblinNearbyRange": {
+      "Value": [
+        0,
+        5
+      ],
+      "Description": "The range used to count nearby Goblins"
+    },
+    "VoidFleeDistance": {
+      "Description": "How far a Goblin will flee from nearby Void creatures. This should be higher than any detection range to avoid state loops",
+      "TypeHint": "Double",
+      "Value": 20
+    },
+    "VoidFleeDelay": {
+      "Description": "How long a Goblin will wait before starting to flee from Void creatures",
+      "Value": [
+        0.5,
+        1
+      ]
+    },
+    "AlertedTimeout": {
+      "Value": [
+        1,
+        2
+      ],
+      "Description": "The time range after which an NPC will transition from alerted to combat"
+    },
+    "CombatMessageRange": {
+      "Description": "The range at which the NPC will send/receive combat messages",
+      "TypeHint": "Double",
+      "Value": 5
+    },
+    "CombatMessageTargetGroups": {
+      "Value": [
+        "Dungeon_Goblin_Pack"
+      ],
+      "Description": "The NPC groups the combat message will be sent to Dungeon_Goblin_Pack: the stock Goblin group ('Goblin_*') never matches Dungeon_Goblin_* roles, so rallies were silently dropped.",
+      "TypeHint": "String"
+    },
+    "ClubAttack": {
+      "Description": "Basic melee root: the guardian 3-swing combo on the player two-handed Mace animation set (Root_NPC_Dungeon_Goblin_Mace_Attack).",
+      "TypeHint": "String",
+      "Value": "Root_NPC_Dungeon_Goblin_Mace_Attack"
+    },
+    "SlamAttack": {
+      "Value": "Root_NPC_Dungeon_Goblin_Mace_Slam",
+      "Description": "Ground slam root interaction: the Gobliterator club slam at 25%, a donut shockwave the player must jump over."
+    },
+    "SlamDistance": {
+      "Value": 4,
+      "Description": "Target distance at which the mace goblin stops to slam instead of swinging."
+    },
+    "SlamFirstDelayRange": {
+      "Value": [
+        0.5,
+        0.5
+      ],
+      "Description": "Seconds after entering combat before the first slam."
+    },
+    "SlamCooldownRange": {
+      "Value": [
+        5,
+        5
+      ],
+      "Description": "Seconds from the end of the slam hold (impact + 2 s) to the next slam: 5 s of plain mace melee."
+    },
+    "AttackDistance": {
+      "Value": 3,
+      "Description": "The distance that the NPC will try maintaining to the target and attack it",
+      "TypeHint": "Double"
+    },
+    "AttackPauseRange": {
+      "Value": [
+        1.5,
+        2.5
+      ],
+      "Description": "The time delay between shield bashes"
+    },
+    "ClubAttackPauseRange": {
+      "Value": [
+        1,
+        1.5
+      ],
+      "Description": "The time delay between sword attacks while the shield is available"
+    },
+    "EnragedClubAttackPauseRange": {
+      "Value": [
+        0.5,
+        0.75
+      ],
+      "Description": "Pause between attacks while carrying Dungeon_Goblin_Enraged (the scrapper's pack enrage). Replaces ClubAttackPauseRange for the 10 s buff."
+    },
+    "ClubOnlyAttackPauseRange": {
+      "Value": [
+        0.5,
+        1
+      ],
+      "Description": "The time delay between attacks after the shield breaks"
+    },
+    "EnragedClubOnlyAttackPauseRange": {
+      "Value": [
+        0.25,
+        0.5
+      ],
+      "Description": "Pause between attacks while carrying Dungeon_Goblin_Enraged (the scrapper's pack enrage). Replaces ClubOnlyAttackPauseRange for the 10 s buff."
+    },
+    "CombatMovingRelativeSpeed": {
+      "Description": "The combat speed as relative to max speed",
+      "TypeHint": "Double",
+      "Value": 0.7
+    },
+    "ConfusedTimeRange": {
+      "Value": [
+        1,
+        2
+      ],
+      "Description": "The time during which the NPC will be confused"
+    },
+    "SearchTimeRange": {
+      "Value": [
+        10,
+        14
+      ],
+      "Description": "The time during which the NPC will search for a target"
+    },
+    "IsMemory": {
+      "Value": true,
+      "Description": "Parameter IsMemory",
+      "TypeHint": "Boolean"
+    },
+    "MemoriesCategory": {
+      "Value": "",
+      "Description": "Parameter MemoriesCategory",
+      "TypeHint": "String"
+    },
+    "MemoriesNameOverride": {
+      "Value": "",
+      "Description": "Parameter MemoriesNameOverride",
+      "TypeHint": "String"
+    },
+    "MemoriesUnlockedBy": {
+      "Value": "Kill",
+      "Description": "How the player records the memory, either Proximity or Kill.",
+      "TypeHint": "String"
+    },
+    "MemoriesKillRange": {
+      "Value": 0,
+      "Description": "Radius in blocks in which the memory is recorded when the NPC dies. 0 uses the server default.",
+      "TypeHint": "Double"
+    },
+    "KnockbackScale": {
+      "Description": "Parameter KnockbackScale",
+      "TypeHint": "Double",
+      "Value": 0.2
+    },
+    "DropList": {
+      "Value": "Empty",
+      "Description": "Drop Items"
+    }
+  },
+  "StateTransitions": [
+    {
+      "States": [
+        {
+          "From": [
+            "Combat"
+          ],
+          "To": [
+            "Idle"
+          ]
+        }
+      ],
+      "Actions": [
+        {
+          "Type": "ReleaseTarget"
+        }
+      ]
+    }
+  ],
+  "MotionControllerList": [
+    {
+      "Type": "Walk",
+      "Acceleration": 10,
+      "MaxRotationSpeed": 100,
+      "Gravity": 10,
+      "MaxFallSpeed": 8,
+      "MaxWalkSpeed": {
+        "Compute": "MaxSpeed"
+      },
+      "RunThreshold": 1
+    }
+  ],
+  "$Comment": "Dungeon guardian without the shield, holding a scrap mace. Idles until aggroed, mace combo plus a periodic ground slam with a jump-over shockwave."
+}

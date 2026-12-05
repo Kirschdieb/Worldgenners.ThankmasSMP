@@ -1,0 +1,80 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Intelligent",
+  "Parameters": {
+    "WanderRadius": {
+      "Value": 3,
+      "Description": "General wander radius for idle wander and wander on the break."
+    },
+    "FollowPatrolPath": {
+      "Value": false,
+      "Description": "Whether this NPC will follow patrol paths at all."
+    },
+    "Patrol": {
+      "Value": false,
+      "Description": "Whether or not this NPC will patrol during its waking hours, either alone or as part of a group."
+    },
+    "FlockArray": {
+      "Value": [],
+      "Description": "Array containing NPCs for this flock type.",
+      "TypeHint": "String"
+    },
+    "ApplySeparation": {
+      "Value": false,
+      "Description": "When set to false, NPCs wont try to avoid each other or player, it can lead to them stacking together, but can help to avoid jerky-like movemenet in enclosed space."
+    },
+    "NameTranslationKey": {
+      "Value": "Gingerbread Man with a Gun",
+      "Description": "Translation key for NPC name display"
+    }
+  },
+  "Modify": {
+    "DisableDamageGroups": [
+      "Gingerbread"
+    ],
+    "DeathParticles": "Impact_Ice",
+    "MaxHealth": 160,
+    "HearingRange": 32,
+    "ViewSector": 360,
+    "WakingPeriod": [
+      0,
+      24
+    ],
+    "DropList": "Gingerbread_Enemy",
+    "Appearance": "Gingerbread_Man",
+    "Weapons": [
+      "Weapon_Assault_Rifle"
+    ],
+    "FlockArray": {
+      "Compute": "FlockArray"
+    },
+    "FollowPatrolPath": {
+      "Compute": "FollowPatrolPath"
+    },
+    "Patrol": {
+      "Compute": "Patrol"
+    },
+    "WanderRadius": {
+      "Compute": "12"
+    },
+    "Attack": "Skeleton_Pirate_Gunner_Gun_Shoot",
+    "CombatBackOffAfterAttack": false,
+    "AttackDistance": 32,
+    "CombatFleeIfTooCloseDistance": 6,
+    "DesiredAttackDistanceRange": [
+      5,
+      30
+    ],
+    "CombatBehaviorDistance": 15,
+    "TargetRange": 30,
+    "LeashMinPlayerDistance": 18,
+    "ApplySeparation": {
+      "Compute": "ApplySeparation"
+    },
+    "IsMemory": false,
+    "BreathesInWater": true,
+    "NameTranslationKey": {
+      "Compute": "NameTranslationKey"
+    }
+  }
+}

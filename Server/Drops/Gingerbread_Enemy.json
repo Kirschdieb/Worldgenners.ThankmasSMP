@@ -1,0 +1,29 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Choice",
+        "Weight": 100,
+        "Containers": [
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Ingredient_Ice_Essence",
+              "QuantityMin": 0,
+              "QuantityMax": 2
+            }
+          }
+        ]
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Gingerbread",
+          "QuantityMin": 1,
+          "QuantityMax": 3
+        }
+      }
+    ]
+  }
+}

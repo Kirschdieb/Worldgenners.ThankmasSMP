@@ -1,0 +1,108 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Goblin_Guardian",
+  "Modify": {
+    "DropList": "Gingerbread_Enemy",
+    "Appearance": "Gingerbread_Man",
+    "MaxHealth": 90,
+    "MaxSpeed": 4,
+    "AttitudeGroup": "Skeleton",
+    "DisableDamageGroups": [
+      "Gingerbread"
+    ],
+    "CombatMessageTargetGroups": [
+      "Gingerbread"
+    ],
+    "_InteractionVars": {
+      "Club_Swing_Left_Damage": {
+        "Interactions": [
+          {
+            "Parent": "Goblin_Guardian_Club_Swing_Left_Damage",
+            "DamageCalculator": {
+              "BaseDamage": {
+                "Physical": 16
+              }
+            },
+            "DamageEffects": {
+              "Knockback": {
+                "Type": "Directional",
+                "Force": 0.5,
+                "RelativeX": 0,
+                "RelativeZ": -1,
+                "VelocityY": 0.8,
+                "VelocityType": "Set"
+              }
+            }
+          }
+        ]
+      },
+      "Club_Swing_Right_Damage": {
+        "Interactions": [
+          {
+            "Parent": "Goblin_Guardian_Club_Swing_Right_Damage",
+            "DamageCalculator": {
+              "BaseDamage": {
+                "Physical": 16
+              }
+            },
+            "DamageEffects": {
+              "Knockback": {
+                "Type": "Directional",
+                "Force": 0.5,
+                "RelativeX": 0,
+                "RelativeZ": -1,
+                "VelocityY": 0.8,
+                "VelocityType": "Set"
+              }
+            }
+          }
+        ]
+      },
+      "Club_Swing_Down_Damage": {
+        "Interactions": [
+          {
+            "Parent": "Goblin_Guardian_Club_Swing_Down_Damage",
+            "DamageCalculator": {
+              "BaseDamage": {
+                "Physical": 20
+              }
+            },
+            "DamageEffects": {
+              "Knockback": {
+                "Type": "Directional",
+                "Force": 0.5,
+                "RelativeX": 0,
+                "RelativeZ": -1,
+                "VelocityY": 0.8,
+                "VelocityType": "Set"
+              }
+            }
+          }
+        ]
+      },
+      "Shield_Bash_Damage": {
+        "Interactions": [
+          {
+            "Parent": "Goblin_Guardian_Shield_Bash_Damage",
+            "DamageCalculator": {
+              "BaseDamage": {
+                "Physical": 14
+              }
+            },
+            "DamageEffects": {
+              "Knockback": {
+                "Type": "Directional",
+                "Force": 1,
+                "RelativeX": 0,
+                "RelativeZ": -1,
+                "VelocityY": 1,
+                "VelocityType": "Set"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "NameTranslationKey": "Gingerbread Tank"
+  }
+}
