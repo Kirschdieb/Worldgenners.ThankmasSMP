@@ -1,0 +1,9 @@
+{
+  "Entries": [
+    {
+      "Name": "Container_Bucket",
+      "RotationMode": "Inherit",
+      "Weight": 1.0
+    }
+  ]
+}

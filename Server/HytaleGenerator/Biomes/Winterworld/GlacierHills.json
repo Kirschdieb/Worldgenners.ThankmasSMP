@@ -4388,7 +4388,7 @@
 										"Inclusive":	true,
 										"Materials":	[{
 												"$NodeId":	"Material-ce04e0eb-f441-4b77-b2ae-95ca1332d4c9",
-												"Solid":	"Wood_Ice_Trunk_Full",
+												"Solid":	"Wood_Ice_Trunk_Full_Locked",
 												"SolidBottomUp":	false
 											}]
 									},
@@ -4408,7 +4408,7 @@
 										"Inclusive":	true,
 										"Materials":	[{
 												"$NodeId":	"Material-4965bb80-63ac-48b7-93da-e6067baf99fa",
-												"Solid":	"Wood_Ice_Trunk_Full",
+												"Solid":	"Wood_Ice_Trunk_Full_Locked",
 												"SolidBottomUp":	false
 											}]
 									}
