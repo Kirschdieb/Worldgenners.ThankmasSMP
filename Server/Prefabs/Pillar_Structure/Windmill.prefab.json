@@ -153,6 +153,12 @@
     },
     {
       "x": -8,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -8,
       "y": 0,
       "z": -3,
       "name": "Wood_Ash_Trunk",
@@ -230,6 +236,12 @@
     },
     {
       "x": -8,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -8,
       "y": 5,
       "z": -2,
       "name": "Wood_Ash_Trunk_Half",
@@ -272,6 +284,12 @@
     },
     {
       "x": -8,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -8,
       "y": 5,
       "z": -1,
       "name": "Wood_Ash_Trunk_Half",
@@ -314,6 +332,12 @@
     },
     {
       "x": -8,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -8,
       "y": 5,
       "z": 0,
       "name": "Wood_Ash_Trunk_Half",
@@ -356,6 +380,12 @@
     },
     {
       "x": -8,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -8,
       "y": 5,
       "z": 1,
       "name": "Wood_Ash_Trunk_Half",
@@ -398,6 +428,12 @@
     },
     {
       "x": -8,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -8,
       "y": 5,
       "z": 2,
       "name": "Wood_Ash_Trunk_Half",
@@ -437,6 +473,12 @@
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024,
       "rotation": 3
+    },
+    {
+      "x": -8,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
     },
     {
       "x": -8,
@@ -699,6 +741,12 @@
     },
     {
       "x": -7,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -7,
       "y": 0,
       "z": -4,
       "name": "Wood_Ash_Trunk",
@@ -809,6 +857,12 @@
     },
     {
       "x": -7,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -7,
       "y": 0,
       "z": -3,
       "name": "Wood_Deadwood_Planks"
@@ -886,6 +940,12 @@
     },
     {
       "x": -7,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -7,
       "y": 5,
       "z": -2,
       "name": "Wood_Hardwood_Planks"
@@ -930,6 +990,12 @@
       "z": -2,
       "name": "Wood_Goldenwood_Roof_Hollow",
       "rotation": 3
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
     },
     {
       "x": -7,
@@ -1009,6 +1075,12 @@
     },
     {
       "x": -7,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -7,
       "y": 5,
       "z": 0,
       "name": "Wood_Hardwood_Planks"
@@ -1079,6 +1151,12 @@
       "z": 0,
       "name": "Wood_Goldenwood_Roof_Hollow",
       "rotation": 3
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
     },
     {
       "x": -7,
@@ -1158,6 +1236,12 @@
     },
     {
       "x": -7,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -7,
       "y": 5,
       "z": 2,
       "name": "Wood_Hardwood_Planks"
@@ -1202,6 +1286,12 @@
       "z": 2,
       "name": "Wood_Goldenwood_Roof_Hollow",
       "rotation": 3
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
     },
     {
       "x": -7,
@@ -1279,6 +1369,12 @@
       "z": 3,
       "name": "Wood_Goldenwood_Roof_Hollow",
       "rotation": 3
+    },
+    {
+      "x": -7,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
     },
     {
       "x": -7,
@@ -1620,6 +1716,12 @@
     },
     {
       "x": -6,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -6,
       "y": 5,
       "z": -5,
       "name": "Wood_Hardwood_Planks"
@@ -1640,6 +1742,12 @@
     },
     {
       "x": -6,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -6,
       "y": 0,
       "z": -4,
       "name": "Wood_Deadwood_Planks"
@@ -1735,6 +1843,12 @@
     },
     {
       "x": -6,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -6,
       "y": 8,
       "z": -3,
       "name": "Wood_Drywood_Planks"
@@ -1763,6 +1877,12 @@
       "z": -3,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 3
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
     },
     {
       "x": -6,
@@ -1827,6 +1947,12 @@
     },
     {
       "x": -6,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -6,
       "y": 4,
       "z": -1,
       "name": "Wood_Deadwood_Planks"
@@ -1864,6 +1990,12 @@
     },
     {
       "x": -6,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -6,
       "y": 4,
       "z": 0,
       "name": "Wood_Deadwood_Planks"
@@ -1901,6 +2033,12 @@
     },
     {
       "x": -6,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -6,
       "y": 4,
       "z": 1,
       "name": "Wood_Deadwood_Planks"
@@ -1935,6 +2073,12 @@
       "z": 1,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 3
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
     },
     {
       "x": -6,
@@ -1999,6 +2143,12 @@
     },
     {
       "x": -6,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -6,
       "y": 4,
       "z": 3,
       "name": "Wood_Deadwood_Planks"
@@ -2033,6 +2183,12 @@
       "z": 3,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 3
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
     },
     {
       "x": -6,
@@ -2116,6 +2272,12 @@
       "z": 4,
       "name": "*Wood_Goldenwood_Roof_State_Definitions_Corner_Left",
       "rotation": 3
+    },
+    {
+      "x": -6,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
     },
     {
       "x": -6,
@@ -2353,6 +2515,12 @@
     },
     {
       "x": -5,
+      "y": -1,
+      "z": -6,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -5,
       "y": 5,
       "z": -6,
       "name": "Wood_Hardwood_Planks"
@@ -2381,6 +2549,12 @@
     },
     {
       "x": -5,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -5,
       "y": 4,
       "z": -5,
       "name": "Wood_Deadwood_Planks"
@@ -2406,6 +2580,12 @@
     },
     {
       "x": -5,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -5,
       "y": 4,
       "z": -4,
       "name": "Wood_Deadwood_Planks"
@@ -2422,6 +2602,12 @@
       "z": -4,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
     },
     {
       "x": -5,
@@ -2444,6 +2630,12 @@
     },
     {
       "x": -5,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -5,
       "y": 4,
       "z": -2,
       "name": "Wood_Deadwood_Planks"
@@ -2460,6 +2652,12 @@
       "z": -2,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 3
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
     },
     {
       "x": -5,
@@ -2482,6 +2680,12 @@
     },
     {
       "x": -5,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -5,
       "y": 4,
       "z": 0,
       "name": "Wood_Deadwood_Planks"
@@ -2498,6 +2702,12 @@
       "z": 0,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 3
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
     },
     {
       "x": -5,
@@ -2520,6 +2730,12 @@
     },
     {
       "x": -5,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -5,
       "y": 4,
       "z": 2,
       "name": "Wood_Deadwood_Planks"
@@ -2536,6 +2752,12 @@
       "z": 2,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 3
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
     },
     {
       "x": -5,
@@ -2557,6 +2779,12 @@
     },
     {
       "x": -5,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -5,
       "y": 4,
       "z": 4,
       "name": "Wood_Deadwood_Planks"
@@ -2575,6 +2803,12 @@
     },
     {
       "x": -5,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -5,
       "y": 4,
       "z": 5,
       "name": "Wood_Deadwood_Planks"
@@ -2590,6 +2824,12 @@
       "y": 18,
       "z": 5,
       "name": "Wood_Goldenwood_Roof_Hollow"
+    },
+    {
+      "x": -5,
+      "y": -1,
+      "z": 6,
+      "name": "Soil_Grass"
     },
     {
       "x": -5,
@@ -2827,6 +3067,12 @@
     },
     {
       "x": -4,
+      "y": -1,
+      "z": -7,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -4,
       "y": 5,
       "z": -7,
       "name": "Wood_Hardwood_Planks"
@@ -2837,6 +3083,12 @@
       "z": -7,
       "name": "Wood_Ash_Trunk_Half",
       "rotation": 8
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": -6,
+      "name": "Soil_Grass"
     },
     {
       "x": -4,
@@ -2873,6 +3125,12 @@
     },
     {
       "x": -4,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -4,
       "y": 4,
       "z": -5,
       "name": "Wood_Deadwood_Planks"
@@ -2883,6 +3141,12 @@
       "z": -5,
       "name": "Wood_Goldenwood_Roof_Hollow",
       "rotation": 2
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
     },
     {
       "x": -4,
@@ -2902,6 +3166,12 @@
       "z": -4,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
     },
     {
       "x": -4,
@@ -2921,6 +3191,12 @@
       "z": -3,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
     },
     {
       "x": -4,
@@ -2943,6 +3219,12 @@
     },
     {
       "x": -4,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -4,
       "y": 4,
       "z": -1,
       "name": "Wood_Deadwood_Planks"
@@ -2959,6 +3241,12 @@
       "z": -1,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 3
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
     },
     {
       "x": -4,
@@ -2981,6 +3269,12 @@
     },
     {
       "x": -4,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -4,
       "y": 4,
       "z": 1,
       "name": "Wood_Deadwood_Planks"
@@ -2997,6 +3291,12 @@
       "z": 1,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 3
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
     },
     {
       "x": -4,
@@ -3019,6 +3319,12 @@
     },
     {
       "x": -4,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -4,
       "y": 4,
       "z": 3,
       "name": "Wood_Deadwood_Planks"
@@ -3037,6 +3343,12 @@
     },
     {
       "x": -4,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -4,
       "y": 4,
       "z": 4,
       "name": "Wood_Deadwood_Planks"
@@ -3055,6 +3367,12 @@
     },
     {
       "x": -4,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -4,
       "y": 4,
       "z": 5,
       "name": "Wood_Deadwood_Planks"
@@ -3064,6 +3382,12 @@
       "y": 18,
       "z": 5,
       "name": "Wood_Goldenwood_Roof_Hollow"
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 6,
+      "name": "Soil_Grass"
     },
     {
       "x": -4,
@@ -3095,6 +3419,12 @@
       "z": 6,
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024
+    },
+    {
+      "x": -4,
+      "y": -1,
+      "z": 7,
+      "name": "Soil_Grass"
     },
     {
       "x": -4,
@@ -3283,6 +3613,12 @@
     },
     {
       "x": -3,
+      "y": -1,
+      "z": -8,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -3,
       "y": 0,
       "z": -8,
       "name": "Wood_Ash_Trunk",
@@ -3386,6 +3722,12 @@
     },
     {
       "x": -3,
+      "y": -1,
+      "z": -7,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -3,
       "y": 0,
       "z": -7,
       "name": "Wood_Deadwood_Planks"
@@ -3428,6 +3770,12 @@
     },
     {
       "x": -3,
+      "y": -1,
+      "z": -6,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -3,
       "y": 4,
       "z": -6,
       "name": "Wood_Deadwood_Planks"
@@ -3449,6 +3797,12 @@
     },
     {
       "x": -3,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -3,
       "y": 4,
       "z": -5,
       "name": "Wood_Deadwood_Planks"
@@ -3462,6 +3816,12 @@
     },
     {
       "x": -3,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -3,
       "y": 4,
       "z": -4,
       "name": "Wood_Deadwood_Planks"
@@ -3481,6 +3841,12 @@
     },
     {
       "x": -3,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -3,
       "y": 4,
       "z": -3,
       "name": "Wood_Deadwood_Planks"
@@ -3500,6 +3866,12 @@
     },
     {
       "x": -3,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -3,
       "y": 4,
       "z": -2,
       "name": "Wood_Deadwood_Planks"
@@ -3519,6 +3891,12 @@
     },
     {
       "x": -3,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -3,
       "y": 4,
       "z": -1,
       "name": "Wood_Deadwood_Planks"
@@ -3546,6 +3924,12 @@
     },
     {
       "x": -3,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -3,
       "y": 4,
       "z": 0,
       "name": "Wood_Deadwood_Planks"
@@ -3570,6 +3954,12 @@
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024,
       "rotation": 3
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
     },
     {
       "x": -3,
@@ -3598,6 +3988,12 @@
     },
     {
       "x": -3,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -3,
       "y": 4,
       "z": 2,
       "name": "Wood_Deadwood_Planks"
@@ -3616,6 +4012,12 @@
     },
     {
       "x": -3,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -3,
       "y": 4,
       "z": 3,
       "name": "Wood_Deadwood_Planks"
@@ -3634,6 +4036,12 @@
     },
     {
       "x": -3,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -3,
       "y": 4,
       "z": 4,
       "name": "Wood_Deadwood_Planks"
@@ -3652,6 +4060,12 @@
     },
     {
       "x": -3,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -3,
       "y": 4,
       "z": 5,
       "name": "Wood_Deadwood_Planks"
@@ -3661,6 +4075,12 @@
       "y": 18,
       "z": 5,
       "name": "Wood_Goldenwood_Roof_Hollow"
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 6,
+      "name": "Soil_Grass"
     },
     {
       "x": -3,
@@ -3680,6 +4100,12 @@
       "z": 6,
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 7,
+      "name": "Soil_Grass"
     },
     {
       "x": -3,
@@ -3740,6 +4166,12 @@
       "y": 16,
       "z": 7,
       "name": "Wood_Ash_Trunk_Half"
+    },
+    {
+      "x": -3,
+      "y": -1,
+      "z": 8,
+      "name": "Soil_Grass"
     },
     {
       "x": -3,
@@ -3935,6 +4367,12 @@
     },
     {
       "x": -2,
+      "y": -1,
+      "z": -9,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -2,
       "y": 0,
       "z": -9,
       "name": "Wood_Ash_Trunk",
@@ -3997,6 +4435,12 @@
     },
     {
       "x": -2,
+      "y": -1,
+      "z": -8,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -2,
       "y": 0,
       "z": -8,
       "name": "Wood_Deadwood_Planks"
@@ -4053,6 +4497,12 @@
     },
     {
       "x": -2,
+      "y": -1,
+      "z": -7,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -2,
       "y": 4,
       "z": -7,
       "name": "Wood_Deadwood_Planks"
@@ -4077,6 +4527,12 @@
     },
     {
       "x": -2,
+      "y": -1,
+      "z": -6,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -2,
       "y": 4,
       "z": -6,
       "name": "Wood_Deadwood_Planks"
@@ -4098,6 +4554,12 @@
     },
     {
       "x": -2,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -2,
       "y": 4,
       "z": -5,
       "name": "Wood_Deadwood_Planks"
@@ -4108,6 +4570,12 @@
       "z": -5,
       "name": "Wood_Goldenwood_Roof_Hollow",
       "rotation": 2
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
     },
     {
       "x": -2,
@@ -4127,6 +4595,12 @@
       "z": -4,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
     },
     {
       "x": -2,
@@ -4146,6 +4620,12 @@
       "z": -3,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
     },
     {
       "x": -2,
@@ -4165,6 +4645,12 @@
       "z": -2,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
     },
     {
       "x": -2,
@@ -4192,6 +4678,12 @@
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024,
       "rotation": 2
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
     },
     {
       "x": -2,
@@ -4213,6 +4705,12 @@
     },
     {
       "x": -2,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -2,
       "y": 4,
       "z": 1,
       "name": "Wood_Deadwood_Planks"
@@ -4238,6 +4736,12 @@
     },
     {
       "x": -2,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -2,
       "y": 4,
       "z": 2,
       "name": "Wood_Deadwood_Planks"
@@ -4256,6 +4760,12 @@
     },
     {
       "x": -2,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -2,
       "y": 4,
       "z": 3,
       "name": "Wood_Deadwood_Planks"
@@ -4274,6 +4784,12 @@
     },
     {
       "x": -2,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -2,
       "y": 4,
       "z": 4,
       "name": "Wood_Deadwood_Planks"
@@ -4292,6 +4808,12 @@
     },
     {
       "x": -2,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -2,
       "y": 4,
       "z": 5,
       "name": "Wood_Deadwood_Planks"
@@ -4301,6 +4823,12 @@
       "y": 18,
       "z": 5,
       "name": "Wood_Goldenwood_Roof_Hollow"
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 6,
+      "name": "Soil_Grass"
     },
     {
       "x": -2,
@@ -4320,6 +4848,12 @@
       "z": 6,
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 7,
+      "name": "Soil_Grass"
     },
     {
       "x": -2,
@@ -4362,6 +4896,12 @@
       "y": 16,
       "z": 7,
       "name": "Wood_Ash_Trunk_Half"
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 8,
+      "name": "Soil_Grass"
     },
     {
       "x": -2,
@@ -4425,6 +4965,12 @@
       "y": 14,
       "z": 8,
       "name": "Wood_Drywood_Planks"
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 9,
+      "name": "Soil_Grass"
     },
     {
       "x": -2,
@@ -4558,6 +5104,12 @@
     },
     {
       "x": -1,
+      "y": -1,
+      "z": -9,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -1,
       "y": 5,
       "z": -9,
       "name": "Wood_Ash_Trunk_Half",
@@ -4585,6 +5137,12 @@
     },
     {
       "x": -1,
+      "y": -1,
+      "z": -8,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -1,
       "y": 5,
       "z": -8,
       "name": "Wood_Hardwood_Planks"
@@ -4608,6 +5166,12 @@
       "y": 14,
       "z": -8,
       "name": "Wood_Drywood_Planks"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": -7,
+      "name": "Soil_Grass"
     },
     {
       "x": -1,
@@ -4671,6 +5235,12 @@
     },
     {
       "x": -1,
+      "y": -1,
+      "z": -6,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -1,
       "y": 4,
       "z": -6,
       "name": "Wood_Deadwood_Planks"
@@ -4704,6 +5274,12 @@
     },
     {
       "x": -1,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -1,
       "y": 4,
       "z": -5,
       "name": "Wood_Deadwood_Planks"
@@ -4741,6 +5317,12 @@
     },
     {
       "x": -1,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -1,
       "y": 4,
       "z": -4,
       "name": "Wood_Deadwood_Planks"
@@ -4760,6 +5342,12 @@
     },
     {
       "x": -1,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -1,
       "y": 4,
       "z": -3,
       "name": "Wood_Deadwood_Planks"
@@ -4779,6 +5367,12 @@
     },
     {
       "x": -1,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -1,
       "y": 4,
       "z": -2,
       "name": "Wood_Deadwood_Planks"
@@ -4795,6 +5389,12 @@
       "z": -2,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
     },
     {
       "x": -1,
@@ -4822,6 +5422,12 @@
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024,
       "rotation": 2
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
     },
     {
       "x": -1,
@@ -4844,6 +5450,12 @@
     },
     {
       "x": -1,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -1,
       "y": 4,
       "z": 1,
       "name": "Wood_Deadwood_Planks"
@@ -4869,6 +5481,12 @@
     },
     {
       "x": -1,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -1,
       "y": 4,
       "z": 2,
       "name": "Wood_Deadwood_Planks"
@@ -4887,6 +5505,12 @@
     },
     {
       "x": -1,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -1,
       "y": 4,
       "z": 3,
       "name": "Wood_Deadwood_Planks"
@@ -4905,6 +5529,12 @@
     },
     {
       "x": -1,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -1,
       "y": 4,
       "z": 4,
       "name": "Wood_Deadwood_Planks"
@@ -4923,6 +5553,12 @@
     },
     {
       "x": -1,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -1,
       "y": 4,
       "z": 5,
       "name": "Wood_Deadwood_Planks"
@@ -4932,6 +5568,12 @@
       "y": 18,
       "z": 5,
       "name": "Wood_Goldenwood_Roof_Hollow"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 6,
+      "name": "Soil_Grass"
     },
     {
       "x": -1,
@@ -4951,6 +5593,12 @@
       "z": 6,
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 7,
+      "name": "Soil_Grass"
     },
     {
       "x": -1,
@@ -5020,6 +5668,12 @@
     },
     {
       "x": -1,
+      "y": -1,
+      "z": 8,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": -1,
       "y": 5,
       "z": 8,
       "name": "Wood_Hardwood_Planks"
@@ -5050,6 +5704,12 @@
       "y": 14,
       "z": 8,
       "name": "Wood_Drywood_Planks"
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 9,
+      "name": "Soil_Grass"
     },
     {
       "x": -1,
@@ -5156,6 +5816,12 @@
     },
     {
       "x": 0,
+      "y": -1,
+      "z": -9,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 0,
       "y": 5,
       "z": -9,
       "name": "Wood_Ash_Trunk_Half",
@@ -5199,6 +5865,12 @@
     },
     {
       "x": 0,
+      "y": -1,
+      "z": -8,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 0,
       "y": 5,
       "z": -8,
       "name": "Wood_Hardwood_Planks"
@@ -5241,6 +5913,12 @@
     },
     {
       "x": 0,
+      "y": -1,
+      "z": -7,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 0,
       "y": 4,
       "z": -7,
       "name": "Wood_Deadwood_Planks"
@@ -5287,6 +5965,12 @@
     },
     {
       "x": 0,
+      "y": -1,
+      "z": -6,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 0,
       "y": 4,
       "z": -6,
       "name": "Wood_Deadwood_Planks"
@@ -5312,6 +5996,12 @@
       "name": "Wood_Ash_Trunk",
       "support": 15,
       "rotation": 4
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
     },
     {
       "x": 0,
@@ -5352,6 +6042,12 @@
     },
     {
       "x": 0,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 0,
       "y": 4,
       "z": -4,
       "name": "Wood_Deadwood_Planks"
@@ -5371,6 +6067,12 @@
     },
     {
       "x": 0,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 0,
       "y": 4,
       "z": -3,
       "name": "Wood_Deadwood_Planks"
@@ -5390,6 +6092,12 @@
     },
     {
       "x": 0,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 0,
       "y": 4,
       "z": -2,
       "name": "Wood_Deadwood_Planks"
@@ -5406,6 +6114,12 @@
       "z": -2,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
     },
     {
       "x": 0,
@@ -5436,6 +6150,12 @@
     },
     {
       "x": 0,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 0,
       "y": 4,
       "z": 0,
       "name": "Wood_Deadwood_Planks"
@@ -5452,6 +6172,12 @@
       "z": 0,
       "name": "Wood_Goldenwood_Roof_Flat",
       "rotation": 3
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
     },
     {
       "x": 0,
@@ -5480,6 +6206,12 @@
     },
     {
       "x": 0,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 0,
       "y": 4,
       "z": 2,
       "name": "Wood_Deadwood_Planks"
@@ -5498,6 +6230,12 @@
     },
     {
       "x": 0,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 0,
       "y": 4,
       "z": 3,
       "name": "Wood_Deadwood_Planks"
@@ -5516,6 +6254,12 @@
     },
     {
       "x": 0,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 0,
       "y": 4,
       "z": 4,
       "name": "Wood_Deadwood_Planks"
@@ -5534,6 +6278,12 @@
     },
     {
       "x": 0,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 0,
       "y": 4,
       "z": 5,
       "name": "Wood_Deadwood_Planks"
@@ -5543,6 +6293,12 @@
       "y": 18,
       "z": 5,
       "name": "Wood_Goldenwood_Roof_Hollow"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 6,
+      "name": "Soil_Grass"
     },
     {
       "x": 0,
@@ -5562,6 +6318,12 @@
       "z": 6,
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 7,
+      "name": "Soil_Grass"
     },
     {
       "x": 0,
@@ -5592,6 +6354,12 @@
       "y": 16,
       "z": 7,
       "name": "Wood_Ash_Trunk_Half"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 8,
+      "name": "Soil_Grass"
     },
     {
       "x": 0,
@@ -5652,6 +6420,12 @@
       "y": 14,
       "z": 8,
       "name": "Wood_Drywood_Planks"
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 9,
+      "name": "Soil_Grass"
     },
     {
       "x": 0,
@@ -5741,6 +6515,12 @@
     },
     {
       "x": 1,
+      "y": -1,
+      "z": -9,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 1,
       "y": 5,
       "z": -9,
       "name": "Wood_Ash_Trunk_Half",
@@ -5782,6 +6562,12 @@
     },
     {
       "x": 1,
+      "y": -1,
+      "z": -8,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 1,
       "y": 5,
       "z": -8,
       "name": "Wood_Hardwood_Planks"
@@ -5824,6 +6610,12 @@
     },
     {
       "x": 1,
+      "y": -1,
+      "z": -7,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 1,
       "y": 4,
       "z": -7,
       "name": "Wood_Deadwood_Planks"
@@ -5870,6 +6662,12 @@
     },
     {
       "x": 1,
+      "y": -1,
+      "z": -6,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 1,
       "y": 4,
       "z": -6,
       "name": "Wood_Deadwood_Planks"
@@ -5895,6 +6693,12 @@
       "name": "Wood_Ash_Trunk",
       "support": 15,
       "rotation": 4
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
     },
     {
       "x": 1,
@@ -5935,6 +6739,12 @@
     },
     {
       "x": 1,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 1,
       "y": 4,
       "z": -4,
       "name": "Wood_Deadwood_Planks"
@@ -5954,6 +6764,12 @@
     },
     {
       "x": 1,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 1,
       "y": 4,
       "z": -3,
       "name": "Wood_Deadwood_Planks"
@@ -5973,6 +6789,12 @@
     },
     {
       "x": 1,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 1,
       "y": 4,
       "z": -2,
       "name": "Wood_Deadwood_Planks"
@@ -5989,6 +6811,12 @@
       "z": -2,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
     },
     {
       "x": 1,
@@ -6019,6 +6847,12 @@
     },
     {
       "x": 1,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 1,
       "y": 4,
       "z": 0,
       "name": "Wood_Deadwood_Planks"
@@ -6035,6 +6869,12 @@
       "z": 0,
       "name": "Wood_Goldenwood_Roof_Flat",
       "rotation": 3
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
     },
     {
       "x": 1,
@@ -6063,6 +6903,12 @@
     },
     {
       "x": 1,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 1,
       "y": 4,
       "z": 2,
       "name": "Wood_Deadwood_Planks"
@@ -6081,6 +6927,12 @@
     },
     {
       "x": 1,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 1,
       "y": 4,
       "z": 3,
       "name": "Wood_Deadwood_Planks"
@@ -6099,6 +6951,12 @@
     },
     {
       "x": 1,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 1,
       "y": 4,
       "z": 4,
       "name": "Wood_Deadwood_Planks"
@@ -6117,6 +6975,12 @@
     },
     {
       "x": 1,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 1,
       "y": 4,
       "z": 5,
       "name": "Wood_Deadwood_Planks"
@@ -6126,6 +6990,12 @@
       "y": 18,
       "z": 5,
       "name": "Wood_Goldenwood_Roof_Hollow"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 6,
+      "name": "Soil_Grass"
     },
     {
       "x": 1,
@@ -6145,6 +7015,12 @@
       "z": 6,
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 7,
+      "name": "Soil_Grass"
     },
     {
       "x": 1,
@@ -6175,6 +7051,12 @@
       "y": 16,
       "z": 7,
       "name": "Wood_Ash_Trunk_Half"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 8,
+      "name": "Soil_Grass"
     },
     {
       "x": 1,
@@ -6238,6 +7120,12 @@
     },
     {
       "x": 1,
+      "y": -1,
+      "z": 9,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 1,
       "y": 5,
       "z": 9,
       "name": "Wood_Ash_Trunk_Half",
@@ -6347,6 +7235,12 @@
     },
     {
       "x": 2,
+      "y": -1,
+      "z": -9,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 2,
       "y": 5,
       "z": -9,
       "name": "Wood_Ash_Trunk_Half",
@@ -6374,6 +7268,12 @@
     },
     {
       "x": 2,
+      "y": -1,
+      "z": -8,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 2,
       "y": 5,
       "z": -8,
       "name": "Wood_Hardwood_Planks"
@@ -6397,6 +7297,12 @@
       "y": 14,
       "z": -8,
       "name": "Wood_Drywood_Planks"
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": -7,
+      "name": "Soil_Grass"
     },
     {
       "x": 2,
@@ -6460,6 +7366,12 @@
     },
     {
       "x": 2,
+      "y": -1,
+      "z": -6,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 2,
       "y": 4,
       "z": -6,
       "name": "Wood_Deadwood_Planks"
@@ -6493,6 +7405,12 @@
     },
     {
       "x": 2,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 2,
       "y": 4,
       "z": -5,
       "name": "Wood_Deadwood_Planks"
@@ -6530,6 +7448,12 @@
     },
     {
       "x": 2,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 2,
       "y": 4,
       "z": -4,
       "name": "Wood_Deadwood_Planks"
@@ -6549,6 +7473,12 @@
     },
     {
       "x": 2,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 2,
       "y": 4,
       "z": -3,
       "name": "Wood_Deadwood_Planks"
@@ -6568,6 +7498,12 @@
     },
     {
       "x": 2,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 2,
       "y": 4,
       "z": -2,
       "name": "Wood_Deadwood_Planks"
@@ -6584,6 +7520,12 @@
       "z": -2,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
     },
     {
       "x": 2,
@@ -6611,6 +7553,12 @@
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024,
       "rotation": 2
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
     },
     {
       "x": 2,
@@ -6633,6 +7581,12 @@
     },
     {
       "x": 2,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 2,
       "y": 4,
       "z": 1,
       "name": "Wood_Deadwood_Planks"
@@ -6658,6 +7612,12 @@
     },
     {
       "x": 2,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 2,
       "y": 4,
       "z": 2,
       "name": "Wood_Deadwood_Planks"
@@ -6676,6 +7636,12 @@
     },
     {
       "x": 2,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 2,
       "y": 4,
       "z": 3,
       "name": "Wood_Deadwood_Planks"
@@ -6694,6 +7660,12 @@
     },
     {
       "x": 2,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 2,
       "y": 4,
       "z": 4,
       "name": "Wood_Deadwood_Planks"
@@ -6712,6 +7684,12 @@
     },
     {
       "x": 2,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 2,
       "y": 4,
       "z": 5,
       "name": "Wood_Deadwood_Planks"
@@ -6721,6 +7699,12 @@
       "y": 18,
       "z": 5,
       "name": "Wood_Goldenwood_Roof_Hollow"
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 6,
+      "name": "Soil_Grass"
     },
     {
       "x": 2,
@@ -6740,6 +7724,12 @@
       "z": 6,
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 7,
+      "name": "Soil_Grass"
     },
     {
       "x": 2,
@@ -6809,6 +7799,12 @@
     },
     {
       "x": 2,
+      "y": -1,
+      "z": 8,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 2,
       "y": 5,
       "z": 8,
       "name": "Wood_Hardwood_Planks"
@@ -6839,6 +7835,12 @@
       "y": 14,
       "z": 8,
       "name": "Wood_Drywood_Planks"
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 9,
+      "name": "Soil_Grass"
     },
     {
       "x": 2,
@@ -6944,6 +7946,12 @@
     },
     {
       "x": 3,
+      "y": -1,
+      "z": -9,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 3,
       "y": 0,
       "z": -9,
       "name": "Wood_Ash_Trunk",
@@ -7006,6 +8014,12 @@
     },
     {
       "x": 3,
+      "y": -1,
+      "z": -8,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 3,
       "y": 0,
       "z": -8,
       "name": "Wood_Deadwood_Planks"
@@ -7062,6 +8076,12 @@
     },
     {
       "x": 3,
+      "y": -1,
+      "z": -7,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 3,
       "y": 4,
       "z": -7,
       "name": "Wood_Deadwood_Planks"
@@ -7086,6 +8106,12 @@
     },
     {
       "x": 3,
+      "y": -1,
+      "z": -6,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 3,
       "y": 4,
       "z": -6,
       "name": "Wood_Deadwood_Planks"
@@ -7104,6 +8130,12 @@
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024,
       "rotation": 2
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
     },
     {
       "x": 3,
@@ -7120,6 +8152,12 @@
     },
     {
       "x": 3,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 3,
       "y": 4,
       "z": -4,
       "name": "Wood_Deadwood_Planks"
@@ -7139,6 +8177,12 @@
     },
     {
       "x": 3,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 3,
       "y": 4,
       "z": -3,
       "name": "Wood_Deadwood_Planks"
@@ -7158,6 +8202,12 @@
     },
     {
       "x": 3,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 3,
       "y": 4,
       "z": -2,
       "name": "Wood_Deadwood_Planks"
@@ -7174,6 +8224,12 @@
       "z": -2,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
     },
     {
       "x": 3,
@@ -7204,6 +8260,12 @@
     },
     {
       "x": 3,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 3,
       "y": 4,
       "z": 0,
       "name": "Wood_Deadwood_Planks"
@@ -7220,6 +8282,12 @@
       "z": 0,
       "name": "Wood_Goldenwood_Roof_Flat",
       "rotation": 3
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
     },
     {
       "x": 3,
@@ -7248,6 +8316,12 @@
     },
     {
       "x": 3,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 3,
       "y": 4,
       "z": 2,
       "name": "Wood_Deadwood_Planks"
@@ -7266,6 +8340,12 @@
     },
     {
       "x": 3,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 3,
       "y": 4,
       "z": 3,
       "name": "Wood_Deadwood_Planks"
@@ -7284,6 +8364,12 @@
     },
     {
       "x": 3,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 3,
       "y": 4,
       "z": 4,
       "name": "Wood_Deadwood_Planks"
@@ -7302,6 +8388,12 @@
     },
     {
       "x": 3,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 3,
       "y": 4,
       "z": 5,
       "name": "Wood_Deadwood_Planks"
@@ -7311,6 +8403,12 @@
       "y": 18,
       "z": 5,
       "name": "Wood_Goldenwood_Roof_Hollow"
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 6,
+      "name": "Soil_Grass"
     },
     {
       "x": 3,
@@ -7330,6 +8428,12 @@
       "z": 6,
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 7,
+      "name": "Soil_Grass"
     },
     {
       "x": 3,
@@ -7372,6 +8476,12 @@
       "y": 16,
       "z": 7,
       "name": "Wood_Ash_Trunk_Half"
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 8,
+      "name": "Soil_Grass"
     },
     {
       "x": 3,
@@ -7435,6 +8545,12 @@
       "y": 14,
       "z": 8,
       "name": "Wood_Drywood_Planks"
+    },
+    {
+      "x": 3,
+      "y": -1,
+      "z": 9,
+      "name": "Soil_Grass"
     },
     {
       "x": 3,
@@ -7595,6 +8711,12 @@
     },
     {
       "x": 4,
+      "y": -1,
+      "z": -8,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 4,
       "y": 0,
       "z": -8,
       "name": "Wood_Ash_Trunk",
@@ -7698,6 +8820,12 @@
     },
     {
       "x": 4,
+      "y": -1,
+      "z": -7,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 4,
       "y": 0,
       "z": -7,
       "name": "Wood_Deadwood_Planks"
@@ -7740,6 +8868,12 @@
     },
     {
       "x": 4,
+      "y": -1,
+      "z": -6,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 4,
       "y": 4,
       "z": -6,
       "name": "Wood_Deadwood_Planks"
@@ -7761,6 +8895,12 @@
     },
     {
       "x": 4,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 4,
       "y": 4,
       "z": -5,
       "name": "Wood_Deadwood_Planks"
@@ -7774,6 +8914,12 @@
     },
     {
       "x": 4,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 4,
       "y": 4,
       "z": -4,
       "name": "Wood_Deadwood_Planks"
@@ -7793,6 +8939,12 @@
     },
     {
       "x": 4,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 4,
       "y": 4,
       "z": -3,
       "name": "Wood_Deadwood_Planks"
@@ -7812,6 +8964,12 @@
     },
     {
       "x": 4,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 4,
       "y": 4,
       "z": -2,
       "name": "Wood_Deadwood_Planks"
@@ -7828,6 +8986,12 @@
       "z": -2,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
     },
     {
       "x": 4,
@@ -7855,6 +9019,12 @@
       "name": "*Wood_Goldenwood_Roof_Steep_State_Definitions_Corner_Right",
       "filler": 1024,
       "rotation": 2
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
     },
     {
       "x": 4,
@@ -7885,6 +9055,12 @@
     },
     {
       "x": 4,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 4,
       "y": 4,
       "z": 1,
       "name": "Wood_Deadwood_Planks"
@@ -7912,6 +9088,12 @@
     },
     {
       "x": 4,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 4,
       "y": 4,
       "z": 2,
       "name": "Wood_Deadwood_Planks"
@@ -7930,6 +9112,12 @@
     },
     {
       "x": 4,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 4,
       "y": 4,
       "z": 3,
       "name": "Wood_Deadwood_Planks"
@@ -7948,6 +9136,12 @@
     },
     {
       "x": 4,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 4,
       "y": 4,
       "z": 4,
       "name": "Wood_Deadwood_Planks"
@@ -7963,6 +9157,12 @@
       "y": 19,
       "z": 4,
       "name": "Wood_Goldenwood_Roof"
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
     },
     {
       "x": 4,
@@ -7975,6 +9175,12 @@
       "y": 18,
       "z": 5,
       "name": "Wood_Goldenwood_Roof_Hollow"
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 6,
+      "name": "Soil_Grass"
     },
     {
       "x": 4,
@@ -7994,6 +9200,12 @@
       "z": 6,
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 7,
+      "name": "Soil_Grass"
     },
     {
       "x": 4,
@@ -8054,6 +9266,12 @@
       "y": 16,
       "z": 7,
       "name": "Wood_Ash_Trunk_Half"
+    },
+    {
+      "x": 4,
+      "y": -1,
+      "z": 8,
+      "name": "Soil_Grass"
     },
     {
       "x": 4,
@@ -8314,6 +9532,12 @@
     },
     {
       "x": 5,
+      "y": -1,
+      "z": -7,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 5,
       "y": 5,
       "z": -7,
       "name": "Wood_Hardwood_Planks"
@@ -8323,6 +9547,12 @@
       "y": 13,
       "z": -7,
       "name": "Wood_Hardwood_Planks"
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": -6,
+      "name": "Soil_Grass"
     },
     {
       "x": 5,
@@ -8353,6 +9583,12 @@
     },
     {
       "x": 5,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 5,
       "y": 4,
       "z": -5,
       "name": "Wood_Deadwood_Planks"
@@ -8363,6 +9599,12 @@
       "z": -5,
       "name": "Wood_Goldenwood_Roof_Hollow",
       "rotation": 2
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
     },
     {
       "x": 5,
@@ -8382,6 +9624,12 @@
       "z": -4,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
     },
     {
       "x": 5,
@@ -8401,6 +9649,12 @@
       "z": -3,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
     },
     {
       "x": 5,
@@ -8423,6 +9677,12 @@
     },
     {
       "x": 5,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 5,
       "y": 4,
       "z": -1,
       "name": "Wood_Deadwood_Planks"
@@ -8439,6 +9699,12 @@
       "z": -1,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 1
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
     },
     {
       "x": 5,
@@ -8461,6 +9727,12 @@
     },
     {
       "x": 5,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 5,
       "y": 4,
       "z": 1,
       "name": "Wood_Deadwood_Planks"
@@ -8477,6 +9749,12 @@
       "z": 1,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 1
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
     },
     {
       "x": 5,
@@ -8498,6 +9776,12 @@
     },
     {
       "x": 5,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 5,
       "y": 4,
       "z": 3,
       "name": "Wood_Deadwood_Planks"
@@ -8516,6 +9800,12 @@
     },
     {
       "x": 5,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 5,
       "y": 4,
       "z": 4,
       "name": "Wood_Deadwood_Planks"
@@ -8534,6 +9824,12 @@
     },
     {
       "x": 5,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 5,
       "y": 4,
       "z": 5,
       "name": "Wood_Deadwood_Planks"
@@ -8543,6 +9839,12 @@
       "y": 18,
       "z": 5,
       "name": "Wood_Goldenwood_Roof_Hollow"
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 6,
+      "name": "Soil_Grass"
     },
     {
       "x": 5,
@@ -8574,6 +9876,12 @@
       "z": 6,
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024
+    },
+    {
+      "x": 5,
+      "y": -1,
+      "z": 7,
+      "name": "Soil_Grass"
     },
     {
       "x": 5,
@@ -8815,6 +10123,12 @@
     },
     {
       "x": 6,
+      "y": -1,
+      "z": -6,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 6,
       "y": 5,
       "z": -6,
       "name": "Wood_Hardwood_Planks"
@@ -8842,6 +10156,12 @@
     },
     {
       "x": 6,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 6,
       "y": 4,
       "z": -5,
       "name": "Wood_Deadwood_Planks"
@@ -8861,6 +10181,12 @@
     },
     {
       "x": 6,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 6,
       "y": 4,
       "z": -4,
       "name": "Wood_Deadwood_Planks"
@@ -8877,6 +10203,12 @@
       "z": -4,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 2
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
     },
     {
       "x": 6,
@@ -8899,6 +10231,12 @@
     },
     {
       "x": 6,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 6,
       "y": 4,
       "z": -2,
       "name": "Wood_Deadwood_Planks"
@@ -8915,6 +10253,12 @@
       "z": -2,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 1
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
     },
     {
       "x": 6,
@@ -8937,6 +10281,12 @@
     },
     {
       "x": 6,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 6,
       "y": 4,
       "z": 0,
       "name": "Wood_Deadwood_Planks"
@@ -8953,6 +10303,12 @@
       "z": 0,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 1
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
     },
     {
       "x": 6,
@@ -8975,6 +10331,12 @@
     },
     {
       "x": 6,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 6,
       "y": 4,
       "z": 2,
       "name": "Wood_Deadwood_Planks"
@@ -8991,6 +10353,12 @@
       "z": 2,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 1
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
     },
     {
       "x": 6,
@@ -9012,6 +10380,12 @@
     },
     {
       "x": 6,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 6,
       "y": 4,
       "z": 4,
       "name": "Wood_Deadwood_Planks"
@@ -9027,6 +10401,12 @@
       "y": 19,
       "z": 4,
       "name": "Wood_Goldenwood_Roof"
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
     },
     {
       "x": 6,
@@ -9051,6 +10431,12 @@
       "y": 18,
       "z": 5,
       "name": "Wood_Goldenwood_Roof_Hollow"
+    },
+    {
+      "x": 6,
+      "y": -1,
+      "z": 6,
+      "name": "Soil_Grass"
     },
     {
       "x": 6,
@@ -9318,6 +10704,12 @@
     },
     {
       "x": 7,
+      "y": -1,
+      "z": -5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 7,
       "y": 5,
       "z": -5,
       "name": "Wood_Hardwood_Planks"
@@ -9334,6 +10726,12 @@
       "z": -5,
       "name": "Wood_Goldenwood_Roof_Hollow",
       "rotation": 2
+    },
+    {
+      "x": 7,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
     },
     {
       "x": 7,
@@ -9420,6 +10818,12 @@
     },
     {
       "x": 7,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 7,
       "y": 4,
       "z": -3,
       "name": "Wood_Deadwood_Planks"
@@ -9454,6 +10858,12 @@
       "z": -3,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 1
+    },
+    {
+      "x": 7,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
     },
     {
       "x": 7,
@@ -9512,6 +10922,12 @@
     },
     {
       "x": 7,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 7,
       "y": 4,
       "z": -1,
       "name": "Wood_Deadwood_Planks"
@@ -9549,6 +10965,12 @@
     },
     {
       "x": 7,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 7,
       "y": 4,
       "z": 0,
       "name": "Wood_Deadwood_Planks"
@@ -9586,6 +11008,12 @@
     },
     {
       "x": 7,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 7,
       "y": 4,
       "z": 1,
       "name": "Wood_Deadwood_Planks"
@@ -9620,6 +11048,12 @@
       "z": 1,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 1
+    },
+    {
+      "x": 7,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
     },
     {
       "x": 7,
@@ -9684,6 +11118,12 @@
     },
     {
       "x": 7,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 7,
       "y": 4,
       "z": 3,
       "name": "Wood_Deadwood_Planks"
@@ -9718,6 +11158,12 @@
       "z": 3,
       "name": "Wood_Goldenwood_Roof",
       "rotation": 1
+    },
+    {
+      "x": 7,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
     },
     {
       "x": 7,
@@ -9804,6 +11250,12 @@
     },
     {
       "x": 7,
+      "y": -1,
+      "z": 5,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 7,
       "y": 5,
       "z": 5,
       "name": "Wood_Hardwood_Planks"
@@ -10052,6 +11504,12 @@
     },
     {
       "x": 8,
+      "y": -1,
+      "z": -4,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 8,
       "y": 0,
       "z": -4,
       "name": "Wood_Ash_Trunk",
@@ -10162,6 +11620,12 @@
     },
     {
       "x": 8,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 8,
       "y": 0,
       "z": -3,
       "name": "Wood_Deadwood_Planks"
@@ -10239,6 +11703,12 @@
     },
     {
       "x": 8,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 8,
       "y": 5,
       "z": -2,
       "name": "Wood_Hardwood_Planks"
@@ -10283,6 +11753,12 @@
       "z": -2,
       "name": "Wood_Goldenwood_Roof_Hollow",
       "rotation": 1
+    },
+    {
+      "x": 8,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
     },
     {
       "x": 8,
@@ -10362,6 +11838,12 @@
     },
     {
       "x": 8,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 8,
       "y": 5,
       "z": 0,
       "name": "Wood_Hardwood_Planks"
@@ -10432,6 +11914,12 @@
       "z": 0,
       "name": "Wood_Goldenwood_Roof_Hollow",
       "rotation": 1
+    },
+    {
+      "x": 8,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
     },
     {
       "x": 8,
@@ -10511,6 +11999,12 @@
     },
     {
       "x": 8,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 8,
       "y": 5,
       "z": 2,
       "name": "Wood_Hardwood_Planks"
@@ -10555,6 +12049,12 @@
       "z": 2,
       "name": "Wood_Goldenwood_Roof_Hollow",
       "rotation": 1
+    },
+    {
+      "x": 8,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
     },
     {
       "x": 8,
@@ -10632,6 +12132,12 @@
       "z": 3,
       "name": "Wood_Goldenwood_Roof_Hollow",
       "rotation": 1
+    },
+    {
+      "x": 8,
+      "y": -1,
+      "z": 4,
+      "name": "Soil_Grass"
     },
     {
       "x": 8,
@@ -10959,6 +12465,12 @@
     },
     {
       "x": 9,
+      "y": -1,
+      "z": -3,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 9,
       "y": 0,
       "z": -3,
       "name": "Wood_Ash_Trunk",
@@ -11036,6 +12548,12 @@
     },
     {
       "x": 9,
+      "y": -1,
+      "z": -2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 9,
       "y": 5,
       "z": -2,
       "name": "Wood_Ash_Trunk_Half",
@@ -11078,6 +12596,12 @@
     },
     {
       "x": 9,
+      "y": -1,
+      "z": -1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 9,
       "y": 5,
       "z": -1,
       "name": "Wood_Ash_Trunk_Half",
@@ -11120,6 +12644,12 @@
     },
     {
       "x": 9,
+      "y": -1,
+      "z": 0,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 9,
       "y": 5,
       "z": 0,
       "name": "Wood_Ash_Trunk_Half",
@@ -11162,6 +12692,12 @@
     },
     {
       "x": 9,
+      "y": -1,
+      "z": 1,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 9,
       "y": 5,
       "z": 1,
       "name": "Wood_Ash_Trunk_Half",
@@ -11204,6 +12740,12 @@
     },
     {
       "x": 9,
+      "y": -1,
+      "z": 2,
+      "name": "Soil_Grass"
+    },
+    {
+      "x": 9,
       "y": 5,
       "z": 2,
       "name": "Wood_Ash_Trunk_Half",
@@ -11243,6 +12785,12 @@
       "name": "Wood_Goldenwood_Roof_Steep",
       "filler": 1024,
       "rotation": 1
+    },
+    {
+      "x": 9,
+      "y": -1,
+      "z": 3,
+      "name": "Soil_Grass"
     },
     {
       "x": 9,
