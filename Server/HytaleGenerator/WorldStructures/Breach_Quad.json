@@ -30,6 +30,11 @@
       "Biome": "Breach_Spawn",
       "Min": 4,
       "Max": 6
+    },
+    {
+      "Biome": "Gingerbread_Castle",
+      "Min": 90,
+      "Max": 110
     }
   ],
   "DefaultBiome": "Void",
