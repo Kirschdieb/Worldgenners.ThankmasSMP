@@ -1,0 +1,98 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Intelligent",
+  "Parameters": {
+    "WanderRadius": {
+      "Value": 3,
+      "Description": "General wander radius for idle wander and wander on the break."
+    },
+    "FollowPatrolPath": {
+      "Value": false,
+      "Description": "Whether this NPC will follow patrol paths at all."
+    },
+    "Patrol": {
+      "Value": false,
+      "Description": "Whether or not this NPC will patrol during its waking hours, either alone or as part of a group."
+    },
+    "FlockArray": {
+      "Value": [
+        "Gingerbread_Fighter",
+        "Gingerbread_Archer",
+        "Gingerbread_Knight"
+      ],
+      "Description": "Array containing NPCs for this flock type."
+    },
+    "ApplySeparation": {
+      "Value": true,
+      "Description": "When set to false, NPCs wont try to avoid each other or player, it can lead to them stacking together, but can help to avoid jerky-like movemenet in enclosed space."
+    },
+    "NameTranslationKey": {
+      "Value": "Gingerbread Grunt",
+      "Description": "Translation key for NPC name display"
+    }
+  },
+  "Modify": {
+    "DisableDamageGroups": [
+      "Gingerbread"
+    ],
+    "DeathParticles": "Impact_Ice",
+    "MaxHealth": 74,
+    "HearingRange": 8,
+    "ViewSector": 270,
+    "WakingPeriod": [
+      0,
+      24
+    ],
+    "DropList": "Gingerbread_Enemy",
+    "Appearance": "Gingerbread_Man",
+    "Weapons": [
+      "SweetChristmas_Sword"
+    ],
+    "FlockArray": {
+      "Compute": "FlockArray"
+    },
+    "FollowPatrolPath": {
+      "Compute": "FollowPatrolPath"
+    },
+    "Patrol": {
+      "Compute": "Patrol"
+    },
+    "WanderRadius": {
+      "Compute": "WanderRadius"
+    },
+    "Attack": "Root_NPC_Skeleton_Frost_Fighter_Attack",
+    "AttackDistance": 2.5,
+    "AttackPauseRange": [
+      1,
+      2
+    ],
+    "CombatAttackPreDelay": [
+      0,
+      0.05
+    ],
+    "CombatRelativeTurnSpeed": 2,
+    "CombatBehaviorDistance": 4,
+    "CombatBackOffAfterAttack": true,
+    "CombatStrafeWeight": 30,
+    "CombatDirectWeight": 20,
+    "CombatAlwaysMovingWeight": 1000,
+    "LeashDistance": 40,
+    "HardLeashDistance": 60,
+    "LeashMinPlayerDistance": 15,
+    "LeashTimer": [
+      10,
+      15
+    ],
+    "DesiredAttackDistanceRange": [
+      2,
+      2.5
+    ],
+    "CombatMessageTargetGroups": [
+      "Gingerbread"
+    ],
+    "ApplySeparation": {
+      "Compute": "ApplySeparation"
+    },
+    "IsMemory": false
+  }
+}
