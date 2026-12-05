@@ -7,6 +7,12 @@
   "blocks": [
     {
       "x": -13,
+      "y": 2,
+      "z": 1,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": -13,
       "y": 3,
       "z": 1,
       "name": "Wood_Redwood_Trunk_Full_Locked",
@@ -85,6 +91,12 @@
       "y": 1,
       "z": 1,
       "name": "Soil_Gravel"
+    },
+    {
+      "x": -12,
+      "y": 3,
+      "z": 1,
+      "name": "Wood_Redwood_Roots"
     },
     {
       "x": -12,
@@ -361,7 +373,7 @@
       "x": -11,
       "y": 9,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -404,7 +416,7 @@
       "x": -11,
       "y": 8,
       "z": 2,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -1857,7 +1869,7 @@
       "x": -9,
       "y": 11,
       "z": 0,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -1978,7 +1990,7 @@
       "x": -9,
       "y": 11,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -3503,7 +3515,7 @@
       "x": -8,
       "y": 12,
       "z": 0,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -3622,7 +3634,7 @@
       "x": -8,
       "y": 11,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -3732,7 +3744,7 @@
       "x": -8,
       "y": 10,
       "z": 2,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -4335,6 +4347,12 @@
       "y": 3,
       "z": 10,
       "name": "Soil_Gravel"
+    },
+    {
+      "x": -7,
+      "y": 3,
+      "z": -8,
+      "name": "Wood_Redwood_Roots"
     },
     {
       "x": -7,
@@ -5662,7 +5680,7 @@
       "x": -7,
       "y": 11,
       "z": 2,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -10715,7 +10733,7 @@
       "x": -4,
       "y": 9,
       "z": -6,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -10876,7 +10894,7 @@
       "x": -4,
       "y": 10,
       "z": -5,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -11002,7 +11020,7 @@
       "x": -4,
       "y": 12,
       "z": -4,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -14301,7 +14319,7 @@
       "x": -3,
       "y": 10,
       "z": -5,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -23606,7 +23624,7 @@
       "x": -2,
       "y": 10,
       "z": 6,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -23787,7 +23805,7 @@
       "x": -2,
       "y": 9,
       "z": 7,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -29028,7 +29046,7 @@
       "x": -1,
       "y": 9,
       "z": 6,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -29243,7 +29261,7 @@
       "x": -1,
       "y": 9,
       "z": 7,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -29497,7 +29515,7 @@
       "x": -1,
       "y": 8,
       "z": 8,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -46121,7 +46139,7 @@
       "x": 4,
       "y": 9,
       "z": -4,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -46200,7 +46218,7 @@
       "x": 4,
       "y": 10,
       "z": -3,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -47130,7 +47148,7 @@
       "x": 4,
       "y": 10,
       "z": 4,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -47486,6 +47504,12 @@
     },
     {
       "x": 5,
+      "y": 2,
+      "z": -7,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": 5,
       "y": 3,
       "z": -7,
       "name": "Wood_Redwood_Trunk_Full_Locked",
@@ -47637,7 +47661,7 @@
       "x": 5,
       "y": 8,
       "z": -4,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -47737,7 +47761,7 @@
       "x": 5,
       "y": 9,
       "z": -3,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -48248,7 +48272,7 @@
       "x": 5,
       "y": 10,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -49744,7 +49768,7 @@
       "x": 6,
       "y": 9,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -51487,7 +51511,7 @@
       "x": 7,
       "y": 9,
       "z": 2,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -53110,7 +53134,7 @@
       "x": 8,
       "y": 8,
       "z": 4,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -53708,7 +53732,7 @@
       "x": 9,
       "y": 7,
       "z": 2,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -53819,7 +53843,7 @@
       "x": 9,
       "y": 8,
       "z": 3,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -53914,7 +53938,7 @@
       "x": 9,
       "y": 7,
       "z": 4,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -54329,7 +54353,7 @@
       "x": 10,
       "y": 6,
       "z": 2,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -54453,7 +54477,7 @@
       "x": 10,
       "y": 6,
       "z": 4,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {

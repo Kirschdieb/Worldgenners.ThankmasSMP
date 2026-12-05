@@ -772,6 +772,47 @@
     },
     {
       "x": -1,
+      "y": -3,
+      "z": 0,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 0,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 0,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
       "y": 3,
       "z": 0,
       "name": "Wood_Redwood_Trunk",
@@ -853,6 +894,47 @@
       "z": 0,
       "name": "Plant_Leaves_Redwood",
       "rotation": 2
+    },
+    {
+      "x": -1,
+      "y": -5,
+      "z": 1,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": -1,
+      "y": -4,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": -3,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": -1,
@@ -1318,6 +1400,20 @@
     },
     {
       "x": 0,
+      "y": 0,
+      "z": 0,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 0,
       "y": 2,
       "z": 0,
       "name": "Wood_Redwood_Trunk",
@@ -1566,6 +1662,20 @@
       "z": 0,
       "name": "Plant_Leaves_Redwood",
       "rotation": 2
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": 0,
@@ -2185,6 +2295,33 @@
     },
     {
       "x": 1,
+      "y": -2,
+      "z": -1,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": -1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": -1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 1,
       "y": 2,
       "z": -1,
       "name": "Wood_Redwood_Trunk",
@@ -2800,6 +2937,13 @@
     },
     {
       "x": 2,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 2,
       "y": 2,
       "z": 0,
       "name": "Wood_Redwood_Trunk",
@@ -2879,6 +3023,19 @@
       "z": 0,
       "name": "Plant_Leaves_Redwood",
       "rotation": 2
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 1,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": 2,
@@ -2963,6 +3120,40 @@
       "z": 1,
       "name": "Plant_Leaves_Redwood",
       "rotation": 2
+    },
+    {
+      "x": 2,
+      "y": -4,
+      "z": 2,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": 2,
+      "y": -3,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": 2,

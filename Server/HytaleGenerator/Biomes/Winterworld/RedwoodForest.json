@@ -245,7 +245,7 @@
 																								"Skip":	false,
 																								"Material":	{
 																									"$NodeId":	"Material-05dde642-b92b-4e59-9c07-f3f7f2910ea7",
-																									"Solid":	"Plant_Moss_Block_Green",
+																									"Solid":	"Plant_Moss_Block_Green_Dark",
 																									"SolidBottomUp":	false
 																								}
 																							}
@@ -321,7 +321,7 @@
 																								"Skip":	false,
 																								"Material":	{
 																									"$NodeId":	"Material-1081e843-8525-4b33-8df5-2f9d73ebeed7",
-																									"Solid":	"Plant_Moss_Block_Green",
+																									"Solid":	"Plant_Moss_Block_Green_Dark",
 																									"SolidBottomUp":	false
 																								}
 																							}
@@ -383,7 +383,7 @@
 																													"$NodeId":	"Block.Manual.Prop-65766ce6-e724-4066-925a-5cd5d5b5eb13",
 																													"Material":	{
 																														"$NodeId":	"Material-4184f7de-2027-4168-b4eb-7942a6f3d4f0",
-																														"Solid":	"Plant_Moss_Rug_Green",
+																														"Solid":	"Plant_Moss_Rug_Green_Dark",
 																														"SolidBottomUp":	false
 																													}
 																												}]
@@ -470,7 +470,7 @@
 																													"$NodeId":	"Block.Manual.Prop-76583e52-672c-4ded-b273-94890bbdf29f",
 																													"Material":	{
 																														"$NodeId":	"Material-dc768019-c9a7-4a65-8abe-4c3c6726bca8",
-																														"Solid":	"Plant_Moss_Wall_Green",
+																														"Solid":	"Plant_Moss_Wall_Green_Dark",
 																														"SolidBottomUp":	false
 																													}
 																												}]
@@ -5703,14 +5703,14 @@
 			},
 			"Constant.MaterialProvider-38a9e23d-d432-4f0d-b9d8-22d8eda97eef":	{
 				"$Position":	{
-					"$x":	2955,
+					"$x":	2932,
 					"$y":	-19685
 				}
 			},
 			"Material-e0b4cd06-41e3-4947-8267-d5b5b0c10f20":	{
 				"$Position":	{
-					"$x":	3691,
-					"$y":	-19702
+					"$x":	3655,
+					"$y":	-19685
 				}
 			},
 			"Entry.Weighted.MaterialProvider-54fac70b-c11a-48d0-ae53-2d21a99779e0":	{
@@ -10639,6 +10639,48 @@
 					"$y":	29324
 				}
 			},
+			"Floor.Pattern-5f1dcaac-16c1-4d8e-8625-d18139db93db":	{
+				"$Position":	{
+					"$x":	-2174,
+					"$y":	29577
+				}
+			},
+			"BlockType.Pattern-0fa7a1bb-19d4-4fcf-bc29-a2b022168027":	{
+				"$Position":	{
+					"$x":	-1509,
+					"$y":	29595
+				}
+			},
+			"BlockSet.Pattern-33bec033-bbca-432e-b412-8ae955b2a212":	{
+				"$Position":	{
+					"$x":	-1503,
+					"$y":	29767
+				}
+			},
+			"BlockSet.BlockMask-4dee7b0f-c5c4-4666-8a2d-25d8cdd1defe":	{
+				"$Position":	{
+					"$x":	-857,
+					"$y":	29784
+				}
+			},
+			"Material-6db850ad-5a92-4992-9d52-6fbf56bb90d7":	{
+				"$Position":	{
+					"$x":	-345,
+					"$y":	29670
+				}
+			},
+			"Material-01390403-7373-44f4-bdb1-2be63ab8bbf0":	{
+				"$Position":	{
+					"$x":	-345,
+					"$y":	29830
+				}
+			},
+			"Material-cce9bcab-3467-4c94-a3e1-15354e57f72c":	{
+				"$Position":	{
+					"$x":	-345,
+					"$y":	29962
+				}
+			},
 			"Linear.Scanner-a2216b4a-26ea-4c60-ab81-636fb368610d":	{
 				"$Position":	{
 					"$x":	-2268,
@@ -12101,48 +12143,6 @@
 				"$Position":	{
 					"$x":	15935,
 					"$y":	23731
-				}
-			},
-			"Floor.Pattern-5f1dcaac-16c1-4d8e-8625-d18139db93db":	{
-				"$Position":	{
-					"$x":	-2174,
-					"$y":	29577
-				}
-			},
-			"BlockType.Pattern-0fa7a1bb-19d4-4fcf-bc29-a2b022168027":	{
-				"$Position":	{
-					"$x":	-1509,
-					"$y":	29595
-				}
-			},
-			"BlockSet.Pattern-33bec033-bbca-432e-b412-8ae955b2a212":	{
-				"$Position":	{
-					"$x":	-1503,
-					"$y":	29767
-				}
-			},
-			"BlockSet.BlockMask-4dee7b0f-c5c4-4666-8a2d-25d8cdd1defe":	{
-				"$Position":	{
-					"$x":	-857,
-					"$y":	29784
-				}
-			},
-			"Material-6db850ad-5a92-4992-9d52-6fbf56bb90d7":	{
-				"$Position":	{
-					"$x":	-345,
-					"$y":	29670
-				}
-			},
-			"Material-01390403-7373-44f4-bdb1-2be63ab8bbf0":	{
-				"$Position":	{
-					"$x":	-345,
-					"$y":	29830
-				}
-			},
-			"Material-cce9bcab-3467-4c94-a3e1-15354e57f72c":	{
-				"$Position":	{
-					"$x":	-345,
-					"$y":	29962
 				}
 			}
 		},
