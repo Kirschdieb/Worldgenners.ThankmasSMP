@@ -2157,6 +2157,11 @@
 										}]
 								}]
 						}]
+				}, {
+					"$NodeId":	"Imported.Density-6df7a1aa-8f53-4eb3-bebf-fd3039835f1f",
+					"Type":	"Imported",
+					"Skip":	false,
+					"Name":	"Islands_Graph_Export_Biome"
 				}]
 		}
 	},
@@ -12266,6 +12271,84 @@
 					"$x":	-6113,
 					"$y":	14932
 				}
+			},
+			"FieldFunction.MaterialProvider-9c179c49-0185-4e76-ae08-6f741ba8d83e":	{
+				"$Position":	{
+					"$x":	3144,
+					"$y":	9192
+				}
+			},
+			"Imported.Density-4f460625-cbb4-4d1f-9d1b-8841ba37d226":	{
+				"$Position":	{
+					"$x":	3825,
+					"$y":	9059
+				}
+			},
+			"Delimiter.FieldFunction.MaterialProvider-be26edb5-b474-49f4-9c47-c2faaa970db2":	{
+				"$Position":	{
+					"$x":	3825,
+					"$y":	9226
+				}
+			},
+			"Queue.MaterialProvider-eb603541-5ec5-4127-8ca3-59589d5719af":	{
+				"$Position":	{
+					"$x":	4291,
+					"$y":	9226
+				}
+			},
+			"Graph.MaterialProvider-8001c666-77bb-4d6a-bdab-2f94098fc871":	{
+				"$Position":	{
+					"$x":	4993,
+					"$y":	8624
+				}
+			},
+			"GraphGenerator-1bb333ab-db77-4813-8e67-dce852c2831b":	{
+				"$Position":	{
+					"$x":	5793,
+					"$y":	8624
+				}
+			},
+			"Graph.MaterialProvider-ef9ab540-31dd-477c-8982-d185503ea894":	{
+				"$Position":	{
+					"$x":	4993,
+					"$y":	9008
+				}
+			},
+			"GraphGenerator-b83d9934-c67b-4616-b95b-ac2c085f549e":	{
+				"$Position":	{
+					"$x":	5793,
+					"$y":	9008
+				}
+			},
+			"Graph.MaterialProvider-dfc49bfb-5b58-43a1-a9bc-9be5b1251f5b":	{
+				"$Position":	{
+					"$x":	4993,
+					"$y":	9392
+				}
+			},
+			"GraphGenerator-54288a68-80d6-4a30-a183-cb0aabcb2f10":	{
+				"$Position":	{
+					"$x":	5793,
+					"$y":	9392
+				}
+			},
+			"Graph.MaterialProvider-e624efb8-a0e1-4d43-84a3-302d7a2020a7":	{
+				"$Position":	{
+					"$x":	4993,
+					"$y":	9742
+				}
+			},
+			"GraphGenerator-4c9de8a1-8ee0-4809-9c23-dee8528450a3":	{
+				"$Position":	{
+					"$x":	5793,
+					"$y":	9742
+				}
+			},
+			"Imported.Density-6df7a1aa-8f53-4eb3-bebf-fd3039835f1f":	{
+				"$Position":	{
+					"$x":	-3178,
+					"$y":	-4060
+				}
 			}
 		},
 		"$FloatingNodes":	[{
@@ -12534,6 +12617,87 @@
 				"$NodeId":	"Material-7f1babe8-f02d-4839-9f3b-0c272eb0fc27",
 				"Solid":	"Soil_Mud_Dry",
 				"SolidBottomUp":	false
+			}, {
+				"$NodeId":	"FieldFunction.MaterialProvider-9c179c49-0185-4e76-ae08-6f741ba8d83e",
+				"Type":	"FieldFunction",
+				"Skip":	false,
+				"FieldFunction":	{
+					"$NodeId":	"Imported.Density-4f460625-cbb4-4d1f-9d1b-8841ba37d226",
+					"Type":	"Imported",
+					"Skip":	false,
+					"Name":	"IslandsGraph"
+				},
+				"Delimiters":	[{
+						"$NodeId":	"Delimiter.FieldFunction.MaterialProvider-be26edb5-b474-49f4-9c47-c2faaa970db2",
+						"From":	0.0,
+						"To":	10.0,
+						"Material":	{
+							"$NodeId":	"Queue.MaterialProvider-eb603541-5ec5-4127-8ca3-59589d5719af",
+							"Type":	"Queue",
+							"Skip":	false,
+							"Queue":	[{
+									"$NodeId":	"Graph.MaterialProvider-8001c666-77bb-4d6a-bdab-2f94098fc871",
+									"Type":	"Graph",
+									"Skip":	false,
+									"ContentLayer":	"Trial1156",
+									"QueryBufferCapacity":	3,
+									"GraphGenerator":	{
+										"$NodeId":	"GraphGenerator-1bb333ab-db77-4813-8e67-dce852c2831b",
+										"ImportName":	"IslandsGraph1",
+										"CacheCapacity":	50,
+										"PrintStats":	false,
+										"StatsPrintInterval":	50,
+										"StatsLabel":	"UNNAMED",
+										"Passes":	[]
+									}
+								}, {
+									"$NodeId":	"Graph.MaterialProvider-ef9ab540-31dd-477c-8982-d185503ea894",
+									"Type":	"Graph",
+									"Skip":	false,
+									"ContentLayer":	"Trial1155",
+									"QueryBufferCapacity":	3,
+									"GraphGenerator":	{
+										"$NodeId":	"GraphGenerator-b83d9934-c67b-4616-b95b-ac2c085f549e",
+										"ImportName":	"IslandsGraph1",
+										"CacheCapacity":	50,
+										"PrintStats":	false,
+										"StatsPrintInterval":	50,
+										"StatsLabel":	"UNNAMED",
+										"Passes":	[]
+									}
+								}, {
+									"$NodeId":	"Graph.MaterialProvider-dfc49bfb-5b58-43a1-a9bc-9be5b1251f5b",
+									"Type":	"Graph",
+									"Skip":	false,
+									"ContentLayer":	"TestMaterial1",
+									"QueryBufferCapacity":	3,
+									"GraphGenerator":	{
+										"$NodeId":	"GraphGenerator-54288a68-80d6-4a30-a183-cb0aabcb2f10",
+										"ImportName":	"IslandsGraph1",
+										"CacheCapacity":	50,
+										"PrintStats":	false,
+										"StatsPrintInterval":	50,
+										"StatsLabel":	"UNNAMED",
+										"Passes":	[]
+									}
+								}, {
+									"$NodeId":	"Graph.MaterialProvider-e624efb8-a0e1-4d43-84a3-302d7a2020a7",
+									"Type":	"Graph",
+									"Skip":	false,
+									"ContentLayer":	"TestMaterial",
+									"QueryBufferCapacity":	3,
+									"GraphGenerator":	{
+										"$NodeId":	"GraphGenerator-4c9de8a1-8ee0-4809-9c23-dee8528450a3",
+										"ImportName":	"IslandsGraph1",
+										"CacheCapacity":	50,
+										"PrintStats":	false,
+										"StatsPrintInterval":	50,
+										"StatsLabel":	"UNNAMED",
+										"Passes":	[]
+									}
+								}]
+						}
+					}]
 			}],
 		"$Links":	{
 		},

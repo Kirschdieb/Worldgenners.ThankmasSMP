@@ -19,11 +19,11 @@
     {
       "Min": 0.4,
       "Biome": "Floating-Islands",
-      "Max": 0.6
+      "Max": 0.7
     },
     {
       "Biome": "Christmas-Forest",
-      "Min": 0.6,
+      "Min": 0.7,
       "Max": 1
     },
     {
