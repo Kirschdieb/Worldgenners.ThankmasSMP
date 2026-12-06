@@ -1,0 +1,605 @@
+{
+  "Model": "NPC/Gingerbread_Man/Gingerbread_Man.blockymodel",
+  "Texture": "NPC/Gingerbread_Man/Gingerbread_Man.png",
+  "EyeHeight": 0.95,
+  "CrouchOffset": -0.25,
+  "SittingOffset": -0.35,
+  "SleepingOffset": -0.6,
+  "HitBox": {
+    "Min": {
+      "X": -0.25,
+      "Y": 0,
+      "Z": -0.25
+    },
+    "Max": {
+      "X": 0.25,
+      "Y": 1.2,
+      "Z": 0.25
+    }
+  },
+  "MinScale": 1.1,
+  "MaxScale": 1.3,
+  "AnimationSets": {
+    "Idle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Idle.blockyanim",
+          "Looping": true,
+          "Speed": 0.5
+        }
+      ]
+    },
+    "Walk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Walk.blockyanim",
+          "Speed": 1.0,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "WalkBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Walk_Backward.blockyanim",
+          "Speed": 1.0,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "Run": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Run.blockyanim",
+          "Speed": 0.9,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "Crouch": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Crouch.blockyanim",
+          "BlendingDuration": 0.1,
+          "Speed": 0.5,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "CrouchWalk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Crouch_Walk.blockyanim",
+          "BlendingDuration": 0.1,
+          "Speed": 0.8,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "Jump": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Jump.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "Speed": 1,
+          "SoundEventId": "SFX_Player_Jump"
+        }
+      ]
+    },
+    "JumpWalk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Jump.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "Speed": 0.8,
+          "SoundEventId": "SFX_Player_Jump"
+        }
+      ]
+    },
+    "JumpRun": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Jump.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "Speed": 0.8,
+          "SoundEventId": "SFX_Player_Jump"
+        }
+      ]
+    },
+    "JumpSprint": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Jump_Far.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "Speed": 0.8,
+          "SoundEventId": "SFX_Player_Jump"
+        },
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Jump_Far2.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "Speed": 0.8,
+          "SoundEventId": "SFX_Player_Jump"
+        }
+      ]
+    },
+    "Fall": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Fall.blockyanim",
+          "BlendingDuration": 0.4,
+          "SoundEventId": "SFX_Player_Fall"
+        },
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Fall2.blockyanim",
+          "BlendingDuration": 0.4,
+          "SoundEventId": "SFX_Player_Fall"
+        }
+      ]
+    },
+    "FallFar": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Fall_Far.blockyanim",
+          "BlendingDuration": 0.1,
+          "SoundEventId": "SFX_Player_Fall"
+        }
+      ]
+    },
+    "FlyIdle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Fly_Idle.blockyanim",
+          "Speed": 1
+        }
+      ]
+    },
+    "Fly": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Fly.blockyanim",
+          "Speed": 1
+        }
+      ]
+    },
+    "FlyBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Fly_Backward.blockyanim",
+          "Speed": 1
+        }
+      ]
+    },
+    "FlyFast": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Fly_Fast.blockyanim",
+          "Speed": 1
+        }
+      ]
+    },
+    "SwimIdle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Swim_Idle.blockyanim"
+        }
+      ]
+    },
+    "Swim": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Swim.blockyanim",
+          "SoundEventId": "SFX_Player_Swim",
+          "Speed": 0.6
+        }
+      ]
+    },
+    "SwimBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Swim_Backward.blockyanim",
+          "SoundEventId": "SFX_Player_Swim",
+          "Speed": 1
+        }
+      ]
+    },
+    "SwimJump": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Swim_Jump.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "SoundEventId": "SFX_Player_Swim_Jump",
+          "Speed": 0.8
+        }
+      ]
+    },
+    "SwimSink": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Swim_Sink.blockyanim",
+          "SoundEventId": "SFX_Player_Swim"
+        }
+      ]
+    },
+    "FluidIdle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Idle.blockyanim",
+          "Speed": 0.3
+        }
+      ]
+    },
+    "FluidWalk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Walk.blockyanim",
+          "Speed": 0.6
+        }
+      ]
+    },
+    "FluidWalkBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Walk_Backward.blockyanim",
+          "Speed": 0.6
+        }
+      ]
+    },
+    "FluidRun": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Run.blockyanim",
+          "Speed": 0.6
+        }
+      ]
+    },
+    "ClimbIdle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Climb_Idle.blockyanim",
+          "Speed": 0.5
+        }
+      ]
+    },
+    "ClimbUp": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Climb_Up.blockyanim",
+          "SoundEventId": "SFX_Player_Climb_Up"
+        }
+      ]
+    },
+    "ClimbDown": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Climb_Down.blockyanim",
+          "SoundEventId": "SFX_Player_Climb_Down"
+        }
+      ]
+    },
+    "ClimbLeft": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Climb_Left.blockyanim",
+          "SoundEventId": "SFX_Player_Climb_Side"
+        }
+      ]
+    },
+    "ClimbRight": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Climb_Right.blockyanim",
+          "SoundEventId": "SFX_Player_Climb_Side"
+        }
+      ]
+    },
+    "Sleep": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Sleep.blockyanim"
+        }
+      ]
+    },
+    "Sit": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Sit.blockyanim",
+          "Looping": true,
+          "Speed": 0.5
+        }
+      ]
+    },
+    "RunBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Walk_Backward.blockyanim",
+          "Speed": 1.0,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "Sprint": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Sprint.blockyanim",
+          "Speed": 1.1,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "CrouchWalkBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Crouch_Walk.blockyanim",
+          "BlendingDuration": 0.1,
+          "Speed": 0.8,
+          "FootstepIntervals": [
+            25,
+            75
+          ]
+        }
+      ]
+    },
+    "JumpCrouch": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Jump.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "Speed": 1,
+          "SoundEventId": "SFX_Player_Jump"
+        }
+      ]
+    },
+    "SwimFast": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Swim.blockyanim",
+          "SoundEventId": "SFX_Player_Swim",
+          "Speed": 0.6
+        }
+      ]
+    },
+    "SwimFloat": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Swim_Idle.blockyanim"
+        }
+      ]
+    },
+    "SwimDive": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Swim.blockyanim",
+          "SoundEventId": "SFX_Player_Swim",
+          "Speed": 0.6
+        }
+      ]
+    },
+    "SwimDiveBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Swim_Backward.blockyanim",
+          "SoundEventId": "SFX_Player_Swim",
+          "Speed": 1
+        }
+      ]
+    },
+    "SwimDiveFast": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Swim.blockyanim",
+          "SoundEventId": "SFX_Player_Swim",
+          "Speed": 0.6
+        }
+      ]
+    },
+    "FlyCrouchIdle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Fly_Idle.blockyanim",
+          "Speed": 1
+        }
+      ]
+    },
+    "FlyCrouch": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Fly.blockyanim",
+          "Speed": 1
+        }
+      ]
+    },
+    "FlyCrouchBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Fly_Backward.blockyanim",
+          "Speed": 1
+        }
+      ]
+    },
+    "FluidRunBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Walk_Backward.blockyanim",
+          "Speed": 0.6
+        }
+      ]
+    },
+    "FluidSprint": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Sprint.blockyanim",
+          "Speed": 0.6
+        }
+      ]
+    },
+    "Sit2": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Sit.blockyanim",
+          "Looping": true,
+          "Speed": 0.5
+        }
+      ]
+    },
+    "SitGround": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Sit.blockyanim",
+          "Looping": true,
+          "Speed": 0.5
+        }
+      ]
+    },
+    "Sleep2": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Sleep.blockyanim"
+        }
+      ]
+    },
+    "Spawn": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Spawn.blockyanim",
+          "Looping": false,
+          "BlendingDuration": 0.1
+        }
+      ]
+    },
+    "Laydown": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Laydown.blockyanim",
+          "Looping": false,
+          "BlendingDuration": 0.1
+        }
+      ]
+    },
+    "Wake": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Wake.blockyanim",
+          "Looping": false,
+          "BlendingDuration": 0.1
+        }
+      ]
+    },
+    "MantleIdle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Mantle_Idle.blockyanim",
+          "Speed": 0.5
+        }
+      ]
+    },
+    "MantleUp": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Mantle_Up.blockyanim",
+          "BlendingDuration": 0,
+          "Looping": false,
+          "SoundEventId": "SFX_Player_Mantle"
+        },
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Mantle_Up2.blockyanim",
+          "BlendingDuration": 0,
+          "Looping": false,
+          "SoundEventId": "SFX_Player_Mantle"
+        }
+      ]
+    },
+    "MantleLeft": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Mantle_Left.blockyanim"
+        }
+      ]
+    },
+    "MantleRight": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Mantle_Right.blockyanim"
+        }
+      ]
+    },
+    "CrouchSlide": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Slide.blockyanim",
+          "BlendingDuration": 0.2,
+          "Speed": 1.0,
+          "SoundEventId": "SFX_Player_Slide"
+        }
+      ]
+    },
+    "Slide": {
+      "Animations": [
+        {
+          "Animation": "NPC/Plush_Acorn/Animations/Slide.blockyanim",
+          "Looping": true
+        }
+      ]
+    },
+    "Death": {
+      "Animations": [
+        {
+          "Animation": "NPC/Undead/Skeleton/Animations/Damage/Death2.blockyanim",
+          "Speed": 0.6,
+          "Looping": false,
+          "SoundEventId": "SFX_Dirt_Break"
+        }
+      ]
+    }
+  },
+  "DefaultAttachments": [
+    {
+      "Model": "NPC/Gingerbread_Man/Gingerbread_Eyes.blockymodel",
+      "Texture": "NPC/Gingerbread_Man/Gingerbread_Eyes.png"
+    },
+    {
+      "Model": "Items/Armors/Steel/Head.blockymodel",
+      "Texture": "Items/Armors/Steel/Head_Ancient.png"
+    }
+  ],
+  "Icon": "Icons/ModelsGenerated/Gingerbread_Man.png",
+  "IconProperties": {
+    "Scale": 1,
+    "Rotation": [
+      0,
+      6,
+      19
+    ],
+    "Translation": [
+      21,
+      -62
+    ]
+  }
+}
