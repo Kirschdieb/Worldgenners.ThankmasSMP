@@ -30650,10 +30650,10 @@
             "Capacity": 3,
             "Items": {
               "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
+                "Id": "Food_Candy_Cane",
                 "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
                 "OverrideDroppedItemAnimation": false
               }
             }
@@ -30663,18 +30663,15 @@
         "MarkedEntitySupport": {},
         "Transform": {
           "Position": {
-            "X": 0.19898718912241975,
-            "Y": 3.0,
-            "Z": 2.431777456153384
+            "X": -0.08359909057617188,
+            "Y": 12.0,
+            "Z": -7.329475402832031
           },
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": -1.6358842849731445,
+            "Yaw": -1.4490885734558105,
             "Roll": 0.0
           }
-        },
-        "EntityScale": {
-          "Scale": 1.0
         },
         "ModelRotateBoundingBox": {
           "EnableRotation": false
@@ -30700,14 +30697,14 @@
         },
         "Model": {
           "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
+            "Id": "Gingerbread_Man",
+            "Scale": 0.9779183268547058,
             "Static": false
           }
         },
         "UUID": {
           "UUID": {
-            "$binary": "WzlCda11NgGsu4RtSHMt4g==",
+            "$binary": "psY5hRihNBWDKGAONcsBbg==",
             "$type": "04"
           }
         },
@@ -30718,23 +30715,35 @@
               "Id": "Oxygen",
               "Value": 100.0
             },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
             "Mana": {
               "Id": "Mana",
               "Value": 100.0
             },
             "Health": {
               "Id": "Health",
-              "Value": 74.0,
+              "Value": 61.0,
               "Modifiers": {
                 "NPC_Max": {
                   "Id": "Static",
                   "CalculationType": "Additive",
-                  "Amount": -26.0
+                  "Amount": -39.0
                 }
               }
             },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
             "GlidingActive": {
               "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
               "Value": 0.0
             },
             "Immunity": {
@@ -30749,8 +30758,16 @@
               "Id": "SignatureCharges",
               "Value": 0.0
             },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
+            },
             "Ammo": {
               "Id": "Ammo",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
               "Value": 0.0
             },
             "Unknown": {
@@ -30778,7 +30795,7 @@
         "NPC": {
           "Version": 5,
           "UUID": {
-            "$binary": "WzlCda11NgGsu4RtSHMt4g==",
+            "$binary": "psY5hRihNBWDKGAONcsBbg==",
             "$type": "04"
           },
           "Inventory": {
@@ -30789,18 +30806,18 @@
           },
           "HvrPhs": 0.0,
           "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
+          "MdlScl": 0.9779183268547058,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
           "WorldgenId": 0,
           "PathManager": {},
           "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
+            "X": 8.916400909423828,
+            "Y": 95.9480355834961,
+            "Z": 80.67052459716797
           },
-          "LeashHdg": -2.532566785812378,
+          "LeashHdg": -1.4490885734558105,
           "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
+          "RoleName": "Gingerbread_Mage",
           "ActiveMC": "Walk"
         },
         "ArmorInventory": {
@@ -30813,7 +30830,7 @@
         "HeadRotation": {
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": -1.6358842849731445,
+            "Yaw": -1.4490885734558105,
             "Roll": 0.0
           }
         }
@@ -30845,10 +30862,10 @@
             "Capacity": 3,
             "Items": {
               "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
+                "Id": "Food_Candy_Cane",
                 "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
                 "OverrideDroppedItemAnimation": false
               }
             }
@@ -30858,18 +30875,1131 @@
         "MarkedEntitySupport": {},
         "Transform": {
           "Position": {
-            "X": -3.6041862792296797,
+            "X": -6.810662031173706,
+            "Y": 12.0,
+            "Z": 1.8656082153320312
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": -1.4490885734558105,
+            "Roll": 0.0
+          }
+        },
+        "ModelRotateBoundingBox": {
+          "EnableRotation": false
+        },
+        "StorageInventory": {
+          "Inventory": {
+            "Id": "Empty"
+          }
+        },
+        "Velocity": {
+          "Velocity": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        "PrefabCopyable": {},
+        "Interactions": {
+          "Interactions": {
+            "Use": "*UseNPC"
+          },
+          "OverrideAll": false
+        },
+        "Model": {
+          "Model": {
+            "Id": "Gingerbread_Man",
+            "Scale": 0.8023115992546082,
+            "Static": false
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "3L3WrdOHPsmV7lnNGPT8bg==",
+            "$type": "04"
+          }
+        },
+        "EntityStats": {
+          "Version": 5,
+          "Stats": {
+            "Oxygen": {
+              "Id": "Oxygen",
+              "Value": 100.0
+            },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
+            "Mana": {
+              "Id": "Mana",
+              "Value": 100.0
+            },
+            "Health": {
+              "Id": "Health",
+              "Value": 61.0,
+              "Modifiers": {
+                "NPC_Max": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": -39.0
+                }
+              }
+            },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
+            "GlidingActive": {
+              "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
+              "Value": 0.0
+            },
+            "Immunity": {
+              "Id": "Immunity",
+              "Value": 0.0
+            },
+            "Stamina": {
+              "Id": "Stamina",
+              "Value": 10.0
+            },
+            "SignatureCharges": {
+              "Id": "SignatureCharges",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
+            },
+            "Ammo": {
+              "Id": "Ammo",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
+              "Value": 0.0
+            },
+            "Unknown": {
+              "Id": "Unknown",
+              "Value": 0.0
+            },
+            "SignatureEnergy": {
+              "Id": "SignatureEnergy",
+              "Value": 0.0
+            },
+            "DeployablePreview": {
+              "Id": "DeployablePreview",
+              "Value": 0.0
+            },
+            "StaminaRegenDelay": {
+              "Id": "StaminaRegenDelay",
+              "Value": 0.0
+            },
+            "MagicCharges": {
+              "Id": "MagicCharges",
+              "Value": 0.0
+            }
+          }
+        },
+        "NPC": {
+          "Version": 5,
+          "UUID": {
+            "$binary": "3L3WrdOHPsmV7lnNGPT8bg==",
+            "$type": "04"
+          },
+          "Inventory": {
+            "Version": 4,
+            "ActiveHotbarSlot": 0,
+            "ActiveToolsSlot": -1,
+            "ActiveUtilitySlot": -1
+          },
+          "HvrPhs": 0.0,
+          "HvrHght": 0.0,
+          "MdlScl": 0.8023115992546082,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
+          "WorldgenId": 0,
+          "PathManager": {},
+          "LeashPos": {
+            "X": 2.189337968826294,
+            "Y": 95.9480355834961,
+            "Z": 89.86560821533203
+          },
+          "LeashHdg": -1.4490885734558105,
+          "LeashPtch": 0.0,
+          "RoleName": "Gingerbread_Mage",
+          "ActiveMC": "Walk"
+        },
+        "ArmorInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 4,
+            "Items": {}
+          }
+        },
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": -1.4490885734558105,
+            "Roll": 0.0
+          }
+        }
+      }
+    },
+    {
+      "Components": {
+        "UtilityInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 2,
+            "Items": {
+              "0": {
+                "Id": "Furniture_Crude_Torch",
+                "Quantity": 1,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": -1
+        },
+        "EffectController": {},
+        "UIComponentList": {},
+        "HotbarInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 3,
+            "Items": {
+              "0": {
+                "Id": "SweetChristmas_Shortbow",
+                "Quantity": 1,
+                "Durability": 350.0,
+                "MaxDurability": 350.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": 0
+        },
+        "MarkedEntitySupport": {},
+        "Transform": {
+          "Position": {
+            "X": -9.924288717443165,
+            "Y": 12.0,
+            "Z": -0.8623961731496479
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.8616584539413452,
+            "Roll": 0.0
+          }
+        },
+        "ModelRotateBoundingBox": {
+          "EnableRotation": false
+        },
+        "StorageInventory": {
+          "Inventory": {
+            "Id": "Empty"
+          }
+        },
+        "Velocity": {
+          "Velocity": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        "PrefabCopyable": {},
+        "Interactions": {
+          "Interactions": {
+            "Use": "*UseNPC"
+          },
+          "OverrideAll": false
+        },
+        "Model": {
+          "Model": {
+            "Id": "Gingerbread_Man",
+            "Scale": 0.8519781231880188,
+            "Static": false
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "G1ra0vY6MSe8NuNVfB9XWA==",
+            "$type": "04"
+          }
+        },
+        "EntityStats": {
+          "Version": 5,
+          "Stats": {
+            "Oxygen": {
+              "Id": "Oxygen",
+              "Value": 100.0
+            },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
+            "Mana": {
+              "Id": "Mana",
+              "Value": 100.0
+            },
+            "Health": {
+              "Id": "Health",
+              "Value": 64.0,
+              "Modifiers": {
+                "NPC_Max": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": -36.0
+                }
+              }
+            },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
+            "GlidingActive": {
+              "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
+              "Value": 0.0
+            },
+            "Immunity": {
+              "Id": "Immunity",
+              "Value": 0.0
+            },
+            "Stamina": {
+              "Id": "Stamina",
+              "Value": 10.0
+            },
+            "SignatureCharges": {
+              "Id": "SignatureCharges",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 1.0
+                }
+              }
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
+            },
+            "Ammo": {
+              "Id": "Ammo",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 1.0
+                }
+              }
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
+              "Value": 0.0
+            },
+            "Unknown": {
+              "Id": "Unknown",
+              "Value": 0.0
+            },
+            "SignatureEnergy": {
+              "Id": "SignatureEnergy",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 6.0
+                }
+              }
+            },
+            "DeployablePreview": {
+              "Id": "DeployablePreview",
+              "Value": 0.0
+            },
+            "StaminaRegenDelay": {
+              "Id": "StaminaRegenDelay",
+              "Value": 0.0
+            },
+            "MagicCharges": {
+              "Id": "MagicCharges",
+              "Value": 0.0
+            }
+          }
+        },
+        "NPC": {
+          "Version": 5,
+          "UUID": {
+            "$binary": "G1ra0vY6MSe8NuNVfB9XWA==",
+            "$type": "04"
+          },
+          "Inventory": {
+            "Version": 4,
+            "ActiveHotbarSlot": 0,
+            "ActiveToolsSlot": -1,
+            "ActiveUtilitySlot": -1
+          },
+          "HvrPhs": 0.0,
+          "HvrHght": 0.0,
+          "MdlScl": 0.8519781231880188,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
+          "WorldgenId": 0,
+          "PathManager": {},
+          "LeashPos": {
+            "X": -14.746024880580581,
+            "Y": 86.43497298824553,
+            "Z": 77.89686812008387
+          },
+          "LeashHdg": -1.5351356267929077,
+          "LeashPtch": 0.0,
+          "RoleName": "Gingerbread_Archer",
+          "ActiveMC": "Walk"
+        },
+        "ArmorInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 4,
+            "Items": {}
+          }
+        },
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.8616584539413452,
+            "Roll": 0.0
+          }
+        }
+      }
+    },
+    {
+      "Components": {
+        "UtilityInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 2,
+            "Items": {
+              "0": {
+                "Id": "Furniture_Crude_Torch",
+                "Quantity": 1,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": -1
+        },
+        "EffectController": {},
+        "UIComponentList": {},
+        "HotbarInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 3,
+            "Items": {
+              "0": {
+                "Id": "SweetChristmas_Sword",
+                "Quantity": 1,
+                "Durability": 500.0,
+                "MaxDurability": 500.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": 0
+        },
+        "MarkedEntitySupport": {},
+        "Transform": {
+          "Position": {
+            "X": -0.9755929882755634,
+            "Y": 1.0,
+            "Z": -9.925257780251627
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.9183380007743835,
+            "Roll": 0.0
+          }
+        },
+        "ModelRotateBoundingBox": {
+          "EnableRotation": false
+        },
+        "StorageInventory": {
+          "Inventory": {
+            "Id": "Empty"
+          }
+        },
+        "Velocity": {
+          "Velocity": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        "PrefabCopyable": {},
+        "Interactions": {
+          "Interactions": {
+            "Use": "*UseNPC"
+          },
+          "OverrideAll": false
+        },
+        "Model": {
+          "Model": {
+            "Id": "Gingerbread_Man",
+            "Scale": 0.9759047627449036,
+            "Static": false
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "PQr+eZ/uPke2Jwk2avmh5g==",
+            "$type": "04"
+          }
+        },
+        "EntityStats": {
+          "Version": 5,
+          "Stats": {
+            "Oxygen": {
+              "Id": "Oxygen",
+              "Value": 100.0
+            },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
+            "Mana": {
+              "Id": "Mana",
+              "Value": 100.0
+            },
+            "Health": {
+              "Id": "Health",
+              "Value": 74.0,
+              "Modifiers": {
+                "NPC_Max": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": -26.0
+                }
+              }
+            },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
+            "GlidingActive": {
+              "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
+              "Value": 0.0
+            },
+            "Immunity": {
+              "Id": "Immunity",
+              "Value": 0.0
+            },
+            "Stamina": {
+              "Id": "Stamina",
+              "Value": 10.0
+            },
+            "SignatureCharges": {
+              "Id": "SignatureCharges",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
+            },
+            "Ammo": {
+              "Id": "Ammo",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
+              "Value": 0.0
+            },
+            "Unknown": {
+              "Id": "Unknown",
+              "Value": 0.0
+            },
+            "SignatureEnergy": {
+              "Id": "SignatureEnergy",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 20.0
+                }
+              }
+            },
+            "DeployablePreview": {
+              "Id": "DeployablePreview",
+              "Value": 0.0
+            },
+            "StaminaRegenDelay": {
+              "Id": "StaminaRegenDelay",
+              "Value": 0.0
+            },
+            "MagicCharges": {
+              "Id": "MagicCharges",
+              "Value": 0.0
+            }
+          }
+        },
+        "NPC": {
+          "Version": 5,
+          "UUID": {
+            "$binary": "PQr+eZ/uPke2Jwk2avmh5g==",
+            "$type": "04"
+          },
+          "Inventory": {
+            "Version": 4,
+            "ActiveHotbarSlot": 0,
+            "ActiveToolsSlot": -1,
+            "ActiveUtilitySlot": -1
+          },
+          "HvrPhs": 0.0,
+          "HvrHght": 0.0,
+          "MdlScl": 0.9759047627449036,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
+          "WorldgenId": 0,
+          "PathManager": {},
+          "LeashPos": {
+            "X": -1.189082852926962,
+            "Y": 86.06469696533553,
+            "Z": 69.95820031459267
+          },
+          "LeashHdg": -1.480135440826416,
+          "LeashPtch": 0.0,
+          "RoleName": "Gingerbread_Fighter",
+          "ActiveMC": "Walk"
+        },
+        "ArmorInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 4,
+            "Items": {}
+          }
+        },
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.9183380007743835,
+            "Roll": 0.0
+          }
+        }
+      }
+    },
+    {
+      "Components": {
+        "UtilityInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 2,
+            "Items": {
+              "0": {
+                "Id": "Furniture_Crude_Torch",
+                "Quantity": 1,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": -1
+        },
+        "EffectController": {},
+        "UIComponentList": {},
+        "HotbarInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 3,
+            "Items": {
+              "0": {
+                "Id": "SweetChristmas_Sword",
+                "Quantity": 1,
+                "Durability": 500.0,
+                "MaxDurability": 500.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": 0
+        },
+        "MarkedEntitySupport": {},
+        "Transform": {
+          "Position": {
+            "X": -7.290037982030081,
+            "Y": 1.0,
+            "Z": -6.288075379159153
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.3689189553260803,
+            "Roll": 0.0
+          }
+        },
+        "ModelRotateBoundingBox": {
+          "EnableRotation": false
+        },
+        "StorageInventory": {
+          "Inventory": {
+            "Id": "Empty"
+          }
+        },
+        "Velocity": {
+          "Velocity": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        "PrefabCopyable": {},
+        "Interactions": {
+          "Interactions": {
+            "Use": "*UseNPC"
+          },
+          "OverrideAll": false
+        },
+        "Model": {
+          "Model": {
+            "Id": "Gingerbread_Man",
+            "Scale": 1.161367416381836,
+            "Static": false
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "EVuPCYsaMS+Wj+bx0yuJpA==",
+            "$type": "04"
+          }
+        },
+        "EntityStats": {
+          "Version": 5,
+          "Stats": {
+            "Oxygen": {
+              "Id": "Oxygen",
+              "Value": 100.0
+            },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
+            "Mana": {
+              "Id": "Mana",
+              "Value": 100.0
+            },
+            "Health": {
+              "Id": "Health",
+              "Value": 74.0,
+              "Modifiers": {
+                "NPC_Max": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": -26.0
+                }
+              }
+            },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
+            "GlidingActive": {
+              "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
+              "Value": 0.0
+            },
+            "Immunity": {
+              "Id": "Immunity",
+              "Value": 0.0
+            },
+            "Stamina": {
+              "Id": "Stamina",
+              "Value": 10.0
+            },
+            "SignatureCharges": {
+              "Id": "SignatureCharges",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
+            },
+            "Ammo": {
+              "Id": "Ammo",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
+              "Value": 0.0
+            },
+            "Unknown": {
+              "Id": "Unknown",
+              "Value": 0.0
+            },
+            "SignatureEnergy": {
+              "Id": "SignatureEnergy",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 20.0
+                }
+              }
+            },
+            "DeployablePreview": {
+              "Id": "DeployablePreview",
+              "Value": 0.0
+            },
+            "StaminaRegenDelay": {
+              "Id": "StaminaRegenDelay",
+              "Value": 0.0
+            },
+            "MagicCharges": {
+              "Id": "MagicCharges",
+              "Value": 0.0
+            }
+          }
+        },
+        "NPC": {
+          "Version": 5,
+          "UUID": {
+            "$binary": "EVuPCYsaMS+Wj+bx0yuJpA==",
+            "$type": "04"
+          },
+          "Inventory": {
+            "Version": 4,
+            "ActiveHotbarSlot": 0,
+            "ActiveToolsSlot": -1,
+            "ActiveUtilitySlot": -1
+          },
+          "HvrPhs": 0.0,
+          "HvrHght": 0.0,
+          "MdlScl": 1.161367416381836,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
+          "WorldgenId": 0,
+          "PathManager": {},
+          "LeashPos": {
+            "X": -2.8014038873487905,
+            "Y": 86.16319556643005,
+            "Z": 80.28726746269942
+          },
+          "LeashHdg": -1.480135440826416,
+          "LeashPtch": 0.0,
+          "RoleName": "Gingerbread_Fighter",
+          "ActiveMC": "Walk"
+        },
+        "ArmorInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 4,
+            "Items": {}
+          }
+        },
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.3689189553260803,
+            "Roll": 0.0
+          }
+        }
+      }
+    },
+    {
+      "Components": {
+        "UtilityInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 2,
+            "Items": {
+              "0": {
+                "Id": "Furniture_Crude_Torch",
+                "Quantity": 1,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": -1
+        },
+        "EffectController": {},
+        "UIComponentList": {},
+        "HotbarInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 3,
+            "Items": {
+              "0": {
+                "Id": "Triggerblade_Christmas",
+                "Quantity": 1,
+                "Durability": 500.0,
+                "MaxDurability": 500.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": 0
+        },
+        "MarkedEntitySupport": {},
+        "Transform": {
+          "Position": {
+            "X": -5.755092695434508,
+            "Y": 6.5,
+            "Z": -5.76177304983139
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": -0.018252849578857422,
+            "Roll": 0.0
+          }
+        },
+        "ModelRotateBoundingBox": {
+          "EnableRotation": false
+        },
+        "StorageInventory": {
+          "Inventory": {
+            "Id": "Empty"
+          }
+        },
+        "Velocity": {
+          "Velocity": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        "PrefabCopyable": {},
+        "Interactions": {
+          "Interactions": {
+            "Use": "*UseNPC"
+          },
+          "OverrideAll": false
+        },
+        "Model": {
+          "Model": {
+            "Id": "Gingerbread_Man",
+            "Scale": 0.9529078006744385,
+            "Static": false
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "Mmbvxx1AMuGgORpLbX1OTQ==",
+            "$type": "04"
+          }
+        },
+        "EntityStats": {
+          "Version": 5,
+          "Stats": {
+            "Oxygen": {
+              "Id": "Oxygen",
+              "Value": 100.0
+            },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
+            "Mana": {
+              "Id": "Mana",
+              "Value": 100.0
+            },
+            "Health": {
+              "Id": "Health",
+              "Value": 100.0,
+              "Modifiers": {
+                "NPC_Max": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 20.0
+                }
+              }
+            },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
+            "GlidingActive": {
+              "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
+              "Value": 0.0
+            },
+            "Immunity": {
+              "Id": "Immunity",
+              "Value": 0.0
+            },
+            "Stamina": {
+              "Id": "Stamina",
+              "Value": 10.0
+            },
+            "SignatureCharges": {
+              "Id": "SignatureCharges",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 1.0
+                }
+              }
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
+            },
+            "Ammo": {
+              "Id": "Ammo",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 6.0
+                }
+              }
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
+              "Value": 0.0
+            },
+            "Unknown": {
+              "Id": "Unknown",
+              "Value": 0.0
+            },
+            "SignatureEnergy": {
+              "Id": "SignatureEnergy",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 30.0
+                }
+              }
+            },
+            "DeployablePreview": {
+              "Id": "DeployablePreview",
+              "Value": 0.0
+            },
+            "StaminaRegenDelay": {
+              "Id": "StaminaRegenDelay",
+              "Value": 0.0
+            },
+            "MagicCharges": {
+              "Id": "MagicCharges",
+              "Value": 0.0
+            }
+          }
+        },
+        "NPC": {
+          "Version": 5,
+          "UUID": {
+            "$binary": "Mmbvxx1AMuGgORpLbX1OTQ==",
+            "$type": "04"
+          },
+          "Inventory": {
+            "Version": 4,
+            "ActiveHotbarSlot": 0,
+            "ActiveToolsSlot": -1,
+            "ActiveUtilitySlot": -1
+          },
+          "HvrPhs": 0.0,
+          "HvrHght": 0.0,
+          "MdlScl": 0.9529078006744385,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
+          "WorldgenId": 0,
+          "PathManager": {},
+          "LeashPos": {
+            "X": 0.9380022122441343,
+            "Y": 86.81842560986806,
+            "Z": 75.89206246011112
+          },
+          "LeashHdg": -1.5351356267929077,
+          "LeashPtch": 0.0,
+          "RoleName": "Gingerbread_Knight",
+          "ActiveMC": "Walk"
+        },
+        "ArmorInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 4,
+            "Items": {}
+          }
+        },
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": -0.018252849578857422,
+            "Roll": 0.0
+          }
+        }
+      }
+    },
+    {
+      "Components": {
+        "UtilityInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 2,
+            "Items": {
+              "0": {
+                "Id": "Furniture_Crude_Torch",
+                "Quantity": 1,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": -1
+        },
+        "EffectController": {},
+        "UIComponentList": {},
+        "HotbarInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 3,
+            "Items": {
+              "0": {
+                "Id": "SweetChristmas_Shortbow",
+                "Quantity": 1,
+                "Durability": 350.0,
+                "MaxDurability": 350.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": 0
+        },
+        "MarkedEntitySupport": {},
+        "Transform": {
+          "Position": {
+            "X": -9.997579264365484,
             "Y": 6.0,
-            "Z": 4.14697569768515
+            "Z": -1.0264200528488203
           },
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": 3.141462802886963,
+            "Yaw": 0.9257610440254211,
             "Roll": 0.0
           }
-        },
-        "EntityScale": {
-          "Scale": 1.0
         },
         "ModelRotateBoundingBox": {
           "EnableRotation": false
@@ -30895,14 +32025,14 @@
         },
         "Model": {
           "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
+            "Id": "Gingerbread_Man",
+            "Scale": 0.941068172454834,
             "Static": false
           }
         },
         "UUID": {
           "UUID": {
-            "$binary": "dBGKXFLJNmmh8BCXdx+rZA==",
+            "$binary": "hEY+0ydZNZa3B+Qf+AkC7g==",
             "$type": "04"
           }
         },
@@ -30913,200 +32043,9 @@
               "Id": "Oxygen",
               "Value": 100.0
             },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 74.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -26.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
               "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "dBGKXFLJNmmh8BCXdx+rZA==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
-          },
-          "LeashHdg": -2.532566785812378,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 3.141462802886963,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Crossbow_Ancient_Steel",
-                "Quantity": 1,
-                "Durability": 500.0,
-                "MaxDurability": 500.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": -5.247041915127113,
-            "Y": 1.0,
-            "Z": -0.4924520671310688
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 1.4902708530426025,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Ranger",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "JOL7oYmkO9OIph1FSkU4yg==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
             },
             "Mana": {
               "Id": "Mana",
@@ -31114,17 +32053,25 @@
             },
             "Health": {
               "Id": "Health",
-              "Value": 61.0,
+              "Value": 64.0,
               "Modifiers": {
                 "NPC_Max": {
                   "Id": "Static",
                   "CalculationType": "Additive",
-                  "Amount": -39.0
+                  "Amount": -36.0
                 }
               }
             },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
             "GlidingActive": {
               "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
               "Value": 0.0
             },
             "Immunity": {
@@ -31146,8 +32093,31 @@
                 }
               }
             },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
+            },
             "Ammo": {
               "Id": "Ammo",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 1.0
+                }
+              }
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
+              "Value": 0.0
+            },
+            "Unknown": {
+              "Id": "Unknown",
+              "Value": 0.0
+            },
+            "SignatureEnergy": {
+              "Id": "SignatureEnergy",
               "Value": 0.0,
               "Modifiers": {
                 "*Weapon_0": {
@@ -31157,21 +32127,6 @@
                 }
               }
             },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 5.0
-                }
-              }
-            },
             "DeployablePreview": {
               "Id": "DeployablePreview",
               "Value": 0.0
@@ -31189,7 +32144,7 @@
         "NPC": {
           "Version": 5,
           "UUID": {
-            "$binary": "JOL7oYmkO9OIph1FSkU4yg==",
+            "$binary": "hEY+0ydZNZa3B+Qf+AkC7g==",
             "$type": "04"
           },
           "Inventory": {
@@ -31200,18 +32155,18 @@
           },
           "HvrPhs": 0.0,
           "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T10:08:10.655069394Z",
+          "MdlScl": 0.941068172454834,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
           "WorldgenId": 0,
           "PathManager": {},
           "LeashPos": {
-            "X": 260.5,
-            "Y": 81.0,
-            "Z": 228.5
+            "X": -12.328352879270492,
+            "Y": 86.46980986122274,
+            "Z": 72.79528492926605
           },
-          "LeashHdg": -2.4864883422851562,
+          "LeashHdg": -1.5351356267929077,
           "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Ranger",
+          "RoleName": "Gingerbread_Archer",
           "ActiveMC": "Walk"
         },
         "ArmorInventory": {
@@ -31224,7 +32179,7 @@
         "HeadRotation": {
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": 1.4902708530426025,
+            "Yaw": 0.9257610440254211,
             "Roll": 0.0
           }
         }
@@ -31256,10 +32211,10 @@
             "Capacity": 3,
             "Items": {
               "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
+                "Id": "SweetChristmas_Sword",
                 "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
+                "Durability": 500.0,
+                "MaxDurability": 500.0,
                 "OverrideDroppedItemAnimation": false
               }
             }
@@ -31269,408 +32224,15 @@
         "MarkedEntitySupport": {},
         "Transform": {
           "Position": {
-            "X": -4.31098198144872,
-            "Y": 12.5,
-            "Z": 3.0768821910390898
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 1.7234201431274414,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "8bGMbV2kO1iQipFLwFcGAA==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 74.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -26.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "8bGMbV2kO1iQipFLwFcGAA==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
-          },
-          "LeashHdg": -2.532566785812378,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 1.7234201431274414,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
-                "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": -4.505590512137303,
-            "Y": 13.0,
-            "Z": 2.9410830203668468
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": -2.280764579772949,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "A3sZQY3PME6iRF6XCjEJ1w==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 74.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -26.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "A3sZQY3PME6iRF6XCjEJ1w==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
-          },
-          "LeashHdg": -2.532566785812378,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": -2.280764579772949,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
-                "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": -2.574972257375464,
+            "X": -5.217595935077682,
             "Y": 6.0,
-            "Z": 3.5802990728561497
+            "Z": -8.006279718271145
           },
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": -2.2555596828460693,
+            "Yaw": 1.0024479627609253,
             "Roll": 0.0
           }
-        },
-        "EntityScale": {
-          "Scale": 1.0
         },
         "ModelRotateBoundingBox": {
           "EnableRotation": false
@@ -31696,14 +32258,14 @@
         },
         "Model": {
           "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
+            "Id": "Gingerbread_Man",
+            "Scale": 0.8933457136154175,
             "Static": false
           }
         },
         "UUID": {
           "UUID": {
-            "$binary": "on4L7QY7N3WldgMewlE+rQ==",
+            "$binary": "Ex59tzC5P2GIR3g/jjfQzA==",
             "$type": "04"
           }
         },
@@ -31713,6 +32275,10 @@
             "Oxygen": {
               "Id": "Oxygen",
               "Value": 100.0
+            },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
             },
             "Mana": {
               "Id": "Mana",
@@ -31729,8 +32295,16 @@
                 }
               }
             },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
             "GlidingActive": {
               "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
               "Value": 0.0
             },
             "Immunity": {
@@ -31745,8 +32319,16 @@
               "Id": "SignatureCharges",
               "Value": 0.0
             },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
+            },
             "Ammo": {
               "Id": "Ammo",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
               "Value": 0.0
             },
             "Unknown": {
@@ -31755,7 +32337,14 @@
             },
             "SignatureEnergy": {
               "Id": "SignatureEnergy",
-              "Value": 0.0
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 20.0
+                }
+              }
             },
             "DeployablePreview": {
               "Id": "DeployablePreview",
@@ -31774,7 +32363,7 @@
         "NPC": {
           "Version": 5,
           "UUID": {
-            "$binary": "on4L7QY7N3WldgMewlE+rQ==",
+            "$binary": "Ex59tzC5P2GIR3g/jjfQzA==",
             "$type": "04"
           },
           "Inventory": {
@@ -31785,18 +32374,18 @@
           },
           "HvrPhs": 0.0,
           "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
+          "MdlScl": 0.8933457136154175,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
           "WorldgenId": 0,
           "PathManager": {},
           "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
+            "X": -0.5901824522072463,
+            "Y": 86.58734465929363,
+            "Z": 76.66846271057204
           },
-          "LeashHdg": -2.532566785812378,
+          "LeashHdg": -1.480135440826416,
           "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
+          "RoleName": "Gingerbread_Fighter",
           "ActiveMC": "Walk"
         },
         "ArmorInventory": {
@@ -31809,7 +32398,7 @@
         "HeadRotation": {
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": -2.2555594444274902,
+            "Yaw": 1.0024479627609253,
             "Roll": 0.0
           }
         }
@@ -31841,10 +32430,10 @@
             "Capacity": 3,
             "Items": {
               "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
+                "Id": "SweetChristmas_Shortbow",
                 "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
+                "Durability": 350.0,
+                "MaxDurability": 350.0,
                 "OverrideDroppedItemAnimation": false
               }
             }
@@ -31854,18 +32443,15 @@
         "MarkedEntitySupport": {},
         "Transform": {
           "Position": {
-            "X": 1.1209920623099379,
-            "Y": 2.0,
-            "Z": 3.3000000000000114
+            "X": -8.22646072453335,
+            "Y": 6.0,
+            "Z": -5.205584327131106
           },
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": 2.162144660949707,
+            "Yaw": 0.7969885468482971,
             "Roll": 0.0
           }
-        },
-        "EntityScale": {
-          "Scale": 1.0
         },
         "ModelRotateBoundingBox": {
           "EnableRotation": false
@@ -31891,14 +32477,14 @@
         },
         "Model": {
           "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
+            "Id": "Gingerbread_Man",
+            "Scale": 0.9101632237434387,
             "Static": false
           }
         },
         "UUID": {
           "UUID": {
-            "$binary": "aPmlbJhCMnaRrLnwCjhGsQ==",
+            "$binary": "xNxk26EvMMiWoSpku+EOIA==",
             "$type": "04"
           }
         },
@@ -31909,23 +32495,35 @@
               "Id": "Oxygen",
               "Value": 100.0
             },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
             "Mana": {
               "Id": "Mana",
               "Value": 100.0
             },
             "Health": {
               "Id": "Health",
-              "Value": 74.0,
+              "Value": 64.0,
               "Modifiers": {
                 "NPC_Max": {
                   "Id": "Static",
                   "CalculationType": "Additive",
-                  "Amount": -26.0
+                  "Amount": -36.0
                 }
               }
             },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
             "GlidingActive": {
               "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
               "Value": 0.0
             },
             "Immunity": {
@@ -31938,10 +32536,32 @@
             },
             "SignatureCharges": {
               "Id": "SignatureCharges",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 1.0
+                }
+              }
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
               "Value": 0.0
             },
             "Ammo": {
               "Id": "Ammo",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 1.0
+                }
+              }
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
               "Value": 0.0
             },
             "Unknown": {
@@ -31950,7 +32570,14 @@
             },
             "SignatureEnergy": {
               "Id": "SignatureEnergy",
-              "Value": 0.0
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 6.0
+                }
+              }
             },
             "DeployablePreview": {
               "Id": "DeployablePreview",
@@ -31969,7 +32596,7 @@
         "NPC": {
           "Version": 5,
           "UUID": {
-            "$binary": "aPmlbJhCMnaRrLnwCjhGsQ==",
+            "$binary": "xNxk26EvMMiWoSpku+EOIA==",
             "$type": "04"
           },
           "Inventory": {
@@ -31980,18 +32607,18 @@
           },
           "HvrPhs": 0.0,
           "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
+          "MdlScl": 0.9101632237434387,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
           "WorldgenId": 0,
           "PathManager": {},
           "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
+            "X": -2.9760910573654993,
+            "Y": 86.76986926581546,
+            "Z": 80.90556551795653
           },
-          "LeashHdg": -2.532566785812378,
+          "LeashHdg": -1.5351356267929077,
           "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
+          "RoleName": "Gingerbread_Archer",
           "ActiveMC": "Walk"
         },
         "ArmorInventory": {
@@ -32004,7 +32631,7 @@
         "HeadRotation": {
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": 2.162144660949707,
+            "Yaw": 0.7969885468482971,
             "Roll": 0.0
           }
         }
@@ -32036,10 +32663,10 @@
             "Capacity": 3,
             "Items": {
               "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
+                "Id": "SweetChristmas_Shortbow",
                 "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
+                "Durability": 350.0,
+                "MaxDurability": 350.0,
                 "OverrideDroppedItemAnimation": false
               }
             }
@@ -32049,18 +32676,15 @@
         "MarkedEntitySupport": {},
         "Transform": {
           "Position": {
-            "X": -4.510616617352923,
+            "X": -5.972995361205294,
             "Y": 12.0,
-            "Z": 3.1999999999999886
+            "Z": -7.013946815602225
           },
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": -2.8642680644989014,
+            "Yaw": 0.9134886264801025,
             "Roll": 0.0
           }
-        },
-        "EntityScale": {
-          "Scale": 1.0
         },
         "ModelRotateBoundingBox": {
           "EnableRotation": false
@@ -32086,14 +32710,14 @@
         },
         "Model": {
           "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
+            "Id": "Gingerbread_Man",
+            "Scale": 0.9733502864837646,
             "Static": false
           }
         },
         "UUID": {
           "UUID": {
-            "$binary": "iQjzc7jVPDC83fC/CGbQsg==",
+            "$binary": "3EJq2E99N4Ka1Wp2IpQreg==",
             "$type": "04"
           }
         },
@@ -32104,23 +32728,35 @@
               "Id": "Oxygen",
               "Value": 100.0
             },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
             "Mana": {
               "Id": "Mana",
               "Value": 100.0
             },
             "Health": {
               "Id": "Health",
-              "Value": 74.0,
+              "Value": 64.0,
               "Modifiers": {
                 "NPC_Max": {
                   "Id": "Static",
                   "CalculationType": "Additive",
-                  "Amount": -26.0
+                  "Amount": -36.0
                 }
               }
             },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
             "GlidingActive": {
               "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
               "Value": 0.0
             },
             "Immunity": {
@@ -32133,10 +32769,32 @@
             },
             "SignatureCharges": {
               "Id": "SignatureCharges",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 1.0
+                }
+              }
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
               "Value": 0.0
             },
             "Ammo": {
               "Id": "Ammo",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 1.0
+                }
+              }
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
               "Value": 0.0
             },
             "Unknown": {
@@ -32145,7 +32803,14 @@
             },
             "SignatureEnergy": {
               "Id": "SignatureEnergy",
-              "Value": 0.0
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 6.0
+                }
+              }
             },
             "DeployablePreview": {
               "Id": "DeployablePreview",
@@ -32164,7 +32829,7 @@
         "NPC": {
           "Version": 5,
           "UUID": {
-            "$binary": "iQjzc7jVPDC83fC/CGbQsg==",
+            "$binary": "3EJq2E99N4Ka1Wp2IpQreg==",
             "$type": "04"
           },
           "Inventory": {
@@ -32175,18 +32840,18 @@
           },
           "HvrPhs": 0.0,
           "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
+          "MdlScl": 0.9733502864837646,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
           "WorldgenId": 0,
           "PathManager": {},
           "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
+            "X": -0.4100858662207969,
+            "Y": 86.2621474935941,
+            "Z": 71.70310925812929
           },
-          "LeashHdg": -2.532566785812378,
+          "LeashHdg": -1.5351356267929077,
           "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
+          "RoleName": "Gingerbread_Archer",
           "ActiveMC": "Walk"
         },
         "ArmorInventory": {
@@ -32199,7 +32864,7 @@
         "HeadRotation": {
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": -2.8642680644989014,
+            "Yaw": 0.9134886264801025,
             "Roll": 0.0
           }
         }
@@ -32231,397 +32896,7 @@
             "Capacity": 3,
             "Items": {
               "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
-                "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": 0.5576566914361933,
-            "Y": 4.0,
-            "Z": -0.5588090745352758
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 2.2902932167053223,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "/wAR9aDCOT2zYQeQttE93g==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 74.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -26.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "/wAR9aDCOT2zYQeQttE93g==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
-          },
-          "LeashHdg": -2.532566785812378,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 2.2902932167053223,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
-                "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": -0.5049192596404168,
-            "Y": 2.0,
-            "Z": 3.0460542950089007
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": -1.9709293842315674,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "CdgkfjhWNICyI2Uw1F5jpg==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 74.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -26.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "CdgkfjhWNICyI2Uw1F5jpg==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
-          },
-          "LeashHdg": -2.532566785812378,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": -1.9709296226501465,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Crossbow_Ancient_Steel",
+                "Id": "Triggerblade_Christmas",
                 "Quantity": 1,
                 "Durability": 500.0,
                 "MaxDurability": 500.0,
@@ -32634,18 +32909,700 @@
         "MarkedEntitySupport": {},
         "Transform": {
           "Position": {
-            "X": -4.771284845726541,
+            "X": -8.237944967266941,
+            "Y": 6.0,
+            "Z": -3.2273453176021576
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 2.352262496948242,
+            "Roll": 0.0
+          }
+        },
+        "ModelRotateBoundingBox": {
+          "EnableRotation": false
+        },
+        "StorageInventory": {
+          "Inventory": {
+            "Id": "Empty"
+          }
+        },
+        "Velocity": {
+          "Velocity": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        "PrefabCopyable": {},
+        "Interactions": {
+          "Interactions": {
+            "Use": "*UseNPC"
+          },
+          "OverrideAll": false
+        },
+        "Model": {
+          "Model": {
+            "Id": "Gingerbread_Man",
+            "Scale": 0.9093812704086304,
+            "Static": false
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "RS0qgg8XOaqY+28TwNKFQg==",
+            "$type": "04"
+          }
+        },
+        "EntityStats": {
+          "Version": 5,
+          "Stats": {
+            "Oxygen": {
+              "Id": "Oxygen",
+              "Value": 100.0
+            },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
+            "Mana": {
+              "Id": "Mana",
+              "Value": 100.0
+            },
+            "Health": {
+              "Id": "Health",
+              "Value": 100.0,
+              "Modifiers": {
+                "NPC_Max": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 20.0
+                }
+              }
+            },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
+            "GlidingActive": {
+              "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
+              "Value": 0.0
+            },
+            "Immunity": {
+              "Id": "Immunity",
+              "Value": 0.0
+            },
+            "Stamina": {
+              "Id": "Stamina",
+              "Value": 10.0
+            },
+            "SignatureCharges": {
+              "Id": "SignatureCharges",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 1.0
+                }
+              }
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
+            },
+            "Ammo": {
+              "Id": "Ammo",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 6.0
+                }
+              }
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
+              "Value": 0.0
+            },
+            "Unknown": {
+              "Id": "Unknown",
+              "Value": 0.0
+            },
+            "SignatureEnergy": {
+              "Id": "SignatureEnergy",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 30.0
+                }
+              }
+            },
+            "DeployablePreview": {
+              "Id": "DeployablePreview",
+              "Value": 0.0
+            },
+            "StaminaRegenDelay": {
+              "Id": "StaminaRegenDelay",
+              "Value": 0.0
+            },
+            "MagicCharges": {
+              "Id": "MagicCharges",
+              "Value": 0.0
+            }
+          }
+        },
+        "NPC": {
+          "Version": 5,
+          "UUID": {
+            "$binary": "RS0qgg8XOaqY+28TwNKFQg==",
+            "$type": "04"
+          },
+          "Inventory": {
+            "Version": 4,
+            "ActiveHotbarSlot": 0,
+            "ActiveToolsSlot": -1,
+            "ActiveUtilitySlot": -1
+          },
+          "HvrPhs": 0.0,
+          "HvrHght": 0.0,
+          "MdlScl": 0.9093812704086304,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
+          "WorldgenId": 0,
+          "PathManager": {},
+          "LeashPos": {
+            "X": -8.10630800256336,
+            "Y": 86.94866300100436,
+            "Z": 73.37808162497784
+          },
+          "LeashHdg": -1.5351356267929077,
+          "LeashPtch": 0.0,
+          "RoleName": "Gingerbread_Knight",
+          "ActiveMC": "Walk"
+        },
+        "ArmorInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 4,
+            "Items": {}
+          }
+        },
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 2.352262496948242,
+            "Roll": 0.0
+          }
+        }
+      }
+    },
+    {
+      "Components": {
+        "UtilityInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 2,
+            "Items": {
+              "0": {
+                "Id": "Furniture_Crude_Torch",
+                "Quantity": 1,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": -1
+        },
+        "EffectController": {},
+        "UIComponentList": {},
+        "HotbarInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 3,
+            "Items": {
+              "0": {
+                "Id": "SweetChristmas_Sword",
+                "Quantity": 1,
+                "Durability": 500.0,
+                "MaxDurability": 500.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": 0
+        },
+        "MarkedEntitySupport": {},
+        "Transform": {
+          "Position": {
+            "X": -3.295139942809919,
+            "Y": 6.0,
+            "Z": -7.412936075747567
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": -1.460099220275879,
+            "Roll": 0.0
+          }
+        },
+        "ModelRotateBoundingBox": {
+          "EnableRotation": false
+        },
+        "StorageInventory": {
+          "Inventory": {
+            "Id": "Empty"
+          }
+        },
+        "Velocity": {
+          "Velocity": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        "PrefabCopyable": {},
+        "Interactions": {
+          "Interactions": {
+            "Use": "*UseNPC"
+          },
+          "OverrideAll": false
+        },
+        "Model": {
+          "Model": {
+            "Id": "Gingerbread_Man",
+            "Scale": 0.9198801517486572,
+            "Static": false
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "uzXXh5sDNp6LS92DsmGXng==",
+            "$type": "04"
+          }
+        },
+        "EntityStats": {
+          "Version": 5,
+          "Stats": {
+            "Oxygen": {
+              "Id": "Oxygen",
+              "Value": 100.0
+            },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
+            "Mana": {
+              "Id": "Mana",
+              "Value": 100.0
+            },
+            "Health": {
+              "Id": "Health",
+              "Value": 74.0,
+              "Modifiers": {
+                "NPC_Max": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": -26.0
+                }
+              }
+            },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
+            "GlidingActive": {
+              "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
+              "Value": 0.0
+            },
+            "Immunity": {
+              "Id": "Immunity",
+              "Value": 0.0
+            },
+            "Stamina": {
+              "Id": "Stamina",
+              "Value": 10.0
+            },
+            "SignatureCharges": {
+              "Id": "SignatureCharges",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
+            },
+            "Ammo": {
+              "Id": "Ammo",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
+              "Value": 0.0
+            },
+            "Unknown": {
+              "Id": "Unknown",
+              "Value": 0.0
+            },
+            "SignatureEnergy": {
+              "Id": "SignatureEnergy",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 20.0
+                }
+              }
+            },
+            "DeployablePreview": {
+              "Id": "DeployablePreview",
+              "Value": 0.0
+            },
+            "StaminaRegenDelay": {
+              "Id": "StaminaRegenDelay",
+              "Value": 0.0
+            },
+            "MagicCharges": {
+              "Id": "MagicCharges",
+              "Value": 0.0
+            }
+          }
+        },
+        "NPC": {
+          "Version": 5,
+          "UUID": {
+            "$binary": "uzXXh5sDNp6LS92DsmGXng==",
+            "$type": "04"
+          },
+          "Inventory": {
+            "Version": 4,
+            "ActiveHotbarSlot": 0,
+            "ActiveToolsSlot": -1,
+            "ActiveUtilitySlot": -1
+          },
+          "HvrPhs": 0.0,
+          "HvrHght": 0.0,
+          "MdlScl": 0.9198801517486572,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
+          "WorldgenId": 0,
+          "PathManager": {},
+          "LeashPos": {
+            "X": -1.096005741679452,
+            "Y": 86.63278134232003,
+            "Z": 71.76479869017544
+          },
+          "LeashHdg": -1.480135440826416,
+          "LeashPtch": 0.0,
+          "RoleName": "Gingerbread_Fighter",
+          "ActiveMC": "Walk"
+        },
+        "ArmorInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 4,
+            "Items": {}
+          }
+        },
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": -1.460099220275879,
+            "Roll": 0.0
+          }
+        }
+      }
+    },
+    {
+      "Components": {
+        "UtilityInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 2,
+            "Items": {
+              "0": {
+                "Id": "Furniture_Crude_Torch",
+                "Quantity": 1,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": -1
+        },
+        "EffectController": {},
+        "UIComponentList": {},
+        "HotbarInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 3,
+            "Items": {
+              "0": {
+                "Id": "SweetChristmas_Shortbow",
+                "Quantity": 1,
+                "Durability": 350.0,
+                "MaxDurability": 350.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": 0
+        },
+        "MarkedEntitySupport": {},
+        "Transform": {
+          "Position": {
+            "X": -5.690191887720882,
+            "Y": 1.0,
+            "Z": -5.066349044978551
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 1.4449511766433716,
+            "Roll": 0.0
+          }
+        },
+        "ModelRotateBoundingBox": {
+          "EnableRotation": false
+        },
+        "StorageInventory": {
+          "Inventory": {
+            "Id": "Empty"
+          }
+        },
+        "Velocity": {
+          "Velocity": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        "PrefabCopyable": {},
+        "Interactions": {
+          "Interactions": {
+            "Use": "*UseNPC"
+          },
+          "OverrideAll": false
+        },
+        "Model": {
+          "Model": {
+            "Id": "Gingerbread_Man",
+            "Scale": 1.138247013092041,
+            "Static": false
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "jAAmp2A3P3eckcUuOfYKnA==",
+            "$type": "04"
+          }
+        },
+        "EntityStats": {
+          "Version": 5,
+          "Stats": {
+            "Oxygen": {
+              "Id": "Oxygen",
+              "Value": 100.0
+            },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
+            "Mana": {
+              "Id": "Mana",
+              "Value": 100.0
+            },
+            "Health": {
+              "Id": "Health",
+              "Value": 64.0,
+              "Modifiers": {
+                "NPC_Max": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": -36.0
+                }
+              }
+            },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
+            "GlidingActive": {
+              "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
+              "Value": 0.0
+            },
+            "Immunity": {
+              "Id": "Immunity",
+              "Value": 0.0
+            },
+            "Stamina": {
+              "Id": "Stamina",
+              "Value": 10.0
+            },
+            "SignatureCharges": {
+              "Id": "SignatureCharges",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 1.0
+                }
+              }
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
+            },
+            "Ammo": {
+              "Id": "Ammo",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 1.0
+                }
+              }
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
+              "Value": 0.0
+            },
+            "Unknown": {
+              "Id": "Unknown",
+              "Value": 0.0
+            },
+            "SignatureEnergy": {
+              "Id": "SignatureEnergy",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 6.0
+                }
+              }
+            },
+            "DeployablePreview": {
+              "Id": "DeployablePreview",
+              "Value": 0.0
+            },
+            "StaminaRegenDelay": {
+              "Id": "StaminaRegenDelay",
+              "Value": 0.0
+            },
+            "MagicCharges": {
+              "Id": "MagicCharges",
+              "Value": 0.0
+            }
+          }
+        },
+        "NPC": {
+          "Version": 5,
+          "UUID": {
+            "$binary": "jAAmp2A3P3eckcUuOfYKnA==",
+            "$type": "04"
+          },
+          "Inventory": {
+            "Version": 4,
+            "ActiveHotbarSlot": 0,
+            "ActiveToolsSlot": -1,
+            "ActiveUtilitySlot": -1
+          },
+          "HvrPhs": 0.0,
+          "HvrHght": 0.0,
+          "MdlScl": 1.138247013092041,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
+          "WorldgenId": 0,
+          "PathManager": {},
+          "LeashPos": {
+            "X": -9.3826119736092,
+            "Y": 85.53325155856139,
+            "Z": 73.28810539125337
+          },
+          "LeashHdg": -1.5351356267929077,
+          "LeashPtch": 0.0,
+          "RoleName": "Gingerbread_Archer",
+          "ActiveMC": "Walk"
+        },
+        "ArmorInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 4,
+            "Items": {}
+          }
+        },
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 1.4449511766433716,
+            "Roll": 0.0
+          }
+        }
+      }
+    },
+    {
+      "Components": {
+        "UtilityInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 2,
+            "Items": {
+              "0": {
+                "Id": "Furniture_Crude_Torch",
+                "Quantity": 1,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": -1
+        },
+        "EffectController": {},
+        "UIComponentList": {},
+        "HotbarInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 3,
+            "Items": {
+              "0": {
+                "Id": "Food_Candy_Cane",
+                "Quantity": 1,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": 0
+        },
+        "MarkedEntitySupport": {},
+        "Transform": {
+          "Position": {
+            "X": -0.5664272308349609,
             "Y": 12.0,
-            "Z": 1.3987722025638618
+            "Z": 7.380088806152344
           },
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": 2.402984857559204,
+            "Yaw": -1.4490885734558105,
             "Roll": 0.0
           }
-        },
-        "EntityScale": {
-          "Scale": 1.0
         },
         "ModelRotateBoundingBox": {
           "EnableRotation": false
@@ -32671,14 +33628,14 @@
         },
         "Model": {
           "Model": {
-            "Id": "Skeleton_Frost_Ranger",
-            "Scale": 1.0,
+            "Id": "Gingerbread_Man",
+            "Scale": 1.1047461032867432,
             "Static": false
           }
         },
         "UUID": {
           "UUID": {
-            "$binary": "mKLzhlOqMe6pYl9bWWj0+g==",
+            "$binary": "9XCrJAhBMP2fnCe1S0zCdQ==",
             "$type": "04"
           }
         },
@@ -32688,6 +33645,10 @@
             "Oxygen": {
               "Id": "Oxygen",
               "Value": 100.0
+            },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
             },
             "Mana": {
               "Id": "Mana",
@@ -32704,8 +33665,16 @@
                 }
               }
             },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
             "GlidingActive": {
               "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
               "Value": 0.0
             },
             "Immunity": {
@@ -32718,25 +33687,19 @@
             },
             "SignatureCharges": {
               "Id": "SignatureCharges",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 1.0
-                }
-              }
+              "Value": 0.0
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
             },
             "Ammo": {
               "Id": "Ammo",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 6.0
-                }
-              }
+              "Value": 0.0
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
+              "Value": 0.0
             },
             "Unknown": {
               "Id": "Unknown",
@@ -32744,14 +33707,7 @@
             },
             "SignatureEnergy": {
               "Id": "SignatureEnergy",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 5.0
-                }
-              }
+              "Value": 0.0
             },
             "DeployablePreview": {
               "Id": "DeployablePreview",
@@ -32770,7 +33726,7 @@
         "NPC": {
           "Version": 5,
           "UUID": {
-            "$binary": "mKLzhlOqMe6pYl9bWWj0+g==",
+            "$binary": "9XCrJAhBMP2fnCe1S0zCdQ==",
             "$type": "04"
           },
           "Inventory": {
@@ -32781,18 +33737,18 @@
           },
           "HvrPhs": 0.0,
           "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T10:08:10.655069394Z",
+          "MdlScl": 1.1047461032867432,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
           "WorldgenId": 0,
           "PathManager": {},
           "LeashPos": {
-            "X": 260.5,
-            "Y": 81.0,
-            "Z": 228.5
+            "X": 8.433572769165039,
+            "Y": 95.9480355834961,
+            "Z": 95.38008880615234
           },
-          "LeashHdg": -2.4864883422851562,
+          "LeashHdg": -1.4490885734558105,
           "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Ranger",
+          "RoleName": "Gingerbread_Mage",
           "ActiveMC": "Walk"
         },
         "ArmorInventory": {
@@ -32805,7 +33761,7 @@
         "HeadRotation": {
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": 2.402984857559204,
+            "Yaw": -1.4490885734558105,
             "Roll": 0.0
           }
         }
@@ -32814,217 +33770,29 @@
     {
       "Components": {
         "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
-                "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": 0.5626716483136533,
-            "Y": 4.0,
-            "Z": -0.6236558095916394
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 2.706258535385132,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
           "Inventory": {
             "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "aVaTTDvTPRK9BsgH68EWMQ==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 74.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -26.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "aVaTTDvTPRK9BsgH68EWMQ==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
-          },
-          "LeashHdg": -2.532566785812378,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 2.706258535385132,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
           },
           "ActiveSlot": -1
         },
-        "EffectController": {},
+        "EffectController": {
+          "ActiveEntityEffects": [
+            {
+              "EntityEffectId": "Hit_Interrupt_Eligible",
+              "InitialDuration": 1.0,
+              "RemainingDuration": 0.899999737739563,
+              "SinceLastDamage": 0.0,
+              "HasBeenDamaged": true,
+              "SequentialHits": {
+                "Hits": 0
+              },
+              "Infinite": false,
+              "Debuff": false,
+              "Invulnerable": false,
+              "DamageMultiplier": 1.0
+            }
+          ]
+        },
         "UIComponentList": {},
         "HotbarInventory": {
           "Inventory": {
@@ -33032,202 +33800,7 @@
             "Capacity": 3,
             "Items": {
               "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
-                "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": 0.09534994684992171,
-            "Y": 3.0,
-            "Z": 2.8510243958212698
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": -0.9142285585403442,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "oAsPzinGMxqnTelhaAXHLw==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 74.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -26.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "oAsPzinGMxqnTelhaAXHLw==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
-          },
-          "LeashHdg": -2.532566785812378,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": -0.9142284393310547,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Crossbow_Ancient_Steel",
+                "Id": "SweetChristmas_Mace",
                 "Quantity": 1,
                 "Durability": 500.0,
                 "MaxDurability": 500.0,
@@ -33240,234 +33813,15 @@
         "MarkedEntitySupport": {},
         "Transform": {
           "Position": {
-            "X": -0.30000000000001137,
-            "Y": 3.0,
-            "Z": 3.171779584135521
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 2.0348198413848877,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": -2.1862110135643267,
-            "Y": 0.0,
-            "Z": 1.094148548751178
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Ranger",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "tWKlbgvgPm6yJmqHezxIKA==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 61.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -39.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 1.0
-                }
-              }
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 6.0
-                }
-              }
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 5.0
-                }
-              }
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "tWKlbgvgPm6yJmqHezxIKA==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T10:08:10.655069394Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 260.5,
-            "Y": 81.0,
-            "Z": 228.5
-          },
-          "LeashHdg": -2.4864883422851562,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Ranger",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 2.0348198413848877,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Crossbow_Ancient_Steel",
-                "Quantity": 1,
-                "Durability": 500.0,
-                "MaxDurability": 500.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": -1.1475862792065072,
+            "X": -3.5207529067993164,
             "Y": 1.0,
-            "Z": 1.4472163022909967
+            "Z": -1.792938232421875
           },
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": 1.1359169483184814,
+            "Yaw": 0.22091144323349,
             "Roll": 0.0
           }
-        },
-        "EntityScale": {
-          "Scale": 1.0
         },
         "ModelRotateBoundingBox": {
           "EnableRotation": false
@@ -33493,14 +33847,14 @@
         },
         "Model": {
           "Model": {
-            "Id": "Skeleton_Frost_Ranger",
-            "Scale": 1.0,
+            "Id": "Gingerbread_Man",
+            "Scale": 1.1290513277053833,
             "Static": false
           }
         },
         "UUID": {
           "UUID": {
-            "$binary": "1zq6ToNDO1C6KSLdPMUfgg==",
+            "$binary": "WKMEcsU+NpGnk4ZSQysUFw==",
             "$type": "04"
           }
         },
@@ -33511,23 +33865,35 @@
               "Id": "Oxygen",
               "Value": 100.0
             },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
             "Mana": {
               "Id": "Mana",
               "Value": 100.0
             },
             "Health": {
               "Id": "Health",
-              "Value": 61.0,
+              "Value": 100.0,
               "Modifiers": {
                 "NPC_Max": {
                   "Id": "Static",
                   "CalculationType": "Additive",
-                  "Amount": -39.0
+                  "Amount": 60.0
                 }
               }
             },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
             "GlidingActive": {
               "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
               "Value": 0.0
             },
             "Immunity": {
@@ -33540,25 +33906,19 @@
             },
             "SignatureCharges": {
               "Id": "SignatureCharges",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 1.0
-                }
-              }
+              "Value": 0.0
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
             },
             "Ammo": {
               "Id": "Ammo",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 6.0
-                }
-              }
+              "Value": 0.0
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
+              "Value": 0.0
             },
             "Unknown": {
               "Id": "Unknown",
@@ -33571,7 +33931,7 @@
                 "*Weapon_0": {
                   "Id": "Static",
                   "CalculationType": "Additive",
-                  "Amount": 5.0
+                  "Amount": 8.0
                 }
               }
             },
@@ -33592,7 +33952,7 @@
         "NPC": {
           "Version": 5,
           "UUID": {
-            "$binary": "1zq6ToNDO1C6KSLdPMUfgg==",
+            "$binary": "WKMEcsU+NpGnk4ZSQysUFw==",
             "$type": "04"
           },
           "Inventory": {
@@ -33603,18 +33963,18 @@
           },
           "HvrPhs": 0.0,
           "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T10:08:10.655069394Z",
+          "MdlScl": 1.1290513277053833,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
           "WorldgenId": 0,
           "PathManager": {},
           "LeashPos": {
-            "X": 260.5,
-            "Y": 81.0,
-            "Z": 228.5
+            "X": 3.8055880069732666,
+            "Y": 95.43202911376953,
+            "Z": 91.5665054321289
           },
-          "LeashHdg": -2.4864883422851562,
+          "LeashHdg": 0.22091144323349,
           "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Ranger",
+          "RoleName": "Gingerbread_Mace_Dungeon",
           "ActiveMC": "Walk"
         },
         "ArmorInventory": {
@@ -33627,1651 +33987,7 @@
         "HeadRotation": {
           "Rotation": {
             "Pitch": 0.0,
-            "Yaw": 1.1359169483184814,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
-                "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": -3.785145690097636,
-            "Y": 13.5,
-            "Z": 2.9832878801455536
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": -1.0224006175994873,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "4f6MAbtuO4e2b+3EUYlGvQ==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 74.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -26.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "4f6MAbtuO4e2b+3EUYlGvQ==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
-          },
-          "LeashHdg": -2.532566785812378,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": -1.0224003791809082,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
-                "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": -4.616666926940525,
-            "Y": 13.0,
-            "Z": 2.4766043613840054
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 1.5707963705062866,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "Qo3TFTjKNGSVSFxiZcCB4A==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 74.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -26.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "Qo3TFTjKNGSVSFxiZcCB4A==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
-          },
-          "LeashHdg": -2.532566785812378,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 1.5707963705062866,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Crossbow_Ancient_Steel",
-                "Quantity": 1,
-                "Durability": 500.0,
-                "MaxDurability": 500.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": -7.933518634985944,
-            "Y": 1.0,
-            "Z": 0.45426869586736984
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": -2.6297690868377686,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Ranger",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "WdKszAw6N8aCI+7liIHj6g==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 61.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -39.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 1.0
-                }
-              }
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 6.0
-                }
-              }
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 5.0
-                }
-              }
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "WdKszAw6N8aCI+7liIHj6g==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T10:08:10.655069394Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 260.5,
-            "Y": 81.0,
-            "Z": 228.5
-          },
-          "LeashHdg": -2.4864883422851562,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Ranger",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": -2.6297690868377686,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
-                "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": 0.30000000000001137,
-            "Y": 4.0,
-            "Z": -0.30373520984849733
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 2.0657119750976562,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "IlQqyOL1PXWlATOj1xhYGQ==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 74.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -26.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "IlQqyOL1PXWlATOj1xhYGQ==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
-          },
-          "LeashHdg": -2.532566785812378,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 2.0657119750976562,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Crossbow_Ancient_Steel",
-                "Quantity": 1,
-                "Durability": 500.0,
-                "MaxDurability": 500.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": 1.6958795741423387,
-            "Y": 3.0,
-            "Z": 2.428586194687284
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": -1.6385326385498047,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Ranger",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "qjnkNCQoPOyUgES3TqznBQ==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 61.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -39.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 1.0
-                }
-              }
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 6.0
-                }
-              }
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 5.0
-                }
-              }
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "qjnkNCQoPOyUgES3TqznBQ==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T10:08:10.655069394Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 260.5,
-            "Y": 81.0,
-            "Z": 228.5
-          },
-          "LeashHdg": -2.4864883422851562,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Ranger",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": -1.6385326385498047,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Crossbow_Ancient_Steel",
-                "Quantity": 1,
-                "Durability": 500.0,
-                "MaxDurability": 500.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": -2.396820352196073,
-            "Y": 1.0,
-            "Z": 0.6912144099401587
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 0.6588413119316101,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Ranger",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "EFSCWmahNkaMX9OMg2y0pA==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 61.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -39.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 1.0
-                }
-              }
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 6.0
-                }
-              }
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 5.0
-                }
-              }
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "EFSCWmahNkaMX9OMg2y0pA==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T10:08:10.655069394Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 260.5,
-            "Y": 81.0,
-            "Z": 228.5
-          },
-          "LeashHdg": -2.4864883422851562,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Ranger",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 0.6588413119316101,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Crossbow_Ancient_Steel",
-                "Quantity": 1,
-                "Durability": 500.0,
-                "MaxDurability": 500.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": -5.2580249488730715,
-            "Y": 12.0,
-            "Z": 1.817317464356421
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 0.24313311278820038,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": 0.0,
-            "Y": 0.0,
-            "Z": 0.0
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Ranger",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "Ru4CUJfpOi+mqnRAWR9M2A==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 61.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -39.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 1.0
-                }
-              }
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 6.0
-                }
-              }
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0,
-              "Modifiers": {
-                "*Weapon_0": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": 5.0
-                }
-              }
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "Ru4CUJfpOi+mqnRAWR9M2A==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T10:08:10.655069394Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 260.5,
-            "Y": 81.0,
-            "Z": 228.5
-          },
-          "LeashHdg": -2.4864883422851562,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Ranger",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 0.24313311278820038,
-            "Roll": 0.0
-          }
-        }
-      }
-    },
-    {
-      "Components": {
-        "UtilityInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 2,
-            "Items": {
-              "0": {
-                "Id": "Furniture_Crude_Torch",
-                "Quantity": 1,
-                "Durability": 0.0,
-                "MaxDurability": 0.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": -1
-        },
-        "EffectController": {},
-        "UIComponentList": {},
-        "HotbarInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 3,
-            "Items": {
-              "0": {
-                "Id": "Weapon_Club_Iron_Rusty",
-                "Quantity": 1,
-                "Durability": 81.0,
-                "MaxDurability": 81.0,
-                "OverrideDroppedItemAnimation": false
-              }
-            }
-          },
-          "ActiveSlot": 0
-        },
-        "MarkedEntitySupport": {},
-        "Transform": {
-          "Position": {
-            "X": 0.08831939162058688,
-            "Y": 3.0,
-            "Z": 2.8491145015076427
-          },
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 1.0177967548370361,
-            "Roll": 0.0
-          }
-        },
-        "EntityScale": {
-          "Scale": 1.0
-        },
-        "ModelRotateBoundingBox": {
-          "EnableRotation": false
-        },
-        "StorageInventory": {
-          "Inventory": {
-            "Id": "Empty"
-          }
-        },
-        "Velocity": {
-          "Velocity": {
-            "X": -0.8509542863779747,
-            "Y": 0.0,
-            "Z": -0.5252435327584678
-          }
-        },
-        "PrefabCopyable": {},
-        "Interactions": {
-          "Interactions": {
-            "Use": "*UseNPC"
-          },
-          "OverrideAll": false
-        },
-        "Model": {
-          "Model": {
-            "Id": "Skeleton_Frost_Fighter",
-            "Scale": 1.0,
-            "Static": false
-          }
-        },
-        "UUID": {
-          "UUID": {
-            "$binary": "GiqF8x1zNsONrGGNw/GVow==",
-            "$type": "04"
-          }
-        },
-        "EntityStats": {
-          "Version": 5,
-          "Stats": {
-            "Oxygen": {
-              "Id": "Oxygen",
-              "Value": 100.0
-            },
-            "Mana": {
-              "Id": "Mana",
-              "Value": 100.0
-            },
-            "Health": {
-              "Id": "Health",
-              "Value": 74.0,
-              "Modifiers": {
-                "NPC_Max": {
-                  "Id": "Static",
-                  "CalculationType": "Additive",
-                  "Amount": -26.0
-                }
-              }
-            },
-            "GlidingActive": {
-              "Id": "GlidingActive",
-              "Value": 0.0
-            },
-            "Immunity": {
-              "Id": "Immunity",
-              "Value": 0.0
-            },
-            "Stamina": {
-              "Id": "Stamina",
-              "Value": 10.0
-            },
-            "SignatureCharges": {
-              "Id": "SignatureCharges",
-              "Value": 0.0
-            },
-            "Ammo": {
-              "Id": "Ammo",
-              "Value": 0.0
-            },
-            "Unknown": {
-              "Id": "Unknown",
-              "Value": 0.0
-            },
-            "SignatureEnergy": {
-              "Id": "SignatureEnergy",
-              "Value": 0.0
-            },
-            "DeployablePreview": {
-              "Id": "DeployablePreview",
-              "Value": 0.0
-            },
-            "StaminaRegenDelay": {
-              "Id": "StaminaRegenDelay",
-              "Value": 0.0
-            },
-            "MagicCharges": {
-              "Id": "MagicCharges",
-              "Value": 0.0
-            }
-          }
-        },
-        "NPC": {
-          "Version": 5,
-          "UUID": {
-            "$binary": "GiqF8x1zNsONrGGNw/GVow==",
-            "$type": "04"
-          },
-          "Inventory": {
-            "Version": 4,
-            "ActiveHotbarSlot": 0,
-            "ActiveToolsSlot": -1,
-            "ActiveUtilitySlot": -1
-          },
-          "HvrPhs": 0.0,
-          "HvrHght": 0.0,
-          "MdlScl": 1.0,
-          "SpawnInstant": "0001-01-10T09:28:29.244720700Z",
-          "WorldgenId": 0,
-          "PathManager": {},
-          "LeashPos": {
-            "X": 261.5,
-            "Y": 81.0,
-            "Z": 229.5
-          },
-          "LeashHdg": -2.532566785812378,
-          "LeashPtch": 0.0,
-          "RoleName": "Skeleton_Frost_Fighter",
-          "ActiveMC": "Walk"
-        },
-        "ArmorInventory": {
-          "Inventory": {
-            "Id": "Simple",
-            "Capacity": 4,
-            "Items": {}
-          }
-        },
-        "HeadRotation": {
-          "Rotation": {
-            "Pitch": 0.0,
-            "Yaw": 1.0177967548370361,
+            "Yaw": 0.22091144323349,
             "Roll": 0.0
           }
         }
