@@ -1097,54 +1097,48 @@
       "Description": "Max health for the NPC"
     },
     "MaxSpeed": {
-      "Description": "The NPC's max speed",
-      "TypeHint": "Double",
-      "Value": 4
+      "Value": 4,
+      "Description": "The NPC's max speed"
     },
     "ViewRange": {
       "Value": 8,
-      "Description": "The view range of the NPC",
-      "TypeHint": "Double"
+      "Description": "The view range of the NPC"
     },
     "ViewSector": {
       "Value": 160,
-      "Description": "The view sector of the NPC",
-      "TypeHint": "Double"
+      "Description": "The view sector of the NPC"
     },
     "HearingRange": {
       "Value": 8,
-      "Description": "The hearing range of the NPC",
-      "TypeHint": "Double"
+      "Description": "The hearing range of the NPC"
     },
     "AbsoluteDetectionRange": {
       "Value": 2,
-      "Description": "The range at which an entity is guaranteed to be detected",
-      "TypeHint": "Double"
+      "Description": "The range at which an entity is guaranteed to be detected"
     },
     "WanderRadius": {
-      "Description": "The wander radius of the NPC",
-      "Value": 5
+      "Value": 5,
+      "Description": "The wander radius of the NPC"
     },
     "IdleWalkWeight": {
-      "Description": "The weight of the walk behavior",
-      "Value": 10
+      "Value": 10,
+      "Description": "The weight of the walk behavior"
     },
     "IdleRunWeight": {
-      "Description": "The weight of the run behavior",
-      "Value": 0
+      "Value": 0,
+      "Description": "The weight of the run behavior"
     },
     "IdleFlavorWeight": {
-      "Description": "The weight of the standalone idle vocalisation behavior",
-      "Value": 10
+      "Value": 10,
+      "Description": "The weight of the standalone idle vocalisation behavior"
     },
     "IdleAnimationWeight": {
-      "Description": "The weight of the animation behavior (with the NPC standing still)",
-      "Value": 20
+      "Value": 20,
+      "Description": "The weight of the animation behavior (with the NPC standing still)"
     },
     "AlertedRange": {
       "Value": 25,
-      "Description": "The alerted range of the NPC",
-      "TypeHint": "Double"
+      "Description": "The alerted range of the NPC"
     },
     "VoidFleeGoblinNearbyCount": {
       "Value": 1,
@@ -1158,16 +1152,15 @@
       "Description": "The range used to count nearby Goblins"
     },
     "VoidFleeDistance": {
-      "Description": "How far a Goblin will flee from nearby Void creatures. This should be higher than any detection range to avoid state loops",
-      "TypeHint": "Double",
-      "Value": 20
+      "Value": 20,
+      "Description": "How far a Goblin will flee from nearby Void creatures. This should be higher than any detection range to avoid state loops"
     },
     "VoidFleeDelay": {
-      "Description": "How long a Goblin will wait before starting to flee from Void creatures",
       "Value": [
         0.5,
         1
-      ]
+      ],
+      "Description": "How long a Goblin will wait before starting to flee from Void creatures"
     },
     "AlertedTimeout": {
       "Value": [
@@ -1177,21 +1170,18 @@
       "Description": "The time range after which an NPC will transition from alerted to combat"
     },
     "CombatMessageRange": {
-      "Description": "The range at which the NPC will send/receive combat messages",
-      "TypeHint": "Double",
-      "Value": 5
+      "Value": 5,
+      "Description": "The range at which the NPC will send/receive combat messages"
     },
     "CombatMessageTargetGroups": {
       "Value": [
         "Dungeon_Goblin_Pack"
       ],
-      "Description": "The NPC groups the combat message will be sent to Dungeon_Goblin_Pack: the stock Goblin group ('Goblin_*') never matches Dungeon_Goblin_* roles, so rallies were silently dropped.",
-      "TypeHint": "String"
+      "Description": "The NPC groups the combat message will be sent to Dungeon_Goblin_Pack: the stock Goblin group ('Goblin_*') never matches Dungeon_Goblin_* roles, so rallies were silently dropped."
     },
     "ClubAttack": {
-      "Description": "Basic melee root: the guardian 3-swing combo on the player two-handed Mace animation set (Root_NPC_Dungeon_Goblin_Mace_Attack).",
-      "TypeHint": "String",
-      "Value": "Root_NPC_Dungeon_Goblin_Mace_Attack"
+      "Value": "Root_NPC_Dungeon_Goblin_Mace_Attack",
+      "Description": "Basic melee root: the guardian 3-swing combo on the player two-handed Mace animation set (Root_NPC_Dungeon_Goblin_Mace_Attack)."
     },
     "SlamAttack": {
       "Value": "Root_NPC_Dungeon_Goblin_Mace_Slam",
@@ -1217,8 +1207,7 @@
     },
     "AttackDistance": {
       "Value": 3,
-      "Description": "The distance that the NPC will try maintaining to the target and attack it",
-      "TypeHint": "Double"
+      "Description": "The distance that the NPC will try maintaining to the target and attack it"
     },
     "AttackPauseRange": {
       "Value": [
@@ -1256,9 +1245,8 @@
       "Description": "Pause between attacks while carrying Dungeon_Goblin_Enraged (the scrapper's pack enrage). Replaces ClubOnlyAttackPauseRange for the 10 s buff."
     },
     "CombatMovingRelativeSpeed": {
-      "Description": "The combat speed as relative to max speed",
-      "TypeHint": "Double",
-      "Value": 0.7
+      "Value": 0.7,
+      "Description": "The combat speed as relative to max speed"
     },
     "ConfusedTimeRange": {
       "Value": [
@@ -1276,36 +1264,30 @@
     },
     "IsMemory": {
       "Value": true,
-      "Description": "Parameter IsMemory",
-      "TypeHint": "Boolean"
+      "Description": "Parameter IsMemory"
     },
     "MemoriesCategory": {
       "Value": "",
-      "Description": "Parameter MemoriesCategory",
-      "TypeHint": "String"
+      "Description": "Parameter MemoriesCategory"
     },
     "MemoriesNameOverride": {
       "Value": "",
-      "Description": "Parameter MemoriesNameOverride",
-      "TypeHint": "String"
+      "Description": "Parameter MemoriesNameOverride"
     },
     "MemoriesUnlockedBy": {
       "Value": "Kill",
-      "Description": "How the player records the memory, either Proximity or Kill.",
-      "TypeHint": "String"
+      "Description": "How the player records the memory, either Proximity or Kill."
     },
     "MemoriesKillRange": {
       "Value": 0,
-      "Description": "Radius in blocks in which the memory is recorded when the NPC dies. 0 uses the server default.",
-      "TypeHint": "Double"
+      "Description": "Radius in blocks in which the memory is recorded when the NPC dies. 0 uses the server default."
     },
     "KnockbackScale": {
-      "Description": "Parameter KnockbackScale",
-      "TypeHint": "Double",
-      "Value": 0.2
+      "Value": 0.2,
+      "Description": "Parameter KnockbackScale"
     },
     "DropList": {
-      "Value": "Empty",
+      "Value": "Gingerbread_Enemy",
       "Description": "Drop Items"
     }
   },

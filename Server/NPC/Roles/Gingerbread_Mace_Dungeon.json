@@ -27,6 +27,9 @@
     "NameTranslationKey": {
       "Value": "Gingerbread Slammer",
       "Description": "Translation key for NPC name display"
+    },
+    "Drop List": {
+      "Value": "Gingerbread_Boss_Loot"
     }
   }
 }

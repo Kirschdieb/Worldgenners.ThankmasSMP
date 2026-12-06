@@ -1,0 +1,25 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Gingerbread_Boss",
+  "Modify": {
+    "MaxHealth": 800,
+    "KnockbackScale": 0.1,
+    "IsMemory": false,
+    "MemoriesCategory": "Undead",
+    "MemoriesNameOverride": "Skeleton_Elite",
+    "NameTranslationKey": "Gingerbread Boss",
+    "ViewRange": 10,
+    "ViewSector": 270,
+    "HearingRange": 8,
+    "MaxSpeed": 5,
+    "AlertedRange": 45,
+    "_CombatConfig": "CAE_Gingerbread_Brute",
+    "Appearance": "Gingerbread_Brute"
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Skeleton_Elite.name",
+      "Description": "Translation key for the Skeleton Elite name."
+    }
+  }
+}
