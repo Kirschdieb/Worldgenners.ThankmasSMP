@@ -5548,14 +5548,14 @@
 			},
 			"Terrain.Biome-cff192cc-66bb-411e-ad43-e88237d7d79a":	{
 				"$Position":	{
-					"$x":	-3400,
-					"$y":	-4226
+					"$x":	-3545,
+					"$y":	-4500
 				}
 			},
 			"Max.Density-1bd769ae-39d9-48de-b061-ad06b3bd7cfc":	{
 				"$Position":	{
-					"$x":	-3178,
-					"$y":	-4218
+					"$x":	-3200,
+					"$y":	-4760
 				}
 			},
 			"Exported.Density-9822b336-0bd8-4a93-b79f-fc6f5c203375":	{
@@ -7012,8 +7012,8 @@
 			},
 			"Min.Density-b8564378-555d-47b8-bb5d-2fcad8431c86":	{
 				"$Position":	{
-					"$x":	-2371,
-					"$y":	-4263
+					"$x":	-2480,
+					"$y":	-4780
 				}
 			},
 			"Mix.Density-1a148e86-2d1f-4991-b71e-79010895b4ce":	{
@@ -12346,8 +12346,8 @@
 			},
 			"Imported.Density-6df7a1aa-8f53-4eb3-bebf-fd3039835f1f":	{
 				"$Position":	{
-					"$x":	-3178,
-					"$y":	-4060
+					"$x":	-2480,
+					"$y":	-4569
 				}
 			}
 		},
