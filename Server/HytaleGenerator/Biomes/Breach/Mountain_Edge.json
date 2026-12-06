@@ -5,7 +5,7 @@
 		"$NodeId":	"Terrain.Biome-f4f07f4f-e040-49d9-8933-35ff18ba1b09",
 		"Type":	"DAOTerrain",
 		"Density":	{
-			"$NodeId":	"Mix.Density-5d6fde54-b141-42ab-829f-e79c1feb1c3a",
+			"$NodeId":	"Mix.Density-6e0bf2c7-0460-4fdb-a173-b40bd9ddd172",
 			"Type":	"Mix",
 			"Skip":	false,
 			"Inputs":	[{
@@ -94,15 +94,15 @@
 								}]
 						}]
 				}, {
-					"$NodeId":	"Constant.Density-cf0b8511-9710-4628-9cba-65399f4d30e4",
+					"$NodeId":	"Constant.Density-5d9145ea-32e4-4d01-969c-e277769c0780",
 					"Type":	"Constant",
 					"Skip":	false,
-					"Value":	0
+					"Value":	-1
 				}, {
 					"$NodeId":	"Normalizer.Density-0fe7e008-2340-4f18-9942-c37b1bf171a2",
 					"Type":	"Normalizer",
 					"Skip":	false,
-					"FromMin":	-1.0,
+					"FromMin":	-1,
 					"FromMax":	0,
 					"ToMin":	0,
 					"ToMax":	1.0,
@@ -589,8 +589,8 @@
 			},
 			"Imported.Density-7c55c7b2-c7cb-49a4-81a2-df174b30d269":	{
 				"$Position":	{
-					"$x":	-1660,
-					"$y":	-4694
+					"$x":	-1108,
+					"$y":	-4449
 				}
 			},
 			"FieldFunction.MaterialProvider-e09da020-5b52-4277-b1a9-43b8f320c6c3":	{
@@ -665,26 +665,37 @@
 					"$y":	-1061
 				}
 			},
-			"Mix.Density-5d6fde54-b141-42ab-829f-e79c1feb1c3a":	{
-				"$Position":	{
-					"$x":	-2900,
-					"$y":	-4917
-				}
-			},
-			"Constant.Density-cf0b8511-9710-4628-9cba-65399f4d30e4":	{
-				"$Position":	{
-					"$x":	-2140,
-					"$y":	-4900
-				}
-			},
 			"Normalizer.Density-0fe7e008-2340-4f18-9942-c37b1bf171a2":	{
 				"$Position":	{
-					"$x":	-2263,
-					"$y":	-4694
+					"$x":	-1707,
+					"$y":	-4449
+				}
+			},
+			"Constant.Density-5d9145ea-32e4-4d01-969c-e277769c0780":	{
+				"$Position":	{
+					"$x":	-1640,
+					"$y":	-4680
+				}
+			},
+			"Constant.Density-8bdec7c8-62aa-4deb-9183-6e6a65448229":	{
+				"$Position":	{
+					"$x":	-1625,
+					"$y":	-4898
+				}
+			},
+			"Mix.Density-6e0bf2c7-0460-4fdb-a173-b40bd9ddd172":	{
+				"$Position":	{
+					"$x":	-2900,
+					"$y":	-4945
 				}
 			}
 		},
-		"$FloatingNodes":	[],
+		"$FloatingNodes":	[{
+				"$NodeId":	"Constant.Density-8bdec7c8-62aa-4deb-9183-6e6a65448229",
+				"Type":	"Constant",
+				"Skip":	false,
+				"Value":	0.0
+			}],
 		"$Links":	{
 		},
 		"$Groups":	[{

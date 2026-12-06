@@ -92,9 +92,9 @@
 																	"Skip":	false,
 																	"Scale":	{
 																		"$NodeId":	"Decimal.Vector3d-bccb3296-825a-4093-80b3-2e1148e9fe6d",
-																		"X":	110.0,
-																		"Y":	110.0,
-																		"Z":	110.0
+																		"X":	140.0,
+																		"Y":	140.0,
+																		"Z":	140.0
 																	},
 																	"Positions":	{
 																		"$NodeId":	"Jitter2d.Positions-2fabfa9d-7e46-48d4-99bb-0a2bfb66a686",
