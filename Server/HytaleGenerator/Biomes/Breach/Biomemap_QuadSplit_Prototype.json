@@ -1488,26 +1488,30 @@
 			}
 		},
 		"$FloatingNodes":	[{
-				"$NodeId":	"Scaler.Positions-0582056e-bf0a-468c-8416-a2e2ab10a6c2",
-				"Type":	"Scaler",
+				"$NodeId":	"List.Positions-0d222435-0a38-41c3-83ea-1bef3bd848ea",
+				"Type":	"List",
 				"Skip":	false,
-				"Scale":	{
-					"$NodeId":	"Decimal.Vector3d-8cfab452-3ba6-46c0-bc08-dddd182ff116",
-					"X":	400.0,
-					"Y":	1.0,
-					"Z":	400.0
-				},
-				"Positions":	{
-					"$NodeId":	"Jitter2d.Positions-0808fdbd-7096-4cb3-9e77-47665cb2753b",
-					"Type":	"Jitter2d",
-					"Skip":	false,
-					"Magnitude":	0.3,
-					"Positions":	{
-						"$NodeId":	"TriangularGrid2d.Positions-2dbe45b9-3ce7-4407-b44f-4f67a7adfb3b",
-						"Type":	"TriangularGrid2d",
-						"Skip":	false
-					}
-				}
+				"Positions":	[{
+						"$NodeId":	"Decimal.Vector3d-64965670-1546-4ad2-91f8-33d8b87a3786",
+						"X":	500.0,
+						"Y":	0.0,
+						"Z":	500.0
+					}, {
+						"$NodeId":	"Decimal.Vector3d-2c34b79f-3a4f-41ca-a8d2-49d3373d0cd0",
+						"X":	500.0,
+						"Y":	0.0,
+						"Z":	-500.0
+					}, {
+						"$NodeId":	"Decimal.Vector3d-070d0cf7-1b79-4aa1-a5f4-3302ce776897",
+						"X":	-500.0,
+						"Y":	0.0,
+						"Z":	500.0
+					}, {
+						"$NodeId":	"Decimal.Vector3d-dd7dc8cf-5cdf-4dc0-93b1-cb4eec2c0d07",
+						"X":	-500.0,
+						"Y":	0.0,
+						"Z":	-500.0
+					}]
 			}, {
 				"$NodeId":	"Material-76b20791-3438-4a3d-8130-30d1bc57b59e",
 				"Solid":	"Rock_Stone",
