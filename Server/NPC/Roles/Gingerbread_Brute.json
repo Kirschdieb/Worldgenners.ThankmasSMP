@@ -1,0 +1,23 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Gingerbread_Brute",
+  "Modify": {
+    "DropList": "Drop_Skeleton_Elite",
+    "MaxHealth": 500,
+    "KnockbackScale": 0.1,
+    "NameTranslationKey": "Gingerbread Brute",
+    "ViewRange": 10,
+    "ViewSector": 270,
+    "HearingRange": 8,
+    "MaxSpeed": 5,
+    "AlertedRange": 45,
+    "_CombatConfig": "CAE_Skeleton_Elite_Phase_2",
+    "Appearance": "Gingerbread_Brute"
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "Gingerbread Elite",
+      "Description": "Translation key for the Skeleton Elite name."
+    }
+  }
+}
