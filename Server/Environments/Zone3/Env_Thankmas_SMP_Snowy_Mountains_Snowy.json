@@ -12,27 +12,27 @@
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Zone3_Snow_Storm",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Zone3_Snow",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Thankmas_Hub_Aurora",
-        "Weight": 15
+        "Weight": 30
       }
     ],
     "1": [
@@ -42,27 +42,27 @@
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Zone3_Snow_Storm",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Zone3_Snow",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Thankmas_Hub_Aurora",
-        "Weight": 15
+        "Weight": 30
       }
     ],
     "2": [
@@ -72,27 +72,27 @@
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Zone3_Snow_Storm",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Zone3_Snow",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Thankmas_Hub_Aurora",
-        "Weight": 15
+        "Weight": 30
       }
     ],
     "3": [
@@ -102,11 +102,11 @@
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -122,7 +122,7 @@
       },
       {
         "WeatherId": "Thankmas_Hub_Aurora",
-        "Weight": 15
+        "Weight": 30
       }
     ],
     "4": [
@@ -132,11 +132,11 @@
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 15
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -162,11 +162,11 @@
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 15
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -192,11 +192,11 @@
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -218,15 +218,15 @@
     "7": [
       {
         "WeatherId": "Zone3_Cloudy_Medium",
-        "Weight": 20
+        "Weight": 5
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -248,15 +248,15 @@
     "8": [
       {
         "WeatherId": "Zone3_Cloudy_Medium",
-        "Weight": 20
+        "Weight": 5
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -278,15 +278,15 @@
     "9": [
       {
         "WeatherId": "Zone3_Cloudy_Medium",
-        "Weight": 20
+        "Weight": 5
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -308,15 +308,15 @@
     "10": [
       {
         "WeatherId": "Zone3_Cloudy_Medium",
-        "Weight": 20
+        "Weight": 5
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -338,15 +338,15 @@
     "11": [
       {
         "WeatherId": "Zone3_Cloudy_Medium",
-        "Weight": 20
+        "Weight": 5
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -368,15 +368,15 @@
     "12": [
       {
         "WeatherId": "Zone3_Cloudy_Medium",
-        "Weight": 20
+        "Weight": 5
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -398,15 +398,15 @@
     "13": [
       {
         "WeatherId": "Zone3_Cloudy_Medium",
-        "Weight": 20
+        "Weight": 5
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -428,15 +428,15 @@
     "14": [
       {
         "WeatherId": "Zone3_Cloudy_Medium",
-        "Weight": 20
+        "Weight": 5
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -458,15 +458,15 @@
     "15": [
       {
         "WeatherId": "Zone3_Cloudy_Medium",
-        "Weight": 20
+        "Weight": 5
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -488,15 +488,15 @@
     "16": [
       {
         "WeatherId": "Zone3_Cloudy_Medium",
-        "Weight": 20
+        "Weight": 5
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 15
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -518,15 +518,15 @@
     "17": [
       {
         "WeatherId": "Zone3_Cloudy_Medium",
-        "Weight": 20
+        "Weight": 5
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 15
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -552,11 +552,11 @@
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 15
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -582,11 +582,11 @@
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -602,7 +602,7 @@
       },
       {
         "WeatherId": "Thankmas_Hub_Aurora",
-        "Weight": 15
+        "Weight": 30
       }
     ],
     "20": [
@@ -612,11 +612,11 @@
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
@@ -632,7 +632,7 @@
       },
       {
         "WeatherId": "Thankmas_Hub_Aurora",
-        "Weight": 15
+        "Weight": 30
       }
     ],
     "21": [
@@ -642,27 +642,27 @@
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Zone3_Snow_Storm",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Zone3_Snow",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Thankmas_Hub_Aurora",
-        "Weight": 15
+        "Weight": 30
       }
     ],
     "22": [
@@ -672,27 +672,27 @@
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Zone3_Snow_Storm",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Zone3_Snow",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Thankmas_Hub_Aurora",
-        "Weight": 15
+        "Weight": 30
       }
     ],
     "23": [
@@ -702,27 +702,27 @@
       },
       {
         "WeatherId": "Zone1_Gully",
-        "Weight": 10
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Northern_Lights",
-        "Weight": 15
+        "Weight": 5
       },
       {
         "WeatherId": "Zone3_Snow_Heavy",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Zone3_Snow_Storm",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Zone3_Snow",
-        "Weight": 20
+        "Weight": 10
       },
       {
         "WeatherId": "Thankmas_Hub_Aurora",
-        "Weight": 15
+        "Weight": 30
       }
     ]
   }

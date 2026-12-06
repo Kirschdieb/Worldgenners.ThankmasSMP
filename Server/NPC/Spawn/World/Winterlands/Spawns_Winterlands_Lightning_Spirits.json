@@ -1,13 +1,12 @@
 {
   "Environments": [
-    "Env_Thankmas_SMP_Snowy_Mountains_Snowy",
-    "Env_Thankmas_SMP_Snowy_Mountains"
+    "Env_Thankmas_SMP_Snowy_Mountains_Snowy"
   ],
   "NPCs": [
     {
       "Weight": 5,
       "SpawnBlockSet": "Soil",
-      "Id": "Spirit_Frost",
+      "Id": "Spirit_Thunder",
       "Flock": "One_Or_Two"
     }
   ]
