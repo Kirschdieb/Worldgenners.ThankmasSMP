@@ -1,0 +1,37 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Ingredient_Ice_Essence",
+          "QuantityMin": 5,
+          "QuantityMax": 12
+        }
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Food_Candy_Cane",
+          "QuantityMin": 5,
+          "QuantityMax": 12
+        }
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Gingerbread",
+          "QuantityMin": 25,
+          "QuantityMax": 50
+        }
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "PortalKey_Christmas_Breach"
+        }
+      }
+    ]
+  }
+}

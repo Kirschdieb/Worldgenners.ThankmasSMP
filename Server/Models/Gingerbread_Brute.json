@@ -347,7 +347,7 @@
           "Animation": "NPC/Undead/Skeleton_Elite/Animations/Damage/Death2.blockyanim",
           "Looping": false,
           "SoundEventId": "SFX_Skeleton_Praetorian_Death_1",
-          "Speed": 0.7
+          "Speed": 0.5
         }
       ]
     },
@@ -438,18 +438,8 @@
   "RandomAttachmentSets": {
     "Sword": {
       "Sword": {
-        "Model": "NPC/Undead/Skeleton_Elite/Models/Weapons/Sword/Elite_Sword_Back.blockymodel",
-        "Texture": "NPC/Undead/Skeleton_Elite/Models/Weapons/Sword/Elite_Texture.png"
-      }
-    },
-    "Shield": {
-      "None": {
-        "Weight": 1
-      },
-      "Shield": {
-        "Model": "NPC/Undead/Skeleton_Elite/Models/Weapons/Shield/Elite_Shield_Back.blockymodel",
-        "Texture": "NPC/Undead/Skeleton_Elite/Models/Weapons/Shield/Elite_Shield_Texture.png",
-        "Weight": 0
+        "Model": "Items/Weapons/SC_Shortbow/GoldenFestive_Bow.blockymodel",
+        "Texture": "Items/Weapons/SC_Shortbow/GoldenFestive_Bow_texture.png"
       }
     }
   },
