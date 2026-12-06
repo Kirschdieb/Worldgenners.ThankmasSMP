@@ -2011,7 +2011,7 @@
 						"$NodeId":	"Normalizer.Density-a8efe1c6-8c14-408b-82b0-4c59ac2872fd",
 						"Type":	"Normalizer",
 						"Skip":	false,
-						"FromMin":	-0.1,
+						"FromMin":	-0.3,
 						"FromMax":	0.0,
 						"ToMin":	0.0,
 						"ToMax":	1.0,
@@ -5565,20 +5565,6 @@
 			"ExportAs":	"Spawn_Tint",
 			"Skip":	false,
 			"Inputs":	[{
-					"$NodeId":	"Normalizer.Density-6db28801-9c99-4438-9a5a-1a6a5bac0b67",
-					"Type":	"Normalizer",
-					"Skip":	false,
-					"FromMin":	-2.0,
-					"FromMax":	1.0,
-					"ToMin":	-0.4,
-					"ToMax":	0.0,
-					"Inputs":	[{
-							"$NodeId":	"Imported.Density-139b88e8-0f92-43a2-b266-f6df9578e2f3",
-							"Type":	"Imported",
-							"Skip":	false,
-							"Name":	"Spawn_Center"
-						}]
-				}, {
 					"$NodeId":	"Imported.Density-89985393-1723-4165-bddb-3778bc46f0df",
 					"Type":	"Imported",
 					"Skip":	false,
@@ -5625,7 +5611,7 @@
 				"Range":	{
 					"$NodeId":	"Decimal.Range-a23c3548-cb62-4405-af29-8a0df93d0f3e",
 					"MinInclusive":	-3.0,
-					"MaxExclusive":	-0.1
+					"MaxExclusive":	-0.3
 				}
 			}, {
 				"$NodeId":	"Delimiter.DensityDelimited.TintProvider-c2dacddc-e0bb-4fac-82f9-2084c3ca59c8",
@@ -5637,8 +5623,8 @@
 				},
 				"Range":	{
 					"$NodeId":	"Decimal.Range-c0d3d5b8-7549-4252-9e2e-152ea519da70",
-					"MinInclusive":	-0.1,
-					"MaxExclusive":	-0.05
+					"MinInclusive":	-0.3,
+					"MaxExclusive":	-0.25
 				}
 			}, {
 				"$NodeId":	"Delimiter.DensityDelimited.TintProvider-18111aeb-05f8-46b8-8be9-877b7688af0f",
@@ -5650,7 +5636,7 @@
 				},
 				"Range":	{
 					"$NodeId":	"Decimal.Range-8d39d644-a760-47ab-9256-beabf7ab9044",
-					"MinInclusive":	-0.05,
+					"MinInclusive":	-0.25,
 					"MaxExclusive":	0.0
 				}
 			}, {
@@ -5663,7 +5649,7 @@
 				},
 				"Range":	{
 					"$NodeId":	"Decimal.Range-5d7914fb-3a44-49f8-a453-b65f5d5b283a",
-					"MinInclusive":	0.0,
+					"MinInclusive":	-0.2,
 					"MaxExclusive":	3.0
 				}
 			}]
@@ -7612,18 +7598,6 @@
 					"$y":	6470
 				}
 			},
-			"Runtime-e811daf7-c95f-47f3-9043-bb95792a18b0":	{
-				"$Position":	{
-					"$x":	18300,
-					"$y":	10354
-				}
-			},
-			"Imported.PropDistribution-46dbe150-a669-454c-8113-1e8b7c45b21f":	{
-				"$Position":	{
-					"$x":	19052,
-					"$y":	10430
-				}
-			},
 			"Runtime-62e473d2-e262-4d95-8967-006c689adb64":	{
 				"$Position":	{
 					"$x":	9494,
@@ -8630,6 +8604,18 @@
 				"$Position":	{
 					"$x":	2667,
 					"$y":	16825
+				}
+			},
+			"Runtime-b0dcebf3-9534-4511-8434-17ca4b63d212":	{
+				"$Position":	{
+					"$x":	-17203,
+					"$y":	15909
+				}
+			},
+			"Imported.PropDistribution-0bd89123-2d54-4da1-8795-d4695405a2f4":	{
+				"$Position":	{
+					"$x":	-16467,
+					"$y":	15989
 				}
 			},
 			"Runtime-f7a904ea-d63b-4cdb-a86c-9089a60f1f49":	{
@@ -11950,6 +11936,18 @@
 					"$y":	40952
 				}
 			},
+			"Runtime-e811daf7-c95f-47f3-9043-bb95792a18b0":	{
+				"$Position":	{
+					"$x":	18300,
+					"$y":	10354
+				}
+			},
+			"Imported.PropDistribution-46dbe150-a669-454c-8113-1e8b7c45b21f":	{
+				"$Position":	{
+					"$x":	19052,
+					"$y":	10430
+				}
+			},
 			"DensityDelimited.EnvironmentProvider-98c24850-3a9d-4368-98eb-ab026946d015":	{
 				"$Position":	{
 					"$x":	-1223,
@@ -12357,21 +12355,23 @@
 					"$x":	12257,
 					"$y":	-203
 				}
-			},
-			"Runtime-b0dcebf3-9534-4511-8434-17ca4b63d212":	{
-				"$Position":	{
-					"$x":	-17203,
-					"$y":	15909
-				}
-			},
-			"Imported.PropDistribution-0bd89123-2d54-4da1-8795-d4695405a2f4":	{
-				"$Position":	{
-					"$x":	-16467,
-					"$y":	15989
-				}
 			}
 		},
 		"$FloatingNodes":	[{
+				"$NodeId":	"Normalizer.Density-6db28801-9c99-4438-9a5a-1a6a5bac0b67",
+				"Type":	"Normalizer",
+				"Skip":	false,
+				"FromMin":	-2.0,
+				"FromMax":	1.0,
+				"ToMin":	-0.6,
+				"ToMax":	0.0,
+				"Inputs":	[{
+						"$NodeId":	"Imported.Density-139b88e8-0f92-43a2-b266-f6df9578e2f3",
+						"Type":	"Imported",
+						"Skip":	false,
+						"Name":	"Spawn_Center"
+					}]
+			}, {
 				"$NodeId":	"Mix.Density-c3f5b8a7-8501-4feb-be75-e148de8386fc",
 				"Type":	"Mix",
 				"Skip":	false,
