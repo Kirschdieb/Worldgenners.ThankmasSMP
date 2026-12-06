@@ -683,14 +683,14 @@
       "x": -2,
       "y": 1,
       "z": 0,
-      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorIn",
+      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorOut",
       "rotation": 3
     },
     {
       "x": -2,
       "y": 2,
       "z": 0,
-      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorIn",
+      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorOut",
       "filler": 1024,
       "rotation": 3
     },
@@ -754,14 +754,14 @@
       "x": -2,
       "y": 1,
       "z": 1,
-      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorOut",
+      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorIn",
       "rotation": 1
     },
     {
       "x": -2,
       "y": 2,
       "z": 1,
-      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorOut",
+      "name": "*Festive_Gingerbread_Door_State_Definitions_CloseDoorIn",
       "filler": 1024,
       "rotation": 1
     },
@@ -7409,6 +7409,439 @@
       "z": 5,
       "name": "Empty",
       "level": 0
+    }
+  ],
+  "entities": [
+    {
+      "Components": {
+        "UtilityInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 2,
+            "Items": {
+              "0": {
+                "Id": "Furniture_Crude_Torch",
+                "Quantity": 1,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": -1
+        },
+        "EffectController": {},
+        "UIComponentList": {},
+        "HotbarInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 3,
+            "Items": {
+              "0": {
+                "Id": "Food_Candy_Cane",
+                "Quantity": 1,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": 0
+        },
+        "MarkedEntitySupport": {},
+        "Transform": {
+          "Position": {
+            "X": 1.971982757665188,
+            "Y": 1.0,
+            "Z": 0.29078704094363417
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 1.2187492847442627,
+            "Roll": 0.0
+          }
+        },
+        "ModelRotateBoundingBox": {
+          "EnableRotation": false
+        },
+        "StorageInventory": {
+          "Inventory": {
+            "Id": "Empty"
+          }
+        },
+        "Velocity": {
+          "Velocity": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        "PrefabCopyable": {},
+        "Interactions": {
+          "Interactions": {
+            "Use": "*UseNPC"
+          },
+          "OverrideAll": false
+        },
+        "Model": {
+          "Model": {
+            "Id": "Gingerbread_Man",
+            "Scale": 0.9058135747909546,
+            "Static": false
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "AVfGLez+Mb25ug/dmq6KsA==",
+            "$type": "04"
+          }
+        },
+        "EntityStats": {
+          "Version": 5,
+          "Stats": {
+            "Oxygen": {
+              "Id": "Oxygen",
+              "Value": 100.0
+            },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
+            "Mana": {
+              "Id": "Mana",
+              "Value": 100.0
+            },
+            "Health": {
+              "Id": "Health",
+              "Value": 61.0,
+              "Modifiers": {
+                "NPC_Max": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": -39.0
+                }
+              }
+            },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
+            "GlidingActive": {
+              "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
+              "Value": 0.0
+            },
+            "Immunity": {
+              "Id": "Immunity",
+              "Value": 0.0
+            },
+            "Stamina": {
+              "Id": "Stamina",
+              "Value": 10.0
+            },
+            "SignatureCharges": {
+              "Id": "SignatureCharges",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
+            },
+            "Ammo": {
+              "Id": "Ammo",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
+              "Value": 0.0
+            },
+            "Unknown": {
+              "Id": "Unknown",
+              "Value": 0.0
+            },
+            "SignatureEnergy": {
+              "Id": "SignatureEnergy",
+              "Value": 0.0
+            },
+            "DeployablePreview": {
+              "Id": "DeployablePreview",
+              "Value": 0.0
+            },
+            "StaminaRegenDelay": {
+              "Id": "StaminaRegenDelay",
+              "Value": 0.0
+            },
+            "MagicCharges": {
+              "Id": "MagicCharges",
+              "Value": 0.0
+            }
+          }
+        },
+        "NPC": {
+          "Version": 5,
+          "UUID": {
+            "$binary": "AVfGLez+Mb25ug/dmq6KsA==",
+            "$type": "04"
+          },
+          "Inventory": {
+            "Version": 4,
+            "ActiveHotbarSlot": 0,
+            "ActiveToolsSlot": -1,
+            "ActiveUtilitySlot": -1
+          },
+          "HvrPhs": 0.0,
+          "HvrHght": 0.0,
+          "MdlScl": 0.9058135747909546,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
+          "WorldgenId": 0,
+          "PathManager": {},
+          "LeashPos": {
+            "X": -84.75897216796875,
+            "Y": 81.11,
+            "Z": -36.22534942626953
+          },
+          "LeashHdg": 2.48075270652771,
+          "LeashPtch": 0.0,
+          "RoleName": "Gingerbread_Mage",
+          "ActiveMC": "Walk"
+        },
+        "ArmorInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 4,
+            "Items": {}
+          }
+        },
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 1.2187492847442627,
+            "Roll": 0.0
+          }
+        }
+      }
+    },
+    {
+      "Components": {
+        "UtilityInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 2,
+            "Items": {
+              "0": {
+                "Id": "Furniture_Crude_Torch",
+                "Quantity": 1,
+                "Durability": 0.0,
+                "MaxDurability": 0.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": -1
+        },
+        "EffectController": {},
+        "UIComponentList": {},
+        "HotbarInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 3,
+            "Items": {
+              "0": {
+                "Id": "SweetChristmas_Sword",
+                "Quantity": 1,
+                "Durability": 500.0,
+                "MaxDurability": 500.0,
+                "OverrideDroppedItemAnimation": false
+              }
+            }
+          },
+          "ActiveSlot": 0
+        },
+        "MarkedEntitySupport": {},
+        "Transform": {
+          "Position": {
+            "X": 3.200404633493264,
+            "Y": 2.0,
+            "Z": 3.537937337101013
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": -2.0070812702178955,
+            "Roll": 0.0
+          }
+        },
+        "ModelRotateBoundingBox": {
+          "EnableRotation": false
+        },
+        "StorageInventory": {
+          "Inventory": {
+            "Id": "Empty"
+          }
+        },
+        "Velocity": {
+          "Velocity": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        "PrefabCopyable": {},
+        "Interactions": {
+          "Interactions": {
+            "Use": "*UseNPC"
+          },
+          "OverrideAll": false
+        },
+        "Model": {
+          "Model": {
+            "Id": "Gingerbread_Man",
+            "Scale": 1.0122196674346924,
+            "Static": false
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "QBZBEIbJMCus28zOWRIG3Q==",
+            "$type": "04"
+          }
+        },
+        "EntityStats": {
+          "Version": 5,
+          "Stats": {
+            "Oxygen": {
+              "Id": "Oxygen",
+              "Value": 100.0
+            },
+            "TB_AmmoType_Ice": {
+              "Id": "TB_AmmoType_Ice",
+              "Value": 0.0
+            },
+            "Mana": {
+              "Id": "Mana",
+              "Value": 100.0
+            },
+            "Health": {
+              "Id": "Health",
+              "Value": 74.0,
+              "Modifiers": {
+                "NPC_Max": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": -26.0
+                }
+              }
+            },
+            "TB_AmmoType_Crystaline": {
+              "Id": "TB_AmmoType_Crystaline",
+              "Value": 0.0
+            },
+            "GlidingActive": {
+              "Id": "GlidingActive",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Electro": {
+              "Id": "TB_AmmoType_Electro",
+              "Value": 0.0
+            },
+            "Immunity": {
+              "Id": "Immunity",
+              "Value": 0.0
+            },
+            "Stamina": {
+              "Id": "Stamina",
+              "Value": 10.0
+            },
+            "SignatureCharges": {
+              "Id": "SignatureCharges",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Aqua": {
+              "Id": "TB_AmmoType_Aqua",
+              "Value": 0.0
+            },
+            "Ammo": {
+              "Id": "Ammo",
+              "Value": 0.0
+            },
+            "TB_AmmoType_Fire": {
+              "Id": "TB_AmmoType_Fire",
+              "Value": 0.0
+            },
+            "Unknown": {
+              "Id": "Unknown",
+              "Value": 0.0
+            },
+            "SignatureEnergy": {
+              "Id": "SignatureEnergy",
+              "Value": 0.0,
+              "Modifiers": {
+                "*Weapon_0": {
+                  "Id": "Static",
+                  "CalculationType": "Additive",
+                  "Amount": 20.0
+                }
+              }
+            },
+            "DeployablePreview": {
+              "Id": "DeployablePreview",
+              "Value": 0.0
+            },
+            "StaminaRegenDelay": {
+              "Id": "StaminaRegenDelay",
+              "Value": 0.0
+            },
+            "MagicCharges": {
+              "Id": "MagicCharges",
+              "Value": 0.0
+            }
+          }
+        },
+        "NPC": {
+          "Version": 5,
+          "UUID": {
+            "$binary": "QBZBEIbJMCus28zOWRIG3Q==",
+            "$type": "04"
+          },
+          "Inventory": {
+            "Version": 4,
+            "ActiveHotbarSlot": 0,
+            "ActiveToolsSlot": -1,
+            "ActiveUtilitySlot": -1
+          },
+          "HvrPhs": 0.0,
+          "HvrHght": 0.0,
+          "MdlScl": 1.0122196674346924,
+          "SpawnInstant": "0001-01-01T07:00:00Z",
+          "WorldgenId": 0,
+          "PathManager": {},
+          "LeashPos": {
+            "X": -85.09432983398438,
+            "Y": 83.44759307861328,
+            "Z": -33.06770324707031
+          },
+          "LeashHdg": -0.25924575328826904,
+          "LeashPtch": 0.0,
+          "RoleName": "Gingerbread_Fighter",
+          "ActiveMC": "Walk"
+        },
+        "ArmorInventory": {
+          "Inventory": {
+            "Id": "Simple",
+            "Capacity": 4,
+            "Items": {}
+          }
+        },
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": -2.0070815086364746,
+            "Roll": 0.0
+          }
+        }
+      }
     }
   ]
 }

@@ -58,6 +58,7 @@
 																	"Positions":	{
 																		"$NodeId":	"Scaler.Positions-0582056e-bf0a-468c-8416-a2e2ab10a6c2",
 																		"Type":	"Scaler",
+																		"ExportAs":	"Biome_Center",
 																		"Skip":	false,
 																		"Scale":	{
 																			"$NodeId":	"Decimal.Vector3d-8cfab452-3ba6-46c0-bc08-dddd182ff116",
@@ -143,11 +144,11 @@
 																			"$NodeId":	"FastGradientWarp.Density-c95ddfa1-2b6d-43a7-801a-5d75c717b698",
 																			"Type":	"FastGradientWarp",
 																			"Skip":	false,
-																			"WarpScale":	100,
+																			"WarpScale":	100.0,
 																			"WarpPersistence":	0.5,
 																			"WarpLacunarity":	2.0,
 																			"WarpOctaves":	4,
-																			"WarpFactor":	100,
+																			"WarpFactor":	100.0,
 																			"Seed":	"A",
 																			"Inputs":	[{
 																					"$NodeId":	"Anchor.Density-8f583831-6897-48e5-9b5e-33f8f792c39e",
@@ -569,6 +570,12 @@
 				"$Position":	{
 					"$x":	4915,
 					"$y":	-402
+				}
+			},
+			"FastGradientWarp.Density-c95ddfa1-2b6d-43a7-801a-5d75c717b698":	{
+				"$Position":	{
+					"$x":	5444,
+					"$y":	-429
 				}
 			},
 			"Anchor.Density-8f583831-6897-48e5-9b5e-33f8f792c39e":	{
@@ -1103,12 +1110,6 @@
 				"$Position":	{
 					"$x":	8310,
 					"$y":	-12894
-				}
-			},
-			"FastGradientWarp.Density-c95ddfa1-2b6d-43a7-801a-5d75c717b698":	{
-				"$Position":	{
-					"$x":	5444,
-					"$y":	-429
 				}
 			}
 		},
