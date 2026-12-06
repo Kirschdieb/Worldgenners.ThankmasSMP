@@ -3,7 +3,7 @@
   "blockIdVersion": 11,
   "anchorX": 6,
   "anchorY": 1,
-  "anchorZ": 4,
+  "anchorZ": 1,
   "blocks": [
     {
       "x": -30,
@@ -1865,6 +1865,13 @@
     },
     {
       "x": -17,
+      "y": 20,
+      "z": -5,
+      "name": "Wood_Windwillow_Trunk_Half",
+      "rotation": 7
+    },
+    {
+      "x": -17,
       "y": 21,
       "z": -5,
       "name": "Wood_Windwillow_Trunk_Full",
@@ -2728,6 +2735,12 @@
     },
     {
       "x": -16,
+      "y": 28,
+      "z": 13,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": -16,
       "y": 1,
       "z": 14,
       "name": "Rock_Stone"
@@ -2773,6 +2786,12 @@
       "y": 28,
       "z": 14,
       "name": "Rock_Stone"
+    },
+    {
+      "x": -16,
+      "y": 29,
+      "z": 14,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": -16,
@@ -3127,6 +3146,13 @@
     },
     {
       "x": -15,
+      "y": 17,
+      "z": -4,
+      "name": "Wood_Windwillow_Trunk_Half",
+      "rotation": 7
+    },
+    {
+      "x": -15,
       "y": 18,
       "z": -4,
       "name": "Wood_Windwillow_Trunk_Full",
@@ -3155,6 +3181,13 @@
       "y": 28,
       "z": -4,
       "name": "Plant_Leaves_Windwillow"
+    },
+    {
+      "x": -15,
+      "y": 17,
+      "z": -3,
+      "name": "Wood_Windwillow_Trunk_Half",
+      "rotation": 7
     },
     {
       "x": -15,
@@ -3212,14 +3245,6 @@
     },
     {
       "x": -15,
-      "y": 24,
-      "z": 2,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 9
-    },
-    {
-      "x": -15,
       "y": 25,
       "z": 2,
       "name": "Rock_Stone"
@@ -3248,14 +3273,6 @@
       "y": 3,
       "z": 3,
       "name": "Rock_Stone"
-    },
-    {
-      "x": -15,
-      "y": 24,
-      "z": 3,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 9
     },
     {
       "x": -15,
@@ -4109,7 +4126,7 @@
       "x": -15,
       "y": 2,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -15,
@@ -4145,19 +4162,19 @@
       "x": -15,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -15,
       "y": 2,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -15,
       "y": 3,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -15,
@@ -4175,19 +4192,19 @@
       "x": -15,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -15,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -15,
       "y": 3,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -15,
@@ -4205,7 +4222,7 @@
       "x": -15,
       "y": 3,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -15,
@@ -4556,14 +4573,6 @@
     },
     {
       "x": -14,
-      "y": 24,
-      "z": 1,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 9
-    },
-    {
-      "x": -14,
       "y": 25,
       "z": 1,
       "name": "Rock_Stone"
@@ -4573,14 +4582,6 @@
       "y": 26,
       "z": 1,
       "name": "Rock_Stone"
-    },
-    {
-      "x": -14,
-      "y": 23,
-      "z": 2,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 9
     },
     {
       "x": -14,
@@ -4621,14 +4622,6 @@
     },
     {
       "x": -14,
-      "y": 23,
-      "z": 3,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 9
-    },
-    {
-      "x": -14,
       "y": 24,
       "z": 3,
       "name": "Rock_Stone"
@@ -4663,14 +4656,6 @@
       "y": 3,
       "z": 4,
       "name": "Rock_Stone"
-    },
-    {
-      "x": -14,
-      "y": 23,
-      "z": 4,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 9
     },
     {
       "x": -14,
@@ -5733,7 +5718,7 @@
       "x": -14,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -14,
@@ -5773,6 +5758,21 @@
     },
     {
       "x": -14,
+      "y": 24,
+      "z": 19,
+      "name": "Rock_Ice_Stalactite_Large",
+      "filler": 31744,
+      "rotation": 8
+    },
+    {
+      "x": -14,
+      "y": 25,
+      "z": 19,
+      "name": "Rock_Ice_Stalactite_Large",
+      "rotation": 8
+    },
+    {
+      "x": -14,
       "y": 26,
       "z": 19,
       "name": "Rock_Stone"
@@ -5787,19 +5787,19 @@
       "x": -14,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -14,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -14,
       "y": 3,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -14,
@@ -5829,7 +5829,7 @@
       "x": -14,
       "y": 3,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -14,
@@ -5936,27 +5936,6 @@
     },
     {
       "x": -13,
-      "y": 15,
-      "z": -8,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -13,
-      "y": 16,
-      "z": -8,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -13,
-      "y": 17,
-      "z": -8,
-      "name": "Soil_Snow_Half",
-      "support": 15
-    },
-    {
-      "x": -13,
       "y": 25,
       "z": -8,
       "name": "Wood_Windwillow_Trunk_Full",
@@ -5985,9 +5964,7 @@
       "x": -13,
       "y": 9,
       "z": -7,
-      "name": "Wood_Windwillow_Trunk_Stairs",
-      "support": 15,
-      "rotation": 9
+      "name": "Wood_Windwillow_Roots"
     },
     {
       "x": -13,
@@ -5995,6 +5972,20 @@
       "z": -7,
       "name": "Wood_Windwillow_Trunk_Full",
       "support": 15
+    },
+    {
+      "x": -13,
+      "y": 11,
+      "z": -7,
+      "name": "Wood_Windwillow_Trunk_Stairs",
+      "rotation": 2
+    },
+    {
+      "x": -13,
+      "y": 13,
+      "z": -7,
+      "name": "Rock_Stone_Half",
+      "rotation": 7
     },
     {
       "x": -13,
@@ -6017,13 +6008,6 @@
     },
     {
       "x": -13,
-      "y": 17,
-      "z": -7,
-      "name": "Soil_Snow_Half",
-      "support": 15
-    },
-    {
-      "x": -13,
       "y": 28,
       "z": -7,
       "name": "Plant_Leaves_Windwillow"
@@ -6040,6 +6024,13 @@
       "z": -6,
       "name": "Wood_Windwillow_Trunk_Full",
       "support": 15
+    },
+    {
+      "x": -13,
+      "y": 13,
+      "z": -6,
+      "name": "Rock_Stone_Half",
+      "rotation": 7
     },
     {
       "x": -13,
@@ -6104,6 +6095,12 @@
       "y": 5,
       "z": -4,
       "name": "Rock_Stone"
+    },
+    {
+      "x": -13,
+      "y": 10,
+      "z": -4,
+      "name": "Wood_Windwillow_Roots"
     },
     {
       "x": -13,
@@ -6323,14 +6320,6 @@
     },
     {
       "x": -13,
-      "y": 23,
-      "z": 1,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 9
-    },
-    {
-      "x": -13,
       "y": 24,
       "z": 1,
       "name": "Rock_Stone"
@@ -7656,14 +7645,6 @@
       "y": 9,
       "z": 16,
       "name": "Rock_Stone"
-    },
-    {
-      "x": -13,
-      "y": 22,
-      "z": 16,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -13,
@@ -7929,7 +7910,7 @@
       "x": -13,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -13,
@@ -7995,19 +7976,19 @@
       "x": -13,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -13,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -13,
       "y": 3,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -13,
@@ -8037,7 +8018,7 @@
       "x": -13,
       "y": 3,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -13,
@@ -8061,7 +8042,7 @@
       "x": -13,
       "y": 3,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -13,
@@ -8176,16 +8157,7 @@
       "y": 9,
       "z": -8,
       "name": "Wood_Windwillow_Trunk_Stairs",
-      "support": 15,
       "rotation": 2
-    },
-    {
-      "x": -12,
-      "y": 12,
-      "z": -8,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -12,
@@ -8209,14 +8181,8 @@
       "x": -12,
       "y": 16,
       "z": -8,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -12,
-      "y": 17,
-      "z": -8,
-      "name": "Soil_Snow_Half",
-      "support": 15
+      "name": "Rock_Stone_Half",
+      "rotation": 6
     },
     {
       "x": -12,
@@ -8259,14 +8225,6 @@
     },
     {
       "x": -12,
-      "y": 12,
-      "z": -7,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -12,
       "y": 13,
       "z": -7,
       "name": "Rock_Stone"
@@ -8288,13 +8246,6 @@
       "y": 16,
       "z": -7,
       "name": "Rock_Stone"
-    },
-    {
-      "x": -12,
-      "y": 17,
-      "z": -7,
-      "name": "Soil_Snow_Half",
-      "support": 15
     },
     {
       "x": -12,
@@ -8375,7 +8326,7 @@
       "x": -12,
       "y": 16,
       "z": -6,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -8579,6 +8530,13 @@
     },
     {
       "x": -12,
+      "y": 17,
+      "z": -3,
+      "name": "Wood_Windwillow_Trunk_Stairs",
+      "rotation": 1
+    },
+    {
+      "x": -12,
       "y": 28,
       "z": -3,
       "name": "Plant_Leaves_Windwillow",
@@ -8606,8 +8564,7 @@
       "x": -12,
       "y": 7,
       "z": -2,
-      "name": "*Wood_Windwillow_Trunk_Stairs_State_Definitions_Corner_Right",
-      "rotation": 8
+      "name": "Wood_Windwillow_Roots"
     },
     {
       "x": -12,
@@ -8615,6 +8572,13 @@
       "z": -2,
       "name": "Wood_Windwillow_Trunk_Full",
       "support": 15
+    },
+    {
+      "x": -12,
+      "y": 14,
+      "z": -2,
+      "name": "Wood_Windwillow_Trunk_Stairs",
+      "rotation": 10
     },
     {
       "x": -12,
@@ -10829,14 +10793,6 @@
     },
     {
       "x": -12,
-      "y": 22,
-      "z": 17,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -12,
       "y": 23,
       "z": 17,
       "name": "Rock_Stone",
@@ -11074,19 +11030,19 @@
       "x": -12,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -12,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -12,
       "y": 3,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -12,
@@ -11116,13 +11072,13 @@
       "x": -12,
       "y": 2,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -12,
       "y": 3,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -12,
@@ -11146,7 +11102,7 @@
       "x": -12,
       "y": 3,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -12,
@@ -11299,9 +11255,8 @@
       "x": -11,
       "y": 13,
       "z": -8,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 11
+      "name": "Rock_Stone_Half",
+      "rotation": 6
     },
     {
       "x": -11,
@@ -11319,7 +11274,7 @@
       "x": -11,
       "y": 16,
       "z": -8,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half"
     },
     {
       "x": -11,
@@ -11403,7 +11358,7 @@
       "x": -11,
       "y": 16,
       "z": -7,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -11489,7 +11444,7 @@
       "x": -11,
       "y": 16,
       "z": -6,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -11587,7 +11542,7 @@
       "x": -11,
       "y": 16,
       "z": -5,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -11685,7 +11640,7 @@
       "x": -11,
       "y": 15,
       "z": -4,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -11774,6 +11729,13 @@
       "z": -3,
       "name": "Wood_Windwillow_Trunk_Full",
       "support": 15
+    },
+    {
+      "x": -11,
+      "y": 16,
+      "z": -3,
+      "name": "Wood_Windwillow_Trunk_Stairs",
+      "rotation": 1
     },
     {
       "x": -11,
@@ -11943,14 +11905,6 @@
       "y": 22,
       "z": 0,
       "name": "*Glowworm_Strings_State_Definitions_Tip"
-    },
-    {
-      "x": -11,
-      "y": 23,
-      "z": 0,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -11,
@@ -14575,14 +14529,6 @@
     },
     {
       "x": -11,
-      "y": 22,
-      "z": 17,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -11,
       "y": 23,
       "z": 17,
       "name": "Rock_Basalt",
@@ -14784,7 +14730,7 @@
       "x": -11,
       "y": 2,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -11,
@@ -14886,13 +14832,13 @@
       "x": -11,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -11,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -11,
@@ -14950,15 +14896,22 @@
     },
     {
       "x": -11,
+      "y": 31,
+      "z": 20,
+      "name": "Soil_Snow_Half",
+      "rotation": 4
+    },
+    {
+      "x": -11,
       "y": 2,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -11,
       "y": 3,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -11,
@@ -15006,7 +14959,7 @@
       "x": -11,
       "y": 3,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -11,
@@ -15284,7 +15237,7 @@
       "x": -10,
       "y": 10,
       "z": -6,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -10,
@@ -15471,7 +15424,7 @@
       "x": -10,
       "y": 15,
       "z": -4,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -15816,14 +15769,6 @@
     },
     {
       "x": -10,
-      "y": 22,
-      "z": 0,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -10,
       "y": 23,
       "z": 0,
       "name": "Rock_Stone",
@@ -15854,22 +15799,6 @@
       "y": 29,
       "z": 0,
       "name": "Plant_Leaves_Windwillow"
-    },
-    {
-      "x": -10,
-      "y": 32,
-      "z": 0,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 7
-    },
-    {
-      "x": -10,
-      "y": 33,
-      "z": 0,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 7
     },
     {
       "x": -10,
@@ -16118,6 +16047,12 @@
     },
     {
       "x": -10,
+      "y": 34,
+      "z": 2,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": -10,
       "y": 2,
       "z": 3,
       "name": "Rock_Stone"
@@ -18539,14 +18474,6 @@
     },
     {
       "x": -10,
-      "y": 22,
-      "z": 16,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -10,
       "y": 23,
       "z": 16,
       "name": "Rock_Basalt",
@@ -18698,14 +18625,6 @@
     },
     {
       "x": -10,
-      "y": 22,
-      "z": 17,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -10,
       "y": 23,
       "z": 17,
       "name": "Rock_Basalt",
@@ -18901,19 +18820,21 @@
       "x": -10,
       "y": 35,
       "z": 18,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": -10,
       "y": 36,
       "z": 18,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": -10,
       "y": 2,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -10,
@@ -19015,7 +18936,7 @@
       "x": -10,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -10,
@@ -19067,15 +18988,22 @@
     },
     {
       "x": -10,
+      "y": 31,
+      "z": 20,
+      "name": "Soil_Snow_Half",
+      "rotation": 4
+    },
+    {
+      "x": -10,
       "y": 2,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -10,
       "y": 3,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -10,
@@ -19484,7 +19412,7 @@
       "x": -9,
       "y": 10,
       "z": -6,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -9,
@@ -19551,7 +19479,7 @@
       "x": -9,
       "y": 10,
       "z": -5,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -9,
@@ -19562,464 +19490,477 @@
     {
       "x": -9,
       "y": 12,
-      "z": -5,
-      "name": "Rock_Basalt_Half",
-      "support": 15
-    },
-    {
-      "x": -9,
-      "y": 13,
       "z": -5,
       "name": "Wood_Windwillow_Trunk_Full",
-      "support": 15
-    },
-    {
-      "x": -9,
-      "y": 28,
-      "z": -5,
-      "name": "Plant_Leaves_Windwillow"
-    },
-    {
-      "x": -9,
-      "y": 3,
-      "z": -4,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 4,
-      "z": -4,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 5,
-      "z": -4,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 6,
-      "z": -4,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 7,
-      "z": -4,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 8,
-      "z": -4,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 9,
-      "z": -4,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 10,
-      "z": -4,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 11,
-      "z": -4,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 12,
-      "z": -4,
-      "name": "Rock_Basalt"
-    },
-    {
-      "x": -9,
-      "y": 13,
-      "z": -4,
-      "name": "Rock_Basalt"
-    },
-    {
-      "x": -9,
-      "y": 14,
-      "z": -4,
-      "name": "Wood_Windwillow_Trunk_Full",
-      "support": 15
-    },
-    {
-      "x": -9,
-      "y": 28,
-      "z": -4,
-      "name": "Plant_Leaves_Windwillow"
-    },
-    {
-      "x": -9,
-      "y": 2,
-      "z": -3,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 3,
-      "z": -3,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 4,
-      "z": -3,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 5,
-      "z": -3,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 6,
-      "z": -3,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 7,
-      "z": -3,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 8,
-      "z": -3,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 9,
-      "z": -3,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 10,
-      "z": -3,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 11,
-      "z": -3,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 12,
-      "z": -3,
-      "name": "Soil_Seaweed_Block",
-      "support": 15
-    },
-    {
-      "x": -9,
-      "y": 13,
-      "z": -3,
-      "name": "Rock_Basalt"
-    },
-    {
-      "x": -9,
-      "y": 14,
-      "z": -3,
-      "name": "Soil_Seaweed_Block",
-      "support": 15
-    },
-    {
-      "x": -9,
-      "y": 29,
-      "z": -3,
-      "name": "Plant_Leaves_Windwillow"
-    },
-    {
-      "x": -9,
-      "y": 2,
-      "z": -2,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 3,
-      "z": -2,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 4,
-      "z": -2,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 5,
-      "z": -2,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 6,
-      "z": -2,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 7,
-      "z": -2,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 8,
-      "z": -2,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 9,
-      "z": -2,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 10,
-      "z": -2,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 11,
-      "z": -2,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 12,
-      "z": -2,
-      "name": "Rock_Basalt"
-    },
-    {
-      "x": -9,
-      "y": 13,
-      "z": -2,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 14,
-      "z": -2,
-      "name": "Soil_Seaweed_Block",
-      "support": 15
-    },
-    {
-      "x": -9,
-      "y": 15,
-      "z": -2,
-      "name": "Plant_Grass_Jungle",
-      "support": 15
-    },
-    {
-      "x": -9,
-      "y": 29,
-      "z": -2,
-      "name": "Plant_Leaves_Windwillow"
-    },
-    {
-      "x": -9,
-      "y": 2,
-      "z": -1,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 3,
-      "z": -1,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 4,
-      "z": -1,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 5,
-      "z": -1,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 6,
-      "z": -1,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 7,
-      "z": -1,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 8,
-      "z": -1,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 9,
-      "z": -1,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 10,
-      "z": -1,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 11,
-      "z": -1,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 12,
-      "z": -1,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 13,
-      "z": -1,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 14,
-      "z": -1,
-      "name": "Soil_Seaweed_Block",
-      "support": 15
-    },
-    {
-      "x": -9,
-      "y": 15,
-      "z": -1,
-      "name": "Plant_Grass_Jungle",
-      "support": 15
-    },
-    {
-      "x": -9,
-      "y": 28,
-      "z": -1,
-      "name": "Plant_Leaves_Windwillow"
-    },
-    {
-      "x": -9,
-      "y": 29,
-      "z": -1,
-      "name": "Plant_Leaves_Windwillow"
-    },
-    {
-      "x": -9,
-      "y": 2,
-      "z": 0,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 3,
-      "z": 0,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 4,
-      "z": 0,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 5,
-      "z": 0,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 6,
-      "z": 0,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 7,
-      "z": 0,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 8,
-      "z": 0,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 9,
-      "z": 0,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 10,
-      "z": 0,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 11,
-      "z": 0,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 12,
-      "z": 0,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 13,
-      "z": 0,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -9,
-      "y": 14,
-      "z": 0,
-      "name": "Soil_Seaweed_Block",
-      "support": 15
-    },
-    {
-      "x": -9,
-      "y": 22,
-      "z": 0,
-      "name": "Soil_Snow_Half",
       "support": 15,
-      "rotation": 8
+      "rotation": 5
+    },
+    {
+      "x": -9,
+      "y": 13,
+      "z": -5,
+      "name": "Wood_Windwillow_Trunk_Full",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 14,
+      "z": -5,
+      "name": "Wood_Windwillow_Trunk_Half",
+      "rotation": 6
+    },
+    {
+      "x": -9,
+      "y": 28,
+      "z": -5,
+      "name": "Plant_Leaves_Windwillow"
+    },
+    {
+      "x": -9,
+      "y": 3,
+      "z": -4,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": -4,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": -4,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": -4,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": -4,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": -4,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 9,
+      "z": -4,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": -4,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 11,
+      "z": -4,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 12,
+      "z": -4,
+      "name": "Rock_Basalt"
+    },
+    {
+      "x": -9,
+      "y": 13,
+      "z": -4,
+      "name": "Rock_Basalt"
+    },
+    {
+      "x": -9,
+      "y": 14,
+      "z": -4,
+      "name": "Wood_Windwillow_Trunk_Full",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 15,
+      "z": -4,
+      "name": "Wood_Windwillow_Trunk_Half"
+    },
+    {
+      "x": -9,
+      "y": 28,
+      "z": -4,
+      "name": "Plant_Leaves_Windwillow"
+    },
+    {
+      "x": -9,
+      "y": 2,
+      "z": -3,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 3,
+      "z": -3,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": -3,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": -3,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": -3,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": -3,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": -3,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 9,
+      "z": -3,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": -3,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 11,
+      "z": -3,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 12,
+      "z": -3,
+      "name": "Soil_Grass_Full",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 13,
+      "z": -3,
+      "name": "Rock_Basalt"
+    },
+    {
+      "x": -9,
+      "y": 14,
+      "z": -3,
+      "name": "Wood_Windwillow_Trunk_Full",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 15,
+      "z": -3,
+      "name": "Wood_Windwillow_Trunk_Stairs",
+      "rotation": 1
+    },
+    {
+      "x": -9,
+      "y": 29,
+      "z": -3,
+      "name": "Plant_Leaves_Windwillow"
+    },
+    {
+      "x": -9,
+      "y": 2,
+      "z": -2,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 3,
+      "z": -2,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": -2,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": -2,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": -2,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": -2,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": -2,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 9,
+      "z": -2,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": -2,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 11,
+      "z": -2,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 12,
+      "z": -2,
+      "name": "Rock_Basalt"
+    },
+    {
+      "x": -9,
+      "y": 13,
+      "z": -2,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 14,
+      "z": -2,
+      "name": "Soil_Grass_Full",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 15,
+      "z": -2,
+      "name": "Plant_Grass_Jungle",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 29,
+      "z": -2,
+      "name": "Plant_Leaves_Windwillow"
+    },
+    {
+      "x": -9,
+      "y": 2,
+      "z": -1,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 3,
+      "z": -1,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": -1,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": -1,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": -1,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": -1,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": -1,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 9,
+      "z": -1,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": -1,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 11,
+      "z": -1,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 12,
+      "z": -1,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 13,
+      "z": -1,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 14,
+      "z": -1,
+      "name": "Soil_Grass_Full",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 15,
+      "z": -1,
+      "name": "Plant_Grass_Jungle",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 28,
+      "z": -1,
+      "name": "Plant_Leaves_Windwillow"
+    },
+    {
+      "x": -9,
+      "y": 29,
+      "z": -1,
+      "name": "Plant_Leaves_Windwillow"
+    },
+    {
+      "x": -9,
+      "y": 2,
+      "z": 0,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 3,
+      "z": 0,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 4,
+      "z": 0,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 5,
+      "z": 0,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 6,
+      "z": 0,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 7,
+      "z": 0,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 8,
+      "z": 0,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 9,
+      "z": 0,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 10,
+      "z": 0,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 11,
+      "z": 0,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 12,
+      "z": 0,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 13,
+      "z": 0,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 14,
+      "z": 0,
+      "name": "Soil_Grass_Full",
+      "support": 15
     },
     {
       "x": -9,
@@ -20054,13 +19995,6 @@
       "y": 32,
       "z": 0,
       "name": "Rock_Basalt"
-    },
-    {
-      "x": -9,
-      "y": 33,
-      "z": 0,
-      "name": "Rock_Basalt",
-      "support": 15
     },
     {
       "x": -9,
@@ -20172,14 +20106,6 @@
     },
     {
       "x": -9,
-      "y": 30,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -9,
       "y": 31,
       "z": 1,
       "name": "Rock_Basalt",
@@ -20259,14 +20185,6 @@
     },
     {
       "x": -9,
-      "y": 17,
-      "z": 2,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -9,
       "y": 18,
       "z": 2,
       "name": "Rock_Stone"
@@ -20283,14 +20201,6 @@
       "z": 2,
       "name": "Rock_Stone",
       "support": 15
-    },
-    {
-      "x": -9,
-      "y": 21,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -9,
@@ -20351,6 +20261,12 @@
       "y": 33,
       "z": 2,
       "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 34,
+      "z": 2,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": -9,
@@ -20519,6 +20435,12 @@
       "y": 33,
       "z": 3,
       "name": "Rock_Stone"
+    },
+    {
+      "x": -9,
+      "y": 34,
+      "z": 3,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": -9,
@@ -22958,14 +22880,6 @@
     },
     {
       "x": -9,
-      "y": 22,
-      "z": 16,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -9,
       "y": 23,
       "z": 16,
       "name": "Rock_Basalt",
@@ -23305,7 +23219,8 @@
       "x": -9,
       "y": 35,
       "z": 18,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": -9,
@@ -23413,7 +23328,7 @@
       "x": -9,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -9,
@@ -23467,7 +23382,8 @@
       "x": -9,
       "y": 29,
       "z": 20,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": -9,
@@ -23491,13 +23407,13 @@
       "x": -9,
       "y": 2,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -9,
       "y": 3,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -9,
@@ -23527,7 +23443,7 @@
       "x": -9,
       "y": 10,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -9,
@@ -23537,15 +23453,22 @@
     },
     {
       "x": -9,
+      "y": 31,
+      "z": 21,
+      "name": "Soil_Snow_Half",
+      "rotation": 4
+    },
+    {
+      "x": -9,
       "y": 2,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -9,
       "y": 3,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -9,
@@ -23557,7 +23480,7 @@
       "x": -9,
       "y": 10,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -9,
@@ -23906,6 +23829,13 @@
     },
     {
       "x": -8,
+      "y": 12,
+      "z": -6,
+      "name": "Wood_Windwillow_Trunk_Stairs",
+      "rotation": 1
+    },
+    {
+      "x": -8,
       "y": 29,
       "z": -6,
       "name": "Plant_Leaves_Windwillow"
@@ -23962,7 +23892,7 @@
       "x": -8,
       "y": 10,
       "z": -5,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -8,
@@ -24035,7 +23965,7 @@
       "x": -8,
       "y": 10,
       "z": -4,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -8,
@@ -24047,7 +23977,7 @@
       "x": -8,
       "y": 12,
       "z": -4,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -24134,7 +24064,7 @@
       "x": -8,
       "y": 12,
       "z": -3,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -24239,7 +24169,7 @@
       "x": -8,
       "y": 14,
       "z": -2,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -24324,7 +24254,7 @@
       "x": -8,
       "y": 14,
       "z": -1,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -24404,6 +24334,13 @@
       "y": 14,
       "z": 0,
       "name": "Rock_Stone"
+    },
+    {
+      "x": -8,
+      "y": 15,
+      "z": 0,
+      "name": "Rubble_Ice_Medium",
+      "support": 15
     },
     {
       "x": -8,
@@ -24523,20 +24460,6 @@
     },
     {
       "x": -8,
-      "y": 20,
-      "z": 1,
-      "name": "*Glowworm_Strings_State_Definitions_Tip"
-    },
-    {
-      "x": -8,
-      "y": 21,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -8,
       "y": 22,
       "z": 1,
       "name": "Rock_Stone"
@@ -24558,14 +24481,6 @@
       "y": 25,
       "z": 1,
       "name": "Rock_Stone"
-    },
-    {
-      "x": -8,
-      "y": 26,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -8,
@@ -24589,14 +24504,6 @@
     },
     {
       "x": -8,
-      "y": 30,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -8,
       "y": 31,
       "z": 1,
       "name": "Rock_Stone",
@@ -24613,6 +24520,12 @@
       "y": 33,
       "z": 1,
       "name": "Rock_Stone"
+    },
+    {
+      "x": -8,
+      "y": 34,
+      "z": 1,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": -8,
@@ -24676,32 +24589,9 @@
     },
     {
       "x": -8,
-      "y": 18,
-      "z": 2,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 11
-    },
-    {
-      "x": -8,
       "y": 19,
       "z": 2,
       "name": "Rock_Stone"
-    },
-    {
-      "x": -8,
-      "y": 20,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15
-    },
-    {
-      "x": -8,
-      "y": 21,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -8,
@@ -24726,14 +24616,6 @@
       "y": 25,
       "z": 2,
       "name": "Rock_Stone"
-    },
-    {
-      "x": -8,
-      "y": 26,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -8,
@@ -24776,6 +24658,12 @@
       "y": 33,
       "z": 2,
       "name": "Rock_Stone"
+    },
+    {
+      "x": -8,
+      "y": 34,
+      "z": 2,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": -8,
@@ -24944,6 +24832,12 @@
       "y": 33,
       "z": 3,
       "name": "Rock_Stone"
+    },
+    {
+      "x": -8,
+      "y": 34,
+      "z": 3,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": -8,
@@ -28030,7 +27924,7 @@
       "x": -8,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -8,
@@ -28078,7 +27972,8 @@
       "x": -8,
       "y": 28,
       "z": 20,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": -8,
@@ -28108,13 +28003,13 @@
       "x": -8,
       "y": 2,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -8,
       "y": 3,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -8,
@@ -28138,7 +28033,7 @@
       "x": -8,
       "y": 9,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -8,
@@ -28154,27 +28049,34 @@
     },
     {
       "x": -8,
+      "y": 31,
+      "z": 21,
+      "name": "Soil_Snow_Half",
+      "rotation": 4
+    },
+    {
+      "x": -8,
       "y": 2,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -8,
       "y": 3,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -8,
       "y": 9,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -8,
       "y": 10,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -8,
@@ -28687,7 +28589,7 @@
       "x": -7,
       "y": 12,
       "z": -4,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -28775,7 +28677,7 @@
       "x": -7,
       "y": 12,
       "z": -3,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -28857,7 +28759,7 @@
       "x": -7,
       "y": 12,
       "z": -2,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -28932,7 +28834,7 @@
       "x": -7,
       "y": 12,
       "z": -1,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -28940,6 +28842,13 @@
       "y": 13,
       "z": -1,
       "name": "Rock_Stone",
+      "support": 15
+    },
+    {
+      "x": -7,
+      "y": 14,
+      "z": -1,
+      "name": "Rubble_Ice",
       "support": 15
     },
     {
@@ -29028,6 +28937,13 @@
     },
     {
       "x": -7,
+      "y": 21,
+      "z": 0,
+      "name": "Rock_Ice_Icicles",
+      "rotation": 8
+    },
+    {
+      "x": -7,
       "y": 22,
       "z": 0,
       "name": "Rock_Stone"
@@ -29053,14 +28969,6 @@
     },
     {
       "x": -7,
-      "y": 26,
-      "z": 0,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -7,
       "y": 27,
       "z": 0,
       "name": "Rock_Stone",
@@ -29080,14 +28988,6 @@
       "name": "Soil_Snow_Brick_Stairs",
       "support": 15,
       "rotation": 2
-    },
-    {
-      "x": -7,
-      "y": 30,
-      "z": 0,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -7,
@@ -29191,14 +29091,6 @@
     },
     {
       "x": -7,
-      "y": 21,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -7,
       "y": 22,
       "z": 1,
       "name": "Rock_Stone"
@@ -29223,14 +29115,6 @@
     },
     {
       "x": -7,
-      "y": 26,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -7,
       "y": 27,
       "z": 1,
       "name": "Rock_Stone"
@@ -29246,14 +29130,6 @@
       "y": 29,
       "z": 1,
       "name": "Rock_Stone"
-    },
-    {
-      "x": -7,
-      "y": 30,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -7,
@@ -29338,16 +29214,7 @@
       "x": -7,
       "y": 18,
       "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 7
-    },
-    {
-      "x": -7,
-      "y": 19,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Basalt_Half",
       "rotation": 7
     },
     {
@@ -29380,14 +29247,6 @@
       "y": 25,
       "z": 2,
       "name": "Rock_Stone"
-    },
-    {
-      "x": -7,
-      "y": 26,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -7,
@@ -29429,8 +29288,7 @@
       "x": -7,
       "y": 33,
       "z": 2,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "*Soil_Snow_Half_State_Definitions_Block"
     },
     {
       "x": -7,
@@ -29500,6 +29358,12 @@
     },
     {
       "x": -7,
+      "y": 13,
+      "z": 3,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -7,
       "y": 14,
       "z": 3,
       "name": "Rock_Basalt",
@@ -29510,13 +29374,6 @@
       "y": 15,
       "z": 3,
       "name": "Rock_Basalt",
-      "support": 15
-    },
-    {
-      "x": -7,
-      "y": 16,
-      "z": 3,
-      "name": "Soil_Snow_Half",
       "support": 15
     },
     {
@@ -29619,8 +29476,7 @@
       "x": -7,
       "y": 33,
       "z": 3,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "*Soil_Snow_Half_State_Definitions_Block"
     },
     {
       "x": -7,
@@ -30232,7 +30088,7 @@
       "x": -7,
       "y": 40,
       "z": 6,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -7,
@@ -30471,12 +30327,6 @@
     {
       "x": -7,
       "y": 40,
-      "z": 7,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -7,
-      "y": 41,
       "z": 7,
       "name": "Rock_Stone"
     },
@@ -32915,7 +32765,7 @@
       "x": -7,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -7,
@@ -32951,13 +32801,20 @@
       "x": -7,
       "y": 10,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -7,
       "y": 11,
       "z": 20,
       "name": "Soil_Grass_Wet_Full"
+    },
+    {
+      "x": -7,
+      "y": 27,
+      "z": 20,
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": -7,
@@ -32994,13 +32851,13 @@
       "x": -7,
       "y": 2,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -7,
       "y": 3,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -7,
@@ -33024,13 +32881,13 @@
       "x": -7,
       "y": 9,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -7,
       "y": 10,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -7,
@@ -33042,13 +32899,13 @@
       "x": -7,
       "y": 2,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -7,
       "y": 3,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -7,
@@ -33060,13 +32917,13 @@
       "x": -7,
       "y": 9,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -7,
       "y": 10,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -7,
@@ -33599,7 +33456,7 @@
       "x": -6,
       "y": 12,
       "z": -3,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -33668,7 +33525,7 @@
       "x": -6,
       "y": 12,
       "z": -2,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -33730,7 +33587,7 @@
       "x": -6,
       "y": 10,
       "z": -1,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -6,
@@ -33742,7 +33599,7 @@
       "x": -6,
       "y": 12,
       "z": -1,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -33816,7 +33673,7 @@
       "x": -6,
       "y": 12,
       "z": 0,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -33843,14 +33700,6 @@
       "z": 0,
       "name": "Soil_Snow_Half",
       "support": 15
-    },
-    {
-      "x": -6,
-      "y": 26,
-      "z": 0,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -6,
@@ -33876,14 +33725,6 @@
     },
     {
       "x": -6,
-      "y": 30,
-      "z": 0,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -6,
       "y": 31,
       "z": 0,
       "name": "Rock_Basalt",
@@ -34010,14 +33851,6 @@
     },
     {
       "x": -6,
-      "y": 26,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -6,
       "y": 27,
       "z": 1,
       "name": "Rock_Stone"
@@ -34033,14 +33866,6 @@
       "y": 29,
       "z": 1,
       "name": "Rock_Basalt"
-    },
-    {
-      "x": -6,
-      "y": 30,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -6,
@@ -34124,6 +33949,12 @@
     },
     {
       "x": -6,
+      "y": 13,
+      "z": 2,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": -6,
       "y": 14,
       "z": 2,
       "name": "Rock_Basalt",
@@ -34138,14 +33969,6 @@
     },
     {
       "x": -6,
-      "y": 17,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -6,
       "y": 18,
       "z": 2,
       "name": "Rock_Basalt"
@@ -34155,13 +33978,6 @@
       "y": 19,
       "z": 2,
       "name": "Rock_Basalt"
-    },
-    {
-      "x": -6,
-      "y": 20,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15
     },
     {
       "x": -6,
@@ -34307,9 +34123,7 @@
       "x": -6,
       "y": 13,
       "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
+      "name": "Rock_Stone"
     },
     {
       "x": -6,
@@ -34853,7 +34667,7 @@
       "x": -6,
       "y": 40,
       "z": 5,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -6,
@@ -35099,13 +34913,7 @@
       "x": -6,
       "y": 41,
       "z": 6,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": -6,
-      "y": 42,
-      "z": 6,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -6,
@@ -35351,13 +35159,13 @@
       "x": -6,
       "y": 41,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -6,
       "y": 42,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -6,
@@ -35623,13 +35431,13 @@
       "x": -6,
       "y": 41,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -6,
       "y": 42,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -6,
@@ -36340,6 +36148,13 @@
       "y": 38,
       "z": 11,
       "name": "Rock_Stone"
+    },
+    {
+      "x": -6,
+      "y": 39,
+      "z": 11,
+      "name": "Rubble_Stone",
+      "support": 15
     },
     {
       "x": -6,
@@ -37148,14 +36963,6 @@
     },
     {
       "x": -6,
-      "y": 23,
-      "z": 15,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -6,
       "y": 24,
       "z": 15,
       "name": "Rock_Basalt"
@@ -37365,14 +37172,6 @@
       "y": 22,
       "z": 16,
       "name": "Soil_Snow"
-    },
-    {
-      "x": -6,
-      "y": 23,
-      "z": 16,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -6,
@@ -37925,7 +37724,7 @@
       "x": -6,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -6,
@@ -37979,7 +37778,8 @@
       "x": -6,
       "y": 27,
       "z": 20,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": -6,
@@ -38011,13 +37811,13 @@
       "x": -6,
       "y": 1,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -6,
       "y": 2,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -6,
@@ -38047,7 +37847,7 @@
       "x": -6,
       "y": 9,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -6,
@@ -38057,15 +37857,22 @@
     },
     {
       "x": -6,
+      "y": 30,
+      "z": 21,
+      "name": "Soil_Snow_Half",
+      "rotation": 4
+    },
+    {
+      "x": -6,
       "y": 2,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -6,
       "y": 3,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -6,
@@ -38077,13 +37884,13 @@
       "x": -6,
       "y": 9,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -6,
       "y": 10,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -5,
@@ -38467,20 +38274,6 @@
       "y": 9,
       "z": -5,
       "name": "Soil_Grass_Full"
-    },
-    {
-      "x": -5,
-      "y": 10,
-      "z": -5,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15
-    },
-    {
-      "x": -5,
-      "y": 11,
-      "z": -5,
-      "name": "Furniture_Temple_Light_Brazier",
-      "support": 15
     },
     {
       "x": -5,
@@ -38717,14 +38510,7 @@
       "x": -5,
       "y": 12,
       "z": -1,
-      "name": "Soil_Seaweed_Block",
-      "support": 15
-    },
-    {
-      "x": -5,
-      "y": 13,
-      "z": -1,
-      "name": "Rock_Stone",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -38791,7 +38577,7 @@
       "x": -5,
       "y": 12,
       "z": 0,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -38827,6 +38613,12 @@
       "z": 0,
       "name": "Rock_Stone",
       "support": 15
+    },
+    {
+      "x": -5,
+      "y": 25,
+      "z": 0,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": -5,
@@ -38955,14 +38747,6 @@
     },
     {
       "x": -5,
-      "y": 26,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -5,
       "y": 27,
       "z": 1,
       "name": "Rock_Stone"
@@ -38978,14 +38762,6 @@
       "y": 29,
       "z": 1,
       "name": "Rock_Stone"
-    },
-    {
-      "x": -5,
-      "y": 30,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -5,
@@ -39069,14 +38845,6 @@
     },
     {
       "x": -5,
-      "y": 13,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -5,
       "y": 14,
       "z": 2,
       "name": "Rock_Basalt",
@@ -39095,14 +38863,6 @@
       "z": 2,
       "name": "Rock_Basalt_Half",
       "support": 15
-    },
-    {
-      "x": -5,
-      "y": 17,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -5,
@@ -39276,8 +39036,7 @@
       "x": -5,
       "y": 13,
       "z": 3,
-      "name": "Rock_Marble",
-      "support": 15
+      "name": "Rock_Stone"
     },
     {
       "x": -5,
@@ -39867,13 +39626,13 @@
       "x": -5,
       "y": 40,
       "z": 5,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -5,
       "y": 41,
       "z": 5,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -5,
@@ -42148,14 +41907,6 @@
     },
     {
       "x": -5,
-      "y": 23,
-      "z": 15,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -5,
       "y": 24,
       "z": 15,
       "name": "Rock_Basalt"
@@ -42366,14 +42117,6 @@
       "y": 22,
       "z": 16,
       "name": "Soil_Snow"
-    },
-    {
-      "x": -5,
-      "y": 23,
-      "z": 16,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -5,
@@ -42791,6 +42534,13 @@
     },
     {
       "x": -5,
+      "y": 39,
+      "z": 18,
+      "name": "Rubble_Ice_Medium",
+      "support": 15
+    },
+    {
+      "x": -5,
       "y": 1,
       "z": 19,
       "name": "Rock_Stone"
@@ -42887,6 +42637,13 @@
     },
     {
       "x": -5,
+      "y": 36,
+      "z": 19,
+      "name": "Rock_Stone_Half",
+      "rotation": 4
+    },
+    {
+      "x": -5,
       "y": 38,
       "z": 19,
       "name": "Soil_Snow"
@@ -42895,7 +42652,7 @@
       "x": -5,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -5,
@@ -42955,7 +42712,8 @@
       "x": -5,
       "y": 27,
       "z": 20,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": -5,
@@ -42987,13 +42745,13 @@
       "x": -5,
       "y": 1,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -5,
       "y": 2,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -5,
@@ -43029,7 +42787,7 @@
       "x": -5,
       "y": 9,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -5,
@@ -43039,15 +42797,22 @@
     },
     {
       "x": -5,
+      "y": 30,
+      "z": 21,
+      "name": "Soil_Snow_Half",
+      "rotation": 4
+    },
+    {
+      "x": -5,
       "y": 2,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -5,
       "y": 3,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -5,
@@ -43059,13 +42824,13 @@
       "x": -5,
       "y": 9,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -5,
       "y": 10,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -4,
@@ -43843,14 +43608,6 @@
     },
     {
       "x": -4,
-      "y": 30,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -4,
       "y": 31,
       "z": 1,
       "name": "Rock_Stone",
@@ -43930,14 +43687,6 @@
       "z": 2,
       "name": "Soil_Snow_Half",
       "support": 15
-    },
-    {
-      "x": -4,
-      "y": 13,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -4,
@@ -44493,7 +44242,7 @@
       "x": -4,
       "y": 39,
       "z": 4,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -4,
@@ -44709,13 +44458,13 @@
       "x": -4,
       "y": 40,
       "z": 5,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -4,
       "y": 41,
       "z": 5,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -4,
@@ -46787,14 +46536,6 @@
       "y": 22,
       "z": 15,
       "name": "Rock_Stone"
-    },
-    {
-      "x": -4,
-      "y": 23,
-      "z": 15,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": -4,
@@ -47439,7 +47180,7 @@
       "x": -4,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -4,
@@ -47527,6 +47268,13 @@
     },
     {
       "x": -4,
+      "y": 35,
+      "z": 19,
+      "name": "Rock_Stone_Half",
+      "rotation": 4
+    },
+    {
+      "x": -4,
       "y": 36,
       "z": 19,
       "name": "Rock_Stone"
@@ -47553,7 +47301,7 @@
       "x": -4,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -4,
@@ -47589,7 +47337,7 @@
       "x": -4,
       "y": 8,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -4,
@@ -47602,24 +47350,31 @@
       "y": 10,
       "z": 20,
       "name": "Soil_Grass_Wet_Full"
+    },
+    {
+      "x": -4,
+      "y": 28,
+      "z": 20,
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": -4,
       "y": 1,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -4,
       "y": 2,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -4,
       "y": 3,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -4,
@@ -47643,13 +47398,13 @@
       "x": -4,
       "y": 8,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -4,
       "y": 9,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -4,
@@ -47661,13 +47416,13 @@
       "x": -4,
       "y": 2,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -4,
       "y": 3,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -4,
@@ -48154,27 +47909,6 @@
       "y": 9,
       "z": -3,
       "name": "Soil_Grass_Full"
-    },
-    {
-      "x": -3,
-      "y": 10,
-      "z": -3,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15
-    },
-    {
-      "x": -3,
-      "y": 11,
-      "z": -3,
-      "name": "Rock_Marble_Brick_Pillar_Middle",
-      "support": 15
-    },
-    {
-      "x": -3,
-      "y": 12,
-      "z": -3,
-      "name": "Furniture_Temple_Light_Brazier",
-      "support": 15
     },
     {
       "x": -3,
@@ -48416,6 +48150,21 @@
       "y": 11,
       "z": 1,
       "name": "Rock_Stone"
+    },
+    {
+      "x": -3,
+      "y": 20,
+      "z": 1,
+      "name": "Rock_Ice_Stalactite_Large",
+      "filler": 31744,
+      "rotation": 8
+    },
+    {
+      "x": -3,
+      "y": 21,
+      "z": 1,
+      "name": "Rock_Ice_Stalactite_Large",
+      "rotation": 8
     },
     {
       "x": -3,
@@ -48471,14 +48220,6 @@
     },
     {
       "x": -3,
-      "y": 30,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -3,
       "y": 31,
       "z": 1,
       "name": "Rock_Stone",
@@ -49189,13 +48930,13 @@
       "x": -3,
       "y": 39,
       "z": 5,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -3,
       "y": 40,
       "z": 5,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -3,
@@ -51065,14 +50806,6 @@
     },
     {
       "x": -3,
-      "y": 23,
-      "z": 15,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": -3,
       "y": 24,
       "z": 15,
       "name": "Rock_Basalt",
@@ -51681,7 +51414,7 @@
       "x": -3,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -3,
@@ -51795,7 +51528,7 @@
       "x": -3,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -3,
@@ -51831,7 +51564,7 @@
       "x": -3,
       "y": 8,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -3,
@@ -51855,19 +51588,19 @@
       "x": -3,
       "y": 1,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -3,
       "y": 2,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -3,
       "y": 3,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -3,
@@ -51891,13 +51624,13 @@
       "x": -3,
       "y": 8,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -3,
       "y": 9,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -3,
@@ -51909,7 +51642,7 @@
       "x": -3,
       "y": 3,
       "z": 22,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -3,
@@ -52915,17 +52648,13 @@
       "x": -2,
       "y": 27,
       "z": 3,
-      "name": "Rock_Marble",
-      "support": 15,
-      "rotation": 32
+      "name": "Rock_Stone"
     },
     {
       "x": -2,
       "y": 28,
       "z": 3,
-      "name": "Rock_Marble",
-      "support": 15,
-      "rotation": 32
+      "name": "Rock_Stone"
     },
     {
       "x": -2,
@@ -53439,7 +53168,7 @@
       "x": -2,
       "y": 39,
       "z": 6,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": -2,
@@ -55554,7 +55283,7 @@
       "x": -2,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -2,
@@ -55590,19 +55319,34 @@
       "x": -2,
       "y": 8,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -2,
       "y": 9,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -2,
       "y": 10,
       "z": 19,
       "name": "Soil_Grass_Wet_Full"
+    },
+    {
+      "x": -2,
+      "y": 26,
+      "z": 19,
+      "name": "Rock_Ice_Stalactite_Large",
+      "filler": 31744,
+      "rotation": 8
+    },
+    {
+      "x": -2,
+      "y": 27,
+      "z": 19,
+      "name": "Rock_Ice_Stalactite_Large",
+      "rotation": 8
     },
     {
       "x": -2,
@@ -55663,7 +55407,7 @@
       "x": -2,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -2,
@@ -55699,13 +55443,13 @@
       "x": -2,
       "y": 8,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -2,
       "y": 9,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -2,
@@ -55723,13 +55467,13 @@
       "x": -2,
       "y": 1,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -2,
       "y": 2,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -2,
@@ -55759,19 +55503,19 @@
       "x": -2,
       "y": 8,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -2,
       "y": 9,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -2,
       "y": 10,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -2,
@@ -56692,22 +56436,6 @@
       "name": "Rock_Marble_Stairs",
       "support": 15,
       "rotation": 33
-    },
-    {
-      "x": -1,
-      "y": 27,
-      "z": 3,
-      "name": "Rock_Marble",
-      "support": 15,
-      "rotation": 32
-    },
-    {
-      "x": -1,
-      "y": 28,
-      "z": 3,
-      "name": "Rock_Marble",
-      "support": 15,
-      "rotation": 32
     },
     {
       "x": -1,
@@ -58989,7 +58717,7 @@
       "x": -1,
       "y": 8,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -1,
@@ -59067,7 +58795,7 @@
       "x": -1,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -1,
@@ -59103,7 +58831,7 @@
       "x": -1,
       "y": 8,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -1,
@@ -59169,13 +58897,13 @@
       "x": -1,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -1,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -1,
@@ -59205,25 +58933,25 @@
       "x": -1,
       "y": 8,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -1,
       "y": 9,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -1,
       "y": 1,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -1,
       "y": 2,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -1,
@@ -59253,13 +58981,13 @@
       "x": -1,
       "y": 8,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -1,
       "y": 9,
       "z": 21,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": -1,
@@ -59317,14 +59045,6 @@
       "z": -13,
       "name": "Rock_Stone",
       "support": 15
-    },
-    {
-      "x": 0,
-      "y": 9,
-      "z": -13,
-      "name": "WinterHoliday_Garland",
-      "support": 15,
-      "rotation": 3
     },
     {
       "x": 0,
@@ -59357,14 +59077,6 @@
       "z": -12,
       "name": "Soil_Grass_Full",
       "support": 15
-    },
-    {
-      "x": 0,
-      "y": 9,
-      "z": -12,
-      "name": "WinterHoliday_Garland",
-      "support": 15,
-      "rotation": 3
     },
     {
       "x": 0,
@@ -59843,6 +59555,24 @@
     },
     {
       "x": 0,
+      "y": 10,
+      "z": -3,
+      "name": "Rock_Marble_Brick_Pillar_Base"
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": -3,
+      "name": "Rock_Marble_Brick_Pillar_Middle"
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": -3,
+      "name": "Furniture_Temple_Light_Brazier"
+    },
+    {
+      "x": 0,
       "y": 1,
       "z": -2,
       "name": "Rock_Stone"
@@ -60171,9 +59901,7 @@
       "x": 0,
       "y": 9,
       "z": 3,
-      "name": "Rock_Marble_Stairs",
-      "support": 15,
-      "rotation": 1
+      "name": "Rock_Stone"
     },
     {
       "x": 0,
@@ -60383,14 +60111,6 @@
       "y": 28,
       "z": 5,
       "name": "Rock_Basalt"
-    },
-    {
-      "x": 0,
-      "y": 29,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 0,
@@ -61297,7 +61017,7 @@
       "x": 0,
       "y": 10,
       "z": 11,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 0,
@@ -62233,7 +61953,7 @@
       "x": 0,
       "y": 8,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 0,
@@ -62341,13 +62061,13 @@
       "x": 0,
       "y": 8,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 0,
       "y": 9,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 0,
@@ -62431,13 +62151,13 @@
       "x": 0,
       "y": 8,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 0,
       "y": 9,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 0,
@@ -62485,14 +62205,6 @@
     },
     {
       "x": 1,
-      "y": 9,
-      "z": -14,
-      "name": "WinterHoliday_Garland",
-      "support": 15,
-      "rotation": 2
-    },
-    {
-      "x": 1,
       "y": 4,
       "z": -13,
       "name": "Rock_Stone"
@@ -62508,28 +62220,6 @@
       "y": 6,
       "z": -13,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 1,
-      "y": 7,
-      "z": -13,
-      "name": "Rock_Marble_Brick_Decorative",
-      "support": 15
-    },
-    {
-      "x": 1,
-      "y": 8,
-      "z": -13,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 1,
-      "y": 9,
-      "z": -13,
-      "name": "*Rock_Marble_Brick_Stairs_State_Definitions_Corner_Right",
-      "rotation": 8
     },
     {
       "x": 1,
@@ -62553,23 +62243,7 @@
       "x": 1,
       "y": 7,
       "z": -12,
-      "name": "Rock_Marble_Brick_Decorative",
-      "support": 15
-    },
-    {
-      "x": 1,
-      "y": 8,
-      "z": -12,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 1,
-      "y": 9,
-      "z": -12,
-      "name": "*Rock_Marble_Brick_Stairs_State_Definitions_Corner_Right",
-      "rotation": 9
+      "name": "Rock_Stone"
     },
     {
       "x": 1,
@@ -62599,8 +62273,7 @@
       "x": 1,
       "y": 8,
       "z": -11,
-      "name": "Rock_Marble_Brick_Decorative",
-      "support": 15
+      "name": "Soil_Grass_Full"
     },
     {
       "x": 1,
@@ -62692,14 +62365,6 @@
       "y": 9,
       "z": -9,
       "name": "Soil_Grass_Full"
-    },
-    {
-      "x": 1,
-      "y": 10,
-      "z": -9,
-      "name": "Rock_Marble_Brick_Wall",
-      "support": 15,
-      "rotation": 1
     },
     {
       "x": 1,
@@ -63508,7 +63173,7 @@
       "x": 1,
       "y": 38,
       "z": 4,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 1,
@@ -63672,13 +63337,13 @@
       "x": 1,
       "y": 38,
       "z": 5,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 1,
       "y": 39,
       "z": 5,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 1,
@@ -63774,14 +63439,6 @@
       "y": 28,
       "z": 6,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 1,
-      "y": 29,
-      "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 1,
@@ -64435,7 +64092,7 @@
       "x": 1,
       "y": 10,
       "z": 11,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 1,
@@ -64681,7 +64338,7 @@
       "x": 1,
       "y": 10,
       "z": 13,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 1,
@@ -65059,7 +64716,7 @@
       "x": 1,
       "y": 7,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 1,
@@ -65185,13 +64842,13 @@
       "x": 1,
       "y": 7,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 1,
       "y": 8,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 1,
@@ -65484,14 +65141,6 @@
     },
     {
       "x": 2,
-      "y": 9,
-      "z": -14,
-      "name": "WinterHoliday_Garland",
-      "support": 15,
-      "rotation": 2
-    },
-    {
-      "x": 2,
       "y": 4,
       "z": -13,
       "name": "Rock_Stone"
@@ -65510,28 +65159,6 @@
     },
     {
       "x": 2,
-      "y": 7,
-      "z": -13,
-      "name": "Rock_Marble_Brick_Decorative",
-      "support": 15
-    },
-    {
-      "x": 2,
-      "y": 8,
-      "z": -13,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 2,
-      "y": 9,
-      "z": -13,
-      "name": "*Rock_Marble_Brick_Stairs_State_Definitions_Corner_Right",
-      "rotation": 11
-    },
-    {
-      "x": 2,
       "y": 4,
       "z": -12,
       "name": "Rock_Stone"
@@ -65547,28 +65174,6 @@
       "y": 6,
       "z": -12,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 2,
-      "y": 7,
-      "z": -12,
-      "name": "Rock_Marble_Brick_Decorative",
-      "support": 15
-    },
-    {
-      "x": 2,
-      "y": 8,
-      "z": -12,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 2,
-      "y": 9,
-      "z": -12,
-      "name": "*Rock_Marble_Brick_Stairs_State_Definitions_Corner_Right",
-      "rotation": 10
     },
     {
       "x": 2,
@@ -65593,21 +65198,6 @@
       "y": 7,
       "z": -11,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 2,
-      "y": 8,
-      "z": -11,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 2
-    },
-    {
-      "x": 2,
-      "y": 9,
-      "z": -11,
-      "name": "WinterHoliday_Garland",
-      "support": 15
     },
     {
       "x": 2,
@@ -65644,14 +65234,6 @@
       "y": 8,
       "z": -10,
       "name": "Soil_Grass_Full"
-    },
-    {
-      "x": 2,
-      "y": 9,
-      "z": -10,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 2
     },
     {
       "x": 2,
@@ -65901,14 +65483,6 @@
       "y": 9,
       "z": -5,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 2,
-      "y": 10,
-      "z": -5,
-      "name": "Rock_Marble_Brick_Wall",
-      "support": 15,
-      "rotation": 1
     },
     {
       "x": 2,
@@ -66512,7 +66086,7 @@
       "x": 2,
       "y": 39,
       "z": 4,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 2,
@@ -66530,8 +66104,7 @@
       "x": 2,
       "y": 42,
       "z": 4,
-      "name": "Rock_Marble",
-      "support": 15
+      "name": "Soil_Snow"
     },
     {
       "x": 2,
@@ -66666,13 +66239,13 @@
       "x": 2,
       "y": 40,
       "z": 5,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 2,
       "y": 41,
       "z": 5,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 2,
@@ -66758,14 +66331,6 @@
     },
     {
       "x": 2,
-      "y": 29,
-      "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 2,
       "y": 30,
       "z": 6,
       "name": "Rock_Basalt"
@@ -66822,7 +66387,7 @@
       "x": 2,
       "y": 39,
       "z": 6,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 2,
@@ -67412,7 +66977,7 @@
       "x": 2,
       "y": 10,
       "z": 11,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 2,
@@ -67489,6 +67054,13 @@
     },
     {
       "x": 2,
+      "y": 40,
+      "z": 11,
+      "name": "Rubble_Stone",
+      "support": 15
+    },
+    {
+      "x": 2,
       "y": 1,
       "z": 12,
       "name": "Rock_Stone"
@@ -67545,7 +67117,7 @@
       "x": 2,
       "y": 10,
       "z": 12,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 2,
@@ -67677,7 +67249,7 @@
       "x": 2,
       "y": 10,
       "z": 13,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 2,
@@ -68040,19 +67612,19 @@
       "x": 2,
       "y": 6,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 2,
       "y": 7,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 2,
       "y": 8,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 2,
@@ -68155,7 +67727,7 @@
       "x": 2,
       "y": 6,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 2,
@@ -68270,7 +67842,7 @@
       "x": 2,
       "y": 6,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 2,
@@ -68409,13 +67981,13 @@
       "x": 3,
       "y": 5,
       "z": -14,
-      "name": "Rock_Marble_Brick"
+      "name": "Rock_Stone_Brick"
     },
     {
       "x": 3,
       "y": 6,
       "z": -14,
-      "name": "Rock_Marble_Brick_Wall",
+      "name": "Rock_Stone_Brick_Wall",
       "support": 15,
       "rotation": 1
     },
@@ -68435,21 +68007,13 @@
       "x": 3,
       "y": 6,
       "z": -13,
-      "name": "Rock_Marble_Brick"
+      "name": "Rock_Stone_Brick"
     },
     {
       "x": 3,
       "y": 7,
       "z": -13,
-      "name": "Rock_Marble_Brick_Wall",
-      "support": 15,
-      "rotation": 1
-    },
-    {
-      "x": 3,
-      "y": 9,
-      "z": -13,
-      "name": "WinterHoliday_Garland",
+      "name": "Rock_Stone_Brick_Wall",
       "support": 15,
       "rotation": 1
     },
@@ -68475,13 +68039,13 @@
       "x": 3,
       "y": 7,
       "z": -12,
-      "name": "Rock_Marble_Brick"
+      "name": "Rock_Stone_Brick"
     },
     {
       "x": 3,
       "y": 8,
       "z": -12,
-      "name": "Rock_Marble_Brick_Wall",
+      "name": "Rock_Stone_Brick_Wall",
       "support": 15,
       "rotation": 1
     },
@@ -68513,13 +68077,13 @@
       "x": 3,
       "y": 8,
       "z": -11,
-      "name": "Rock_Marble_Brick"
+      "name": "Rock_Stone_Brick"
     },
     {
       "x": 3,
       "y": 9,
       "z": -11,
-      "name": "Rock_Marble_Brick_Wall",
+      "name": "Rock_Stone_Brick_Wall",
       "support": 15,
       "rotation": 1
     },
@@ -68563,15 +68127,7 @@
       "x": 3,
       "y": 9,
       "z": -10,
-      "name": "Rock_Marble_Brick"
-    },
-    {
-      "x": 3,
-      "y": 10,
-      "z": -10,
-      "name": "Rock_Marble_Brick_Wall",
-      "support": 15,
-      "rotation": 1
+      "name": "Rock_Stone_Brick"
     },
     {
       "x": 3,
@@ -69419,43 +68975,10 @@
     },
     {
       "x": 3,
-      "y": 32,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 5
-    },
-    {
-      "x": 3,
-      "y": 33,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 5
-    },
-    {
-      "x": 3,
-      "y": 34,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 5
-    },
-    {
-      "x": 3,
-      "y": 35,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 5
-    },
-    {
-      "x": 3,
       "y": 36,
       "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 5
+      "name": "Rock_Stone_Half",
+      "rotation": 6
     },
     {
       "x": 3,
@@ -69475,8 +68998,7 @@
       "x": 3,
       "y": 39,
       "z": 5,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 3,
@@ -70822,19 +70344,19 @@
       "x": 3,
       "y": 6,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 3,
       "y": 7,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 3,
       "y": 8,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 3,
@@ -70931,7 +70453,7 @@
       "x": 3,
       "y": 6,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 3,
@@ -71009,7 +70531,7 @@
       "x": 3,
       "y": 6,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 3,
@@ -71118,7 +70640,7 @@
       "x": 4,
       "y": 5,
       "z": -14,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -71138,7 +70660,7 @@
       "x": 4,
       "y": 6,
       "z": -13,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -71164,7 +70686,7 @@
       "x": 4,
       "y": 7,
       "z": -12,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -71202,7 +70724,7 @@
       "x": 4,
       "y": 8,
       "z": -11,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -71246,7 +70768,7 @@
       "x": 4,
       "y": 9,
       "z": -10,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -73331,13 +72853,13 @@
       "x": 4,
       "y": 7,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 4,
       "y": 8,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 4,
@@ -73440,19 +72962,19 @@
       "x": 4,
       "y": 6,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 4,
       "y": 7,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 4,
       "y": 8,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 4,
@@ -73543,7 +73065,7 @@
       "x": 4,
       "y": 6,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 4,
@@ -73657,13 +73179,15 @@
       "x": 4,
       "y": 30,
       "z": 19,
-      "name": "Rock_Basalt"
+      "name": "Rock_Basalt_Half",
+      "rotation": 4
     },
     {
       "x": 4,
       "y": 31,
       "z": 19,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": 4,
@@ -73694,7 +73218,7 @@
       "x": 5,
       "y": 5,
       "z": -14,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -73716,7 +73240,7 @@
       "x": 5,
       "y": 6,
       "z": -13,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -73742,7 +73266,7 @@
       "x": 5,
       "y": 7,
       "z": -12,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -73780,7 +73304,7 @@
       "x": 5,
       "y": 8,
       "z": -11,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -73824,7 +73348,7 @@
       "x": 5,
       "y": 9,
       "z": -10,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -74553,24 +74077,14 @@
       "x": 5,
       "y": 34,
       "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 6
     },
     {
       "x": 5,
       "y": 35,
       "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 6
-    },
-    {
-      "x": 5,
-      "y": 36,
-      "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 6
     },
     {
@@ -74690,16 +74204,7 @@
       "x": 5,
       "y": 37,
       "z": 4,
-      "name": "Rock_Stone",
-      "support": 15
-    },
-    {
-      "x": 5,
-      "y": 38,
-      "z": 4,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 2
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 5,
@@ -74767,14 +74272,6 @@
       "y": 28,
       "z": 5,
       "name": "Rock_Basalt"
-    },
-    {
-      "x": 5,
-      "y": 29,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 5,
@@ -74945,14 +74442,6 @@
     },
     {
       "x": 5,
-      "y": 29,
-      "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 5,
       "y": 30,
       "z": 6,
       "name": "Rock_Basalt"
@@ -75173,26 +74662,25 @@
       "x": 5,
       "y": 40,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 5,
       "y": 41,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Soil_Snow"
     },
     {
       "x": 5,
       "y": 42,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Soil_Snow"
     },
     {
       "x": 5,
       "y": 43,
       "z": 7,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Soil_Snow"
     },
     {
       "x": 5,
@@ -75332,7 +74820,8 @@
       "x": 5,
       "y": 40,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rubble_Stone",
+      "support": 15
     },
     {
       "x": 5,
@@ -76131,6 +75620,13 @@
     },
     {
       "x": 5,
+      "y": 40,
+      "z": 14,
+      "name": "Rubble_Stone",
+      "support": 15
+    },
+    {
+      "x": 5,
       "y": 2,
       "z": 15,
       "name": "Rock_Stone"
@@ -76163,13 +75659,13 @@
       "x": 5,
       "y": 7,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 5,
       "y": 8,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 5,
@@ -76260,13 +75756,13 @@
       "x": 5,
       "y": 6,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 5,
       "y": 7,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 5,
@@ -76357,7 +75853,7 @@
       "x": 5,
       "y": 6,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 5,
@@ -76412,6 +75908,13 @@
       "y": 38,
       "z": 17,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 5,
+      "y": 39,
+      "z": 17,
+      "name": "Rubble_Stone",
+      "support": 15
     },
     {
       "x": 5,
@@ -76502,7 +76005,7 @@
       "x": 6,
       "y": 5,
       "z": -14,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -76522,7 +76025,7 @@
       "x": 6,
       "y": 6,
       "z": -13,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -76548,7 +76051,7 @@
       "x": 6,
       "y": 7,
       "z": -12,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -76586,7 +76089,7 @@
       "x": 6,
       "y": 8,
       "z": -11,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -76630,7 +76133,7 @@
       "x": 6,
       "y": 9,
       "z": -10,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -77356,26 +76859,9 @@
     },
     {
       "x": 6,
-      "y": 33,
-      "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 6
-    },
-    {
-      "x": 6,
       "y": 34,
       "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 6
-    },
-    {
-      "x": 6,
-      "y": 35,
-      "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 6
     },
     {
@@ -77496,14 +76982,6 @@
     },
     {
       "x": 6,
-      "y": 37,
-      "z": 4,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 1
-    },
-    {
-      "x": 6,
       "y": 1,
       "z": 5,
       "name": "Rock_Stone"
@@ -77595,14 +77073,6 @@
     },
     {
       "x": 6,
-      "y": 29,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 6,
       "y": 30,
       "z": 5,
       "name": "Rock_Basalt",
@@ -77655,8 +77125,7 @@
       "x": 6,
       "y": 38,
       "z": 5,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 6,
@@ -77820,37 +77289,37 @@
       "x": 6,
       "y": 38,
       "z": 6,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 6,
       "y": 39,
       "z": 6,
-      "name": "Rock_Stone"
+      "name": "Soil_Snow"
     },
     {
       "x": 6,
       "y": 40,
       "z": 6,
-      "name": "Rock_Stone"
+      "name": "Soil_Snow"
     },
     {
       "x": 6,
       "y": 41,
       "z": 6,
-      "name": "Rock_Stone"
+      "name": "Soil_Snow"
     },
     {
       "x": 6,
       "y": 42,
       "z": 6,
-      "name": "Rock_Stone"
+      "name": "Soil_Snow"
     },
     {
       "x": 6,
       "y": 43,
       "z": 6,
-      "name": "Rock_Stone"
+      "name": "Soil_Snow"
     },
     {
       "x": 6,
@@ -77999,13 +77468,13 @@
       "x": 6,
       "y": 41,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 6,
       "y": 42,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Soil_Snow"
     },
     {
       "x": 6,
@@ -78580,12 +78049,6 @@
     },
     {
       "x": 6,
-      "y": 39,
-      "z": 11,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 6,
       "y": 1,
       "z": 12,
       "name": "Rock_Stone"
@@ -78940,7 +78403,7 @@
       "x": 6,
       "y": 7,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 6,
@@ -79018,7 +78481,7 @@
       "x": 6,
       "y": 3,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 6,
@@ -79036,13 +78499,13 @@
       "x": 6,
       "y": 6,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 6,
       "y": 7,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 6,
@@ -79114,7 +78577,7 @@
       "x": 6,
       "y": 3,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 6,
@@ -79132,7 +78595,7 @@
       "x": 6,
       "y": 6,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 6,
@@ -79271,7 +78734,7 @@
       "x": 7,
       "y": 5,
       "z": -14,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -79291,7 +78754,7 @@
       "x": 7,
       "y": 6,
       "z": -13,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -79317,7 +78780,7 @@
       "x": 7,
       "y": 7,
       "z": -12,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -79355,7 +78818,7 @@
       "x": 7,
       "y": 8,
       "z": -11,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -79399,7 +78862,7 @@
       "x": 7,
       "y": 9,
       "z": -10,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -80375,45 +79838,14 @@
     },
     {
       "x": 7,
-      "y": 34,
-      "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 5
-    },
-    {
-      "x": 7,
-      "y": 35,
-      "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 5
-    },
-    {
-      "x": 7,
       "y": 36,
       "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 5
+      "name": "Rock_Stone_Half",
+      "rotation": 6
     },
     {
       "x": 7,
       "y": 37,
-      "z": 6,
-      "name": "Rock_Stone",
-      "support": 15
-    },
-    {
-      "x": 7,
-      "y": 39,
-      "z": 6,
-      "name": "Rock_Stone",
-      "support": 15
-    },
-    {
-      "x": 7,
-      "y": 40,
       "z": 6,
       "name": "Rock_Stone",
       "support": 15
@@ -80549,7 +79981,7 @@
       "x": 7,
       "y": 40,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 7,
@@ -80668,12 +80100,6 @@
     {
       "x": 7,
       "y": 39,
-      "z": 8,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 7,
-      "y": 40,
       "z": 8,
       "name": "Rock_Stone"
     },
@@ -81466,7 +80892,7 @@
       "x": 7,
       "y": 3,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 7,
@@ -81490,7 +80916,7 @@
       "x": 7,
       "y": 7,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 7,
@@ -81562,7 +80988,7 @@
       "x": 7,
       "y": 3,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 7,
@@ -81586,7 +81012,7 @@
       "x": 7,
       "y": 7,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 7,
@@ -81634,13 +81060,13 @@
       "x": 7,
       "y": 3,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 7,
       "y": 4,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 7,
@@ -81658,7 +81084,7 @@
       "x": 7,
       "y": 7,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 7,
@@ -81706,7 +81132,7 @@
       "x": 7,
       "y": 4,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 7,
@@ -81791,7 +81217,7 @@
       "x": 8,
       "y": 5,
       "z": -14,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -81811,7 +81237,7 @@
       "x": 8,
       "y": 6,
       "z": -13,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -81837,7 +81263,7 @@
       "x": 8,
       "y": 7,
       "z": -12,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -81869,7 +81295,7 @@
       "x": 8,
       "y": 8,
       "z": -11,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -81913,7 +81339,7 @@
       "x": 8,
       "y": 9,
       "z": -10,
-      "name": "Rock_Marble_Cobble_Stairs",
+      "name": "Rock_Stone_Brick_Stairs",
       "support": 15,
       "rotation": 2
     },
@@ -81961,14 +81387,6 @@
     },
     {
       "x": 8,
-      "y": 10,
-      "z": -9,
-      "name": "Rock_Marble_Brick_Wall",
-      "support": 15,
-      "rotation": 1
-    },
-    {
-      "x": 8,
       "y": 3,
       "z": -8,
       "name": "Rock_Stone"
@@ -82008,14 +81426,6 @@
       "y": 9,
       "z": -8,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 8,
-      "y": 10,
-      "z": -8,
-      "name": "Rock_Marble_Brick_Wall",
-      "support": 15,
-      "rotation": 1
     },
     {
       "x": 8,
@@ -82737,14 +82147,6 @@
     },
     {
       "x": 8,
-      "y": 29,
-      "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 8,
       "y": 30,
       "z": 4,
       "name": "Rock_Basalt",
@@ -82767,6 +82169,13 @@
       "y": 33,
       "z": 4,
       "name": "Rock_Basalt"
+    },
+    {
+      "x": 8,
+      "y": 34,
+      "z": 4,
+      "name": "Rock_Stone_Half",
+      "rotation": 6
     },
     {
       "x": 8,
@@ -82836,14 +82245,6 @@
     },
     {
       "x": 8,
-      "y": 29,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 8,
       "y": 30,
       "z": 5,
       "name": "Rock_Basalt"
@@ -82885,14 +82286,6 @@
       "z": 5,
       "name": "Rock_Stone",
       "support": 15
-    },
-    {
-      "x": 8,
-      "y": 37,
-      "z": 5,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 2
     },
     {
       "x": 8,
@@ -83036,15 +82429,7 @@
       "x": 8,
       "y": 39,
       "z": 6,
-      "name": "Rock_Stone",
-      "support": 15
-    },
-    {
-      "x": 8,
-      "y": 40,
-      "z": 6,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 8,
@@ -83179,7 +82564,7 @@
       "x": 8,
       "y": 40,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 8,
@@ -83298,12 +82683,6 @@
     {
       "x": 8,
       "y": 39,
-      "z": 8,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 8,
-      "y": 40,
       "z": 8,
       "name": "Rock_Stone"
     },
@@ -83872,7 +83251,7 @@
       "x": 8,
       "y": 1,
       "z": 13,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 8,
@@ -83986,13 +83365,13 @@
       "x": 8,
       "y": 1,
       "z": 14,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 8,
       "y": 2,
       "z": 14,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 8,
@@ -84098,13 +83477,13 @@
       "x": 8,
       "y": 2,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 8,
       "y": 3,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 8,
@@ -84186,9 +83565,16 @@
     },
     {
       "x": 8,
+      "y": 41,
+      "z": 15,
+      "name": "Rubble_Ice",
+      "support": 15
+    },
+    {
+      "x": 8,
       "y": 3,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 8,
@@ -84272,13 +83658,13 @@
       "x": 8,
       "y": 3,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 8,
       "y": 4,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 8,
@@ -84350,7 +83736,7 @@
       "x": 8,
       "y": 4,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 8,
@@ -84471,13 +83857,13 @@
       "x": 9,
       "y": 5,
       "z": -14,
-      "name": "Rock_Marble_Brick"
+      "name": "Rock_Stone_Brick"
     },
     {
       "x": 9,
       "y": 6,
       "z": -14,
-      "name": "Rock_Marble_Brick_Wall",
+      "name": "Rock_Stone_Brick_Wall",
       "support": 15,
       "rotation": 1
     },
@@ -84497,23 +83883,15 @@
       "x": 9,
       "y": 6,
       "z": -13,
-      "name": "Rock_Marble_Brick"
+      "name": "Rock_Stone_Brick"
     },
     {
       "x": 9,
       "y": 7,
       "z": -13,
-      "name": "Rock_Marble_Brick_Wall",
+      "name": "Rock_Stone_Brick_Wall",
       "support": 15,
       "rotation": 1
-    },
-    {
-      "x": 9,
-      "y": 9,
-      "z": -13,
-      "name": "WinterHoliday_Garland",
-      "support": 15,
-      "rotation": 3
     },
     {
       "x": 9,
@@ -84537,13 +83915,13 @@
       "x": 9,
       "y": 7,
       "z": -12,
-      "name": "Rock_Marble_Brick"
+      "name": "Rock_Stone_Brick"
     },
     {
       "x": 9,
       "y": 8,
       "z": -12,
-      "name": "Rock_Marble_Brick_Wall",
+      "name": "Rock_Stone_Brick_Wall",
       "support": 15,
       "rotation": 1
     },
@@ -84575,13 +83953,13 @@
       "x": 9,
       "y": 8,
       "z": -11,
-      "name": "Rock_Marble_Brick"
+      "name": "Rock_Stone_Brick"
     },
     {
       "x": 9,
       "y": 9,
       "z": -11,
-      "name": "Rock_Marble_Brick_Wall",
+      "name": "Rock_Stone_Brick_Wall",
       "support": 15,
       "rotation": 1
     },
@@ -84619,15 +83997,7 @@
       "x": 9,
       "y": 9,
       "z": -10,
-      "name": "Rock_Marble_Brick"
-    },
-    {
-      "x": 9,
-      "y": 10,
-      "z": -10,
-      "name": "Rock_Marble_Brick_Wall",
-      "support": 15,
-      "rotation": 1
+      "name": "Rock_Stone_Brick"
     },
     {
       "x": 9,
@@ -84760,13 +84130,6 @@
       "y": 10,
       "z": -7,
       "name": "Plant_Grass_Jungle",
-      "support": 15
-    },
-    {
-      "x": 9,
-      "y": 11,
-      "z": -7,
-      "name": "Plant_Bush_Lush",
       "support": 15
     },
     {
@@ -85434,14 +84797,6 @@
     },
     {
       "x": 9,
-      "y": 29,
-      "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 9,
       "y": 30,
       "z": 4,
       "name": "Rock_Basalt"
@@ -85469,9 +84824,15 @@
       "x": 9,
       "y": 34,
       "z": 4,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 2
+      "name": "Rock_Stone_Half",
+      "rotation": 6
+    },
+    {
+      "x": 9,
+      "y": 35,
+      "z": 4,
+      "name": "Rock_Stone_Half",
+      "rotation": 6
     },
     {
       "x": 9,
@@ -85542,14 +84903,6 @@
     },
     {
       "x": 9,
-      "y": 29,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 9,
       "y": 30,
       "z": 5,
       "name": "Rock_Stone"
@@ -85596,8 +84949,7 @@
       "x": 9,
       "y": 37,
       "z": 5,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 9,
@@ -85829,6 +85181,12 @@
     {
       "x": 9,
       "y": 8,
+      "z": 7,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 9,
+      "y": 9,
       "z": 7,
       "name": "Rock_Stone"
     },
@@ -86599,7 +85957,7 @@
       "x": 9,
       "y": 1,
       "z": 13,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 9,
@@ -86719,13 +86077,13 @@
       "x": 9,
       "y": 1,
       "z": 14,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 9,
       "y": 2,
       "z": 14,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 9,
@@ -86827,19 +86185,19 @@
       "x": 9,
       "y": 1,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 9,
       "y": 2,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 9,
       "y": 3,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 9,
@@ -86915,15 +86273,21 @@
     },
     {
       "x": 9,
+      "y": 41,
+      "z": 15,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": 9,
       "y": 2,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 9,
       "y": 3,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 9,
@@ -87011,99 +86375,111 @@
     },
     {
       "x": 9,
-      "y": 3,
-      "z": 17,
-      "name": "Soil_Calcite_Gravel"
-    },
-    {
-      "x": 9,
-      "y": 4,
-      "z": 17,
-      "name": "Soil_Calcite_Gravel"
-    },
-    {
-      "x": 9,
-      "y": 5,
-      "z": 17,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 9,
-      "y": 6,
-      "z": 17,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 9,
-      "y": 7,
-      "z": 17,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 9,
-      "y": 32,
-      "z": 17,
-      "name": "Rock_Basalt"
-    },
-    {
-      "x": 9,
-      "y": 33,
-      "z": 17,
-      "name": "Rock_Basalt"
-    },
-    {
-      "x": 9,
-      "y": 34,
-      "z": 17,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 9,
-      "y": 35,
-      "z": 17,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 9,
-      "y": 36,
-      "z": 17,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 9,
-      "y": 37,
-      "z": 17,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 9,
-      "y": 38,
-      "z": 17,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 9,
-      "y": 39,
-      "z": 17,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 9,
-      "y": 40,
-      "z": 17,
-      "name": "Rock_Stone"
+      "y": 41,
+      "z": 16,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 9,
       "y": 3,
+      "z": 17,
+      "name": "Soil_Basalt_Gravel"
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "z": 17,
+      "name": "Soil_Basalt_Gravel"
+    },
+    {
+      "x": 9,
+      "y": 5,
+      "z": 17,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 9,
+      "y": 6,
+      "z": 17,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 9,
+      "y": 7,
+      "z": 17,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 9,
+      "y": 32,
+      "z": 17,
+      "name": "Rock_Basalt"
+    },
+    {
+      "x": 9,
+      "y": 33,
+      "z": 17,
+      "name": "Rock_Basalt"
+    },
+    {
+      "x": 9,
+      "y": 34,
+      "z": 17,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 9,
+      "y": 35,
+      "z": 17,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 9,
+      "y": 36,
+      "z": 17,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 9,
+      "y": 37,
+      "z": 17,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 9,
+      "y": 38,
+      "z": 17,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 9,
+      "y": 39,
+      "z": 17,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 9,
+      "y": 40,
+      "z": 17,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 9,
+      "y": 41,
+      "z": 17,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": 9,
+      "y": 3,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 9,
       "y": 4,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 9,
@@ -87248,14 +86624,6 @@
     },
     {
       "x": 10,
-      "y": 9,
-      "z": -14,
-      "name": "WinterHoliday_Garland",
-      "support": 15,
-      "rotation": 2
-    },
-    {
-      "x": 10,
       "y": 4,
       "z": -13,
       "name": "Rock_Stone"
@@ -87271,28 +86639,6 @@
       "y": 6,
       "z": -13,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 10,
-      "y": 7,
-      "z": -13,
-      "name": "Rock_Marble_Brick_Decorative",
-      "support": 15
-    },
-    {
-      "x": 10,
-      "y": 8,
-      "z": -13,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 10,
-      "y": 9,
-      "z": -13,
-      "name": "*Rock_Marble_Brick_Stairs_State_Definitions_Corner_Left",
-      "rotation": 9
     },
     {
       "x": 10,
@@ -87317,21 +86663,6 @@
       "y": 7,
       "z": -12,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 10,
-      "y": 8,
-      "z": -12,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 10,
-      "y": 9,
-      "z": -12,
-      "name": "*Rock_Marble_Brick_Stairs_State_Definitions_Corner_Left",
-      "rotation": 10
     },
     {
       "x": 10,
@@ -87365,13 +86696,6 @@
     },
     {
       "x": 10,
-      "y": 9,
-      "z": -11,
-      "name": "WinterHoliday_Garland",
-      "support": 15
-    },
-    {
-      "x": 10,
       "y": 4,
       "z": -10,
       "name": "Rock_Stone"
@@ -87399,22 +86723,6 @@
       "y": 8,
       "z": -10,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 10,
-      "y": 9,
-      "z": -10,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 10,
-      "y": 10,
-      "z": -10,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 2
     },
     {
       "x": 10,
@@ -88212,14 +87520,6 @@
     },
     {
       "x": 10,
-      "y": 29,
-      "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 10,
       "y": 30,
       "z": 4,
       "name": "Rock_Stone"
@@ -88293,14 +87593,6 @@
     },
     {
       "x": 10,
-      "y": 29,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 10,
       "y": 30,
       "z": 5,
       "name": "Rock_Stone"
@@ -88356,8 +87648,7 @@
       "x": 10,
       "y": 38,
       "z": 5,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 10,
@@ -88511,13 +87802,13 @@
       "x": 10,
       "y": 39,
       "z": 6,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 10,
       "y": 40,
       "z": 6,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 10,
@@ -88596,6 +87887,12 @@
     {
       "x": 10,
       "y": 8,
+      "z": 7,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 10,
+      "y": 9,
       "z": 7,
       "name": "Rock_Stone"
     },
@@ -88693,7 +87990,19 @@
       "x": 10,
       "y": 41,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
+    },
+    {
+      "x": 10,
+      "y": 42,
+      "z": 7,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 10,
+      "y": 43,
+      "z": 7,
+      "name": "Soil_Snow"
     },
     {
       "x": 10,
@@ -89406,9 +88715,16 @@
     },
     {
       "x": 10,
+      "y": 41,
+      "z": 12,
+      "name": "Rubble_Ice_Medium",
+      "support": 15
+    },
+    {
+      "x": 10,
       "y": 1,
       "z": 13,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 10,
@@ -89534,7 +88850,7 @@
       "x": 10,
       "y": 1,
       "z": 14,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 10,
@@ -89640,15 +88956,21 @@
     },
     {
       "x": 10,
+      "y": 41,
+      "z": 14,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": 10,
       "y": 1,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 10,
       "y": 2,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 10,
@@ -89750,25 +89072,25 @@
       "x": 10,
       "y": 41,
       "z": 15,
-      "name": "Rock_Stone"
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 10,
       "y": 1,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 10,
       "y": 2,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 10,
       "y": 3,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 10,
@@ -89864,25 +89186,25 @@
       "x": 10,
       "y": 41,
       "z": 16,
-      "name": "Rock_Stone"
+      "name": "*Soil_Snow_Half_State_Definitions_Block"
     },
     {
       "x": 10,
       "y": 1,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 10,
       "y": 2,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 10,
       "y": 3,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 10,
@@ -89979,18 +89301,24 @@
       "y": 41,
       "z": 17,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 10,
+      "y": 42,
+      "z": 17,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 10,
       "y": 2,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 10,
       "y": 3,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 10,
@@ -90177,14 +89505,6 @@
     },
     {
       "x": 11,
-      "y": 9,
-      "z": -14,
-      "name": "WinterHoliday_Garland",
-      "support": 15,
-      "rotation": 2
-    },
-    {
-      "x": 11,
       "y": 4,
       "z": -13,
       "name": "Rock_Stone"
@@ -90200,28 +89520,6 @@
       "y": 6,
       "z": -13,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 11,
-      "y": 7,
-      "z": -13,
-      "name": "Rock_Marble_Brick_Decorative",
-      "support": 15
-    },
-    {
-      "x": 11,
-      "y": 8,
-      "z": -13,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 11,
-      "y": 9,
-      "z": -13,
-      "name": "*Rock_Marble_Brick_Stairs_State_Definitions_Corner_Left",
-      "rotation": 8
     },
     {
       "x": 11,
@@ -90246,21 +89544,6 @@
       "y": 7,
       "z": -12,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 11,
-      "y": 8,
-      "z": -12,
-      "name": "Rock_Marble_Brick_Pillar_Base",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 11,
-      "y": 9,
-      "z": -12,
-      "name": "*Rock_Marble_Brick_Stairs_State_Definitions_Corner_Left",
-      "rotation": 11
     },
     {
       "x": 11,
@@ -90333,9 +89616,8 @@
       "x": 11,
       "y": 9,
       "z": -10,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 8
+      "name": "Rock_Stone_Half",
+      "rotation": 6
     },
     {
       "x": 11,
@@ -90402,13 +89684,13 @@
       "x": 11,
       "y": 10,
       "z": -9,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 11,
       "y": 11,
       "z": -9,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -91083,6 +90365,12 @@
     },
     {
       "x": 11,
+      "y": 32,
+      "z": 3,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": 11,
       "y": 1,
       "z": 4,
       "name": "Rock_Stone"
@@ -91159,6 +90447,12 @@
       "y": 31,
       "z": 4,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 11,
+      "y": 32,
+      "z": 4,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 11,
@@ -91372,17 +90666,15 @@
       "x": 11,
       "y": 35,
       "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 7
+      "name": "Rock_Stone_Half",
+      "rotation": 6
     },
     {
       "x": 11,
       "y": 36,
       "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 7
+      "name": "Rock_Stone_Half",
+      "rotation": 6
     },
     {
       "x": 11,
@@ -91515,17 +90807,13 @@
       "x": 11,
       "y": 35,
       "z": 7,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 7
+      "name": "Rock_Stone"
     },
     {
       "x": 11,
       "y": 36,
       "z": 7,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 7
+      "name": "Rock_Stone"
     },
     {
       "x": 11,
@@ -91545,7 +90833,7 @@
       "x": 11,
       "y": 39,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 11,
@@ -91681,6 +90969,12 @@
       "y": 37,
       "z": 8,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 11,
+      "y": 38,
+      "z": 8,
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 11,
@@ -91862,6 +91156,12 @@
     },
     {
       "x": 11,
+      "y": 38,
+      "z": 9,
+      "name": "Rock_Ice_Fast"
+    },
+    {
+      "x": 11,
       "y": 2,
       "z": 10,
       "name": "Rock_Stone"
@@ -92210,6 +91510,12 @@
     },
     {
       "x": 11,
+      "y": 40,
+      "z": 12,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": 11,
       "y": 1,
       "z": 13,
       "name": "Rock_Stone"
@@ -92321,6 +91627,12 @@
       "y": 39,
       "z": 13,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 11,
+      "y": 40,
+      "z": 13,
+      "name": "*Soil_Snow_Half_State_Definitions_Block"
     },
     {
       "x": 11,
@@ -92332,7 +91644,7 @@
       "x": 11,
       "y": 1,
       "z": 14,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 11,
@@ -92435,18 +91747,24 @@
       "y": 40,
       "z": 14,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 11,
+      "y": 41,
+      "z": 14,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 11,
       "y": 0,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 11,
       "y": 1,
       "z": 15,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 11,
@@ -92554,19 +91872,19 @@
       "x": 11,
       "y": 41,
       "z": 15,
-      "name": "Rock_Stone"
+      "name": "*Soil_Snow_Half_State_Definitions_Block"
     },
     {
       "x": 11,
       "y": 0,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 11,
       "y": 1,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 11,
@@ -92678,15 +91996,21 @@
     },
     {
       "x": 11,
+      "y": 42,
+      "z": 16,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": 11,
       "y": 1,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 11,
       "y": 2,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 11,
@@ -92794,7 +92118,7 @@
       "x": 11,
       "y": 2,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 11,
@@ -92996,171 +92320,155 @@
     },
     {
       "x": 11,
-      "y": 30,
+      "y": 29,
       "z": 20,
-      "name": "Rock_Basalt"
-    },
-    {
-      "x": 11,
-      "y": 31,
-      "z": 20,
-      "name": "Rock_Basalt"
-    },
-    {
-      "x": 11,
-      "y": 34,
-      "z": 20,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 7
-    },
-    {
-      "x": 11,
-      "y": 35,
-      "z": 20,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 11,
-      "y": 36,
-      "z": 20,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 11,
-      "y": 37,
-      "z": 20,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 11,
-      "y": 38,
-      "z": 20,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 4,
-      "z": -14,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 5,
-      "z": -14,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 4,
-      "z": -13,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 5,
-      "z": -13,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 6,
-      "z": -13,
-      "name": "Rock_Stone",
-      "support": 15
-    },
-    {
-      "x": 12,
-      "y": 7,
-      "z": -13,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 9,
-      "z": -13,
-      "name": "WinterHoliday_Garland",
-      "support": 15,
-      "rotation": 1
-    },
-    {
-      "x": 12,
-      "y": 4,
-      "z": -12,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 5,
-      "z": -12,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 6,
-      "z": -12,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 7,
-      "z": -12,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 8,
-      "z": -12,
-      "name": "Rock_Stone",
-      "support": 15
-    },
-    {
-      "x": 12,
-      "y": 9,
-      "z": -12,
-      "name": "WinterHoliday_Garland",
-      "support": 15,
-      "rotation": 1
-    },
-    {
-      "x": 12,
-      "y": 4,
-      "z": -11,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 5,
-      "z": -11,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 6,
-      "z": -11,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 7,
-      "z": -11,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 8,
-      "z": -11,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 12,
-      "y": 9,
-      "z": -11,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
+      "name": "Rock_Ice_Icicles",
       "rotation": 8
     },
     {
+      "x": 11,
+      "y": 30,
+      "z": 20,
+      "name": "Rock_Basalt"
+    },
+    {
+      "x": 11,
+      "y": 31,
+      "z": 20,
+      "name": "Rock_Basalt"
+    },
+    {
+      "x": 11,
+      "y": 35,
+      "z": 20,
+      "name": "Rock_Stone_Half",
+      "rotation": 4
+    },
+    {
+      "x": 11,
+      "y": 36,
+      "z": 20,
+      "name": "Rock_Stone_Half",
+      "rotation": 4
+    },
+    {
+      "x": 11,
+      "y": 37,
+      "z": 20,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 11,
+      "y": 38,
+      "z": 20,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 4,
+      "z": -14,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 5,
+      "z": -14,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 4,
+      "z": -13,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 5,
+      "z": -13,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 6,
+      "z": -13,
+      "name": "Rock_Stone",
+      "support": 15
+    },
+    {
+      "x": 12,
+      "y": 7,
+      "z": -13,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 4,
+      "z": -12,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 5,
+      "z": -12,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 6,
+      "z": -12,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 7,
+      "z": -12,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 8,
+      "z": -12,
+      "name": "Rock_Stone",
+      "support": 15
+    },
+    {
+      "x": 12,
+      "y": 4,
+      "z": -11,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 5,
+      "z": -11,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 6,
+      "z": -11,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 7,
+      "z": -11,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 8,
+      "z": -11,
+      "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 9,
+      "z": -11,
+      "name": "Rock_Stone_Half",
+      "rotation": 6
+    },
+    {
       "x": 12,
       "y": 10,
       "z": -11,
@@ -93176,7 +92484,7 @@
       "x": 12,
       "y": 12,
       "z": -11,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -93226,7 +92534,7 @@
       "x": 12,
       "y": 10,
       "z": -10,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 12,
@@ -93238,7 +92546,7 @@
       "x": 12,
       "y": 12,
       "z": -10,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -93300,7 +92608,7 @@
       "x": 12,
       "y": 12,
       "z": -9,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -93356,7 +92664,7 @@
       "x": 12,
       "y": 10,
       "z": -8,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 12,
@@ -93984,9 +93292,7 @@
       "x": 12,
       "y": 9,
       "z": 3,
-      "name": "Rock_Marble_Stairs",
-      "support": 15,
-      "rotation": 3
+      "name": "Rock_Stone"
     },
     {
       "x": 12,
@@ -94020,6 +93326,12 @@
       "y": 31,
       "z": 3,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 32,
+      "z": 3,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 12,
@@ -94129,11 +93441,9 @@
     },
     {
       "x": 12,
-      "y": 33,
+      "y": 32,
       "z": 4,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 9
+      "name": "*Soil_Snow_Half_State_Definitions_Block"
     },
     {
       "x": 12,
@@ -94269,9 +93579,7 @@
       "x": 12,
       "y": 32,
       "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 6
+      "name": "Rock_Stone"
     },
     {
       "x": 12,
@@ -94480,7 +93788,7 @@
       "x": 12,
       "y": 39,
       "z": 6,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 12,
@@ -94634,8 +93942,7 @@
       "x": 12,
       "y": 39,
       "z": 7,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 12,
@@ -94768,6 +94075,12 @@
       "y": 38,
       "z": 8,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 39,
+      "z": 8,
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 12,
@@ -94945,6 +94258,12 @@
     },
     {
       "x": 12,
+      "y": 38,
+      "z": 9,
+      "name": "Rock_Ice_Fast"
+    },
+    {
+      "x": 12,
       "y": 0,
       "z": 10,
       "name": "Rock_Stone"
@@ -95329,6 +94648,12 @@
     },
     {
       "x": 12,
+      "y": 40,
+      "z": 12,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": 12,
       "y": 1,
       "z": 13,
       "name": "Rock_Stone"
@@ -95452,6 +94777,12 @@
       "y": 39,
       "z": 13,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 40,
+      "z": 13,
+      "name": "*Soil_Snow_Half_State_Definitions_Block"
     },
     {
       "x": 12,
@@ -95578,6 +94909,12 @@
       "y": 40,
       "z": 14,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 12,
+      "y": 41,
+      "z": 14,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 12,
@@ -95691,7 +95028,7 @@
       "x": 12,
       "y": 41,
       "z": 15,
-      "name": "Rock_Stone"
+      "name": "*Soil_Snow_Half_State_Definitions_Block"
     },
     {
       "x": 12,
@@ -95703,7 +95040,7 @@
       "x": 12,
       "y": 1,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 12,
@@ -95815,21 +95152,27 @@
     },
     {
       "x": 12,
+      "y": 42,
+      "z": 16,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": 12,
       "y": 0,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 12,
       "y": 1,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 12,
       "y": 2,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 12,
@@ -95937,13 +95280,13 @@
       "x": 12,
       "y": 1,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 12,
       "y": 2,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 12,
@@ -96069,7 +95412,7 @@
       "x": 12,
       "y": 2,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 12,
@@ -96199,23 +95542,10 @@
     },
     {
       "x": 12,
-      "y": 33,
-      "z": 20,
-      "name": "*Rock_Marble_Cobble_Half_State_Definitions_Block",
-      "rotation": 7
-    },
-    {
-      "x": 12,
-      "y": 34,
-      "z": 20,
-      "name": "*Rock_Marble_Cobble_Half_State_Definitions_Block",
-      "rotation": 7
-    },
-    {
-      "x": 12,
       "y": 35,
       "z": 20,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": 12,
@@ -96336,9 +95666,8 @@
       "x": 13,
       "y": 9,
       "z": -11,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 8
+      "name": "Rock_Stone_Half",
+      "rotation": 6
     },
     {
       "x": 13,
@@ -96356,9 +95685,7 @@
       "x": 13,
       "y": 12,
       "z": -11,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 2
+      "name": "Rock_Stone_Half"
     },
     {
       "x": 13,
@@ -96486,7 +95813,7 @@
       "x": 13,
       "y": 12,
       "z": -9,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -96547,7 +95874,7 @@
       "x": 13,
       "y": 12,
       "z": -8,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -97260,14 +96587,6 @@
     },
     {
       "x": 13,
-      "y": 33,
-      "z": 3,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 13,
       "y": 34,
       "z": 3,
       "name": "Rock_Basalt",
@@ -97421,9 +96740,7 @@
       "x": 13,
       "y": 32,
       "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 13,
@@ -97483,15 +96800,13 @@
       "x": 13,
       "y": 42,
       "z": 4,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 13,
       "y": 43,
       "z": 4,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 13,
@@ -98316,19 +97631,19 @@
       "x": 13,
       "y": 39,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 13,
       "y": 40,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 13,
       "y": 41,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 13,
@@ -98926,6 +98241,12 @@
     },
     {
       "x": 13,
+      "y": 40,
+      "z": 12,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": 13,
       "y": 0,
       "z": 13,
       "name": "Rock_Stone"
@@ -99058,6 +98379,12 @@
     },
     {
       "x": 13,
+      "y": 40,
+      "z": 13,
+      "name": "*Soil_Snow_Half_State_Definitions_Block"
+    },
+    {
+      "x": 13,
       "y": 0,
       "z": 14,
       "name": "Rock_Stone"
@@ -99187,6 +98514,12 @@
       "y": 40,
       "z": 14,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 13,
+      "y": 41,
+      "z": 14,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 13,
@@ -99324,7 +98657,7 @@
       "x": 13,
       "y": 41,
       "z": 15,
-      "name": "Rock_Stone"
+      "name": "*Soil_Snow_Half_State_Definitions_Block"
     },
     {
       "x": 13,
@@ -99468,13 +98801,13 @@
       "x": 13,
       "y": 0,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 13,
       "y": 1,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 13,
@@ -99606,19 +98939,19 @@
       "x": 13,
       "y": 0,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 13,
       "y": 1,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 13,
       "y": 2,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 13,
@@ -99738,13 +99071,13 @@
       "x": 13,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 13,
       "y": 2,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 13,
@@ -99876,7 +99209,7 @@
       "x": 13,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 13,
@@ -99910,17 +99243,10 @@
     },
     {
       "x": 13,
-      "y": 32,
-      "z": 20,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 13,
       "y": 33,
       "z": 20,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": 13,
@@ -100116,9 +99442,8 @@
       "x": 14,
       "y": 9,
       "z": -10,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 8
+      "name": "Rock_Stone_Half",
+      "rotation": 6
     },
     {
       "x": 14,
@@ -100136,9 +99461,7 @@
       "x": 14,
       "y": 12,
       "z": -10,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 1
+      "name": "Rock_Stone_Half"
     },
     {
       "x": 14,
@@ -100198,7 +99521,7 @@
       "x": 14,
       "y": 12,
       "z": -9,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -100272,7 +99595,7 @@
       "x": 14,
       "y": 12,
       "z": -8,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -100346,7 +99669,7 @@
       "x": 14,
       "y": 12,
       "z": -7,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -100894,14 +100217,6 @@
     },
     {
       "x": 14,
-      "y": 28,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 14,
       "y": 29,
       "z": 2,
       "name": "Rock_Basalt",
@@ -100912,6 +100227,21 @@
       "y": 30,
       "z": 2,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 14,
+      "y": 32,
+      "z": 2,
+      "name": "Rock_Ice_Stalactite_Large",
+      "filler": 31744,
+      "rotation": 8
+    },
+    {
+      "x": 14,
+      "y": 33,
+      "z": 2,
+      "name": "Rock_Ice_Stalactite_Large",
+      "rotation": 8
     },
     {
       "x": 14,
@@ -101057,17 +100387,13 @@
       "x": 14,
       "y": 27,
       "z": 3,
-      "name": "Rock_Marble",
-      "support": 15,
-      "rotation": 32
+      "name": "Rock_Stone"
     },
     {
       "x": 14,
       "y": 28,
       "z": 3,
-      "name": "Rock_Marble",
-      "support": 15,
-      "rotation": 32
+      "name": "Rock_Stone"
     },
     {
       "x": 14,
@@ -101086,14 +100412,6 @@
       "y": 31,
       "z": 3,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 14,
-      "y": 33,
-      "z": 3,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 14,
@@ -101147,13 +100465,13 @@
       "x": 14,
       "y": 42,
       "z": 3,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 14,
       "y": 43,
       "z": 3,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 14,
@@ -101253,14 +100571,6 @@
     },
     {
       "x": 14,
-      "y": 32,
-      "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 14,
       "y": 33,
       "z": 4,
       "name": "Rock_Stone"
@@ -101335,7 +100645,7 @@
       "x": 14,
       "y": 44,
       "z": 4,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 14,
@@ -101355,7 +100665,7 @@
       "x": 14,
       "y": 47,
       "z": 4,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 14,
@@ -102306,7 +101616,7 @@
       "x": 14,
       "y": 42,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 14,
@@ -103138,6 +102448,12 @@
     },
     {
       "x": 14,
+      "y": 40,
+      "z": 13,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": 14,
       "y": 0,
       "z": 14,
       "name": "Rock_Stone"
@@ -103283,6 +102599,12 @@
     },
     {
       "x": 14,
+      "y": 41,
+      "z": 14,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": 14,
       "y": 0,
       "z": 15,
       "name": "Rock_Stone"
@@ -103430,6 +102752,12 @@
       "y": 40,
       "z": 15,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 14,
+      "y": 41,
+      "z": 15,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 14,
@@ -103741,13 +103069,13 @@
       "x": 14,
       "y": 0,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 14,
       "y": 1,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 14,
@@ -103883,21 +103211,28 @@
     },
     {
       "x": 14,
+      "y": 42,
+      "z": 18,
+      "name": "Rubble_Stone",
+      "support": 15
+    },
+    {
+      "x": 14,
       "y": 0,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 14,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 14,
       "y": 2,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 14,
@@ -104023,13 +103358,13 @@
       "x": 14,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 14,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 14,
@@ -104069,17 +103404,10 @@
     },
     {
       "x": 14,
-      "y": 32,
-      "z": 20,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 14,
       "y": 33,
       "z": 20,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": 14,
@@ -104255,13 +103583,6 @@
     },
     {
       "x": 15,
-      "y": 9,
-      "z": -10,
-      "name": "Plant_Bush_Lush",
-      "support": 15
-    },
-    {
-      "x": 15,
       "y": 2,
       "z": -9,
       "name": "Rock_Stone"
@@ -104306,9 +103627,8 @@
       "x": 15,
       "y": 9,
       "z": -9,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 8
+      "name": "Rock_Stone_Half",
+      "rotation": 5
     },
     {
       "x": 15,
@@ -104326,9 +103646,7 @@
       "x": 15,
       "y": 12,
       "z": -9,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 1
+      "name": "Rock_Stone_Half"
     },
     {
       "x": 15,
@@ -104388,14 +103706,14 @@
       "x": 15,
       "y": 11,
       "z": -8,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
       "x": 15,
       "y": 12,
       "z": -8,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -104469,7 +103787,7 @@
       "x": 15,
       "y": 12,
       "z": -7,
-      "name": "Soil_Seaweed_Block",
+      "name": "Soil_Grass_Full",
       "support": 15
     },
     {
@@ -104958,6 +104276,13 @@
     },
     {
       "x": 15,
+      "y": 12,
+      "z": 1,
+      "name": "Rubble_Ice_Medium",
+      "support": 15
+    },
+    {
+      "x": 15,
       "y": 26,
       "z": 1,
       "name": "Rock_Basalt"
@@ -104967,14 +104292,6 @@
       "y": 27,
       "z": 1,
       "name": "Rock_Basalt"
-    },
-    {
-      "x": 15,
-      "y": 31,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 15,
@@ -105119,14 +104436,6 @@
     },
     {
       "x": 15,
-      "y": 28,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 15,
       "y": 29,
       "z": 2,
       "name": "Rock_Stone",
@@ -105138,14 +104447,6 @@
       "z": 2,
       "name": "Rock_Stone",
       "support": 15
-    },
-    {
-      "x": 15,
-      "y": 31,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 15,
@@ -105216,13 +104517,13 @@
       "x": 15,
       "y": 42,
       "z": 2,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 15,
       "y": 43,
       "z": 2,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 15,
@@ -105384,9 +104685,7 @@
       "x": 15,
       "y": 28,
       "z": 3,
-      "name": "Rock_Marble",
-      "support": 15,
-      "rotation": 32
+      "name": "Rock_Stone"
     },
     {
       "x": 15,
@@ -105484,19 +104783,19 @@
       "x": 15,
       "y": 44,
       "z": 3,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 15,
       "y": 45,
       "z": 3,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 15,
       "y": 46,
       "z": 3,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 15,
@@ -106653,7 +105952,7 @@
       "x": 15,
       "y": 47,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 15,
@@ -106894,22 +106193,13 @@
       "x": 15,
       "y": 45,
       "z": 9,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 15,
       "y": 46,
       "z": 9,
-      "name": "Rock_Stone",
-      "support": 15
-    },
-    {
-      "x": 15,
-      "y": 47,
-      "z": 9,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 15,
@@ -107089,19 +106379,19 @@
       "x": 15,
       "y": 42,
       "z": 10,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 15,
       "y": 43,
       "z": 10,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 15,
       "y": 44,
       "z": 10,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 15,
@@ -107287,7 +106577,7 @@
       "x": 15,
       "y": 42,
       "z": 11,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 15,
@@ -108424,13 +107714,13 @@
       "x": 15,
       "y": 0,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 15,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 15,
@@ -108556,19 +107846,19 @@
       "x": 15,
       "y": 0,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 15,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 15,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 15,
@@ -108605,14 +107895,6 @@
       "y": 30,
       "z": 20,
       "name": "Rock_Basalt"
-    },
-    {
-      "x": 15,
-      "y": 32,
-      "z": 20,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 15,
@@ -108827,9 +108109,8 @@
       "x": 16,
       "y": 9,
       "z": -8,
-      "name": "Rock_Marble_Cobble_Stairs",
-      "support": 15,
-      "rotation": 11
+      "name": "Rock_Stone_Half",
+      "rotation": 6
     },
     {
       "x": 16,
@@ -109237,6 +108518,13 @@
     },
     {
       "x": 16,
+      "y": 12,
+      "z": -1,
+      "name": "Rubble_Ice",
+      "support": 15
+    },
+    {
+      "x": 16,
       "y": 3,
       "z": 0,
       "name": "Rock_Stone"
@@ -109393,14 +108681,6 @@
       "y": 27,
       "z": 1,
       "name": "Rock_Basalt"
-    },
-    {
-      "x": 16,
-      "y": 31,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 16,
@@ -109567,14 +108847,6 @@
     },
     {
       "x": 16,
-      "y": 28,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 16,
       "y": 29,
       "z": 2,
       "name": "Rock_Stone"
@@ -109584,14 +108856,6 @@
       "y": 30,
       "z": 2,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 16,
-      "y": 31,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 16,
@@ -109657,7 +108921,7 @@
       "x": 16,
       "y": 42,
       "z": 2,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 16,
@@ -109863,9 +109127,7 @@
       "x": 16,
       "y": 28,
       "z": 3,
-      "name": "Rock_Marble",
-      "support": 15,
-      "rotation": 32
+      "name": "Rock_Stone"
     },
     {
       "x": 16,
@@ -109961,13 +109223,13 @@
       "x": 16,
       "y": 44,
       "z": 3,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 16,
       "y": 45,
       "z": 3,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 16,
@@ -111211,19 +110473,19 @@
       "x": 16,
       "y": 48,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 16,
       "y": 49,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 16,
       "y": 50,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 16,
@@ -111464,22 +110726,13 @@
       "x": 16,
       "y": 46,
       "z": 9,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 16,
       "y": 47,
       "z": 9,
-      "name": "Rock_Stone",
-      "support": 15
-    },
-    {
-      "x": 16,
-      "y": 48,
-      "z": 9,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 16,
@@ -111695,13 +110948,13 @@
       "x": 16,
       "y": 44,
       "z": 10,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 16,
       "y": 45,
       "z": 10,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 16,
@@ -111911,7 +111164,7 @@
       "x": 16,
       "y": 43,
       "z": 11,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 16,
@@ -112970,7 +112223,7 @@
       "x": 16,
       "y": 1,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 16,
@@ -113132,13 +112385,13 @@
       "x": 16,
       "y": 0,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 16,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 16,
@@ -113276,13 +112529,13 @@
       "x": 16,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 16,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 16,
@@ -113316,6 +112569,21 @@
     },
     {
       "x": 16,
+      "y": 26,
+      "z": 20,
+      "name": "Rock_Ice_Stalactite_Large",
+      "filler": 31744,
+      "rotation": 8
+    },
+    {
+      "x": 16,
+      "y": 27,
+      "z": 20,
+      "name": "Rock_Ice_Stalactite_Large",
+      "rotation": 8
+    },
+    {
+      "x": 16,
       "y": 28,
       "z": 20,
       "name": "Rock_Stone"
@@ -113337,7 +112605,8 @@
       "x": 16,
       "y": 32,
       "z": 20,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": 16,
@@ -114057,14 +113326,6 @@
     },
     {
       "x": 17,
-      "y": 31,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 17,
       "y": 32,
       "z": 1,
       "name": "Rock_Basalt"
@@ -114271,14 +113532,6 @@
     },
     {
       "x": 17,
-      "y": 31,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 17,
       "y": 32,
       "z": 2,
       "name": "Rock_Stone"
@@ -114335,13 +113588,13 @@
       "x": 17,
       "y": 41,
       "z": 2,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 17,
       "y": 42,
       "z": 2,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 17,
@@ -114536,9 +113789,7 @@
       "x": 17,
       "y": 28,
       "z": 3,
-      "name": "Rock_Marble",
-      "support": 15,
-      "rotation": 32
+      "name": "Rock_Stone"
     },
     {
       "x": 17,
@@ -114628,7 +113879,7 @@
       "x": 17,
       "y": 43,
       "z": 3,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 17,
@@ -114648,15 +113899,13 @@
       "x": 17,
       "y": 46,
       "z": 3,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 17,
       "y": 47,
       "z": 3,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 17,
@@ -116011,31 +115260,31 @@
       "x": 17,
       "y": 47,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 17,
       "y": 48,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 17,
       "y": 49,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 17,
       "y": 50,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 17,
       "y": 51,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 17,
@@ -116319,13 +115568,13 @@
       "x": 17,
       "y": 45,
       "z": 9,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 17,
       "y": 46,
       "z": 9,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 17,
@@ -116595,7 +115844,7 @@
       "x": 17,
       "y": 44,
       "z": 10,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 17,
@@ -117301,6 +116550,13 @@
     },
     {
       "x": 17,
+      "y": 41,
+      "z": 13,
+      "name": "Rubble_Stone",
+      "support": 15
+    },
+    {
+      "x": 17,
       "y": 0,
       "z": 14,
       "name": "Rock_Stone"
@@ -117845,7 +117101,7 @@
       "x": 17,
       "y": 1,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 17,
@@ -118007,7 +117263,7 @@
       "x": 17,
       "y": 1,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 17,
@@ -118163,13 +117419,13 @@
       "x": 17,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 17,
       "y": 2,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 17,
@@ -118301,13 +117557,13 @@
       "x": 17,
       "y": 1,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 17,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 17,
@@ -118361,7 +117617,8 @@
       "x": 17,
       "y": 32,
       "z": 20,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": 17,
@@ -118790,14 +118047,6 @@
     },
     {
       "x": 18,
-      "y": 18,
-      "z": -1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 7
-    },
-    {
-      "x": 18,
       "y": 4,
       "z": 0,
       "name": "Rock_Stone"
@@ -118894,14 +118143,6 @@
       "z": 0,
       "name": "Rock_Stone",
       "support": 15
-    },
-    {
-      "x": 18,
-      "y": 27,
-      "z": 0,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 2
     },
     {
       "x": 18,
@@ -119028,21 +118269,6 @@
     },
     {
       "x": 18,
-      "y": 24,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15
-    },
-    {
-      "x": 18,
-      "y": 25,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 18,
       "y": 26,
       "z": 1,
       "name": "Rock_Basalt"
@@ -119052,14 +118278,6 @@
       "y": 27,
       "z": 1,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 18,
-      "y": 31,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 18,
@@ -119246,14 +118464,6 @@
     },
     {
       "x": 18,
-      "y": 31,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 18,
       "y": 32,
       "z": 2,
       "name": "Rock_Stone"
@@ -119532,29 +118742,25 @@
       "x": 18,
       "y": 41,
       "z": 3,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 18,
       "y": 42,
       "z": 3,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 18,
       "y": 43,
       "z": 3,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 18,
       "y": 44,
       "z": 3,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 18,
@@ -120686,13 +119892,13 @@
       "x": 18,
       "y": 47,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 18,
       "y": 48,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 18,
@@ -120976,7 +120182,7 @@
       "x": 18,
       "y": 47,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 18,
@@ -121252,13 +120458,13 @@
       "x": 18,
       "y": 45,
       "z": 9,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 18,
       "y": 46,
       "z": 9,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 18,
@@ -121528,7 +120734,7 @@
       "x": 18,
       "y": 44,
       "z": 10,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 18,
@@ -122870,7 +122076,7 @@
       "x": 18,
       "y": 1,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 18,
@@ -123038,7 +122244,7 @@
       "x": 18,
       "y": 1,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 18,
@@ -123198,15 +122404,22 @@
     },
     {
       "x": 18,
+      "y": 39,
+      "z": 18,
+      "name": "Rubble_Stone",
+      "support": 15
+    },
+    {
+      "x": 18,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 18,
       "y": 2,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 18,
@@ -123338,7 +122551,7 @@
       "x": 18,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 18,
@@ -123386,7 +122599,8 @@
       "x": 18,
       "y": 32,
       "z": 20,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": 18,
@@ -123742,20 +122956,6 @@
     },
     {
       "x": 19,
-      "y": 19,
-      "z": -1,
-      "name": "Rock_Stone",
-      "support": 15
-    },
-    {
-      "x": 19,
-      "y": 20,
-      "z": -1,
-      "name": "Soil_Snow_Half",
-      "support": 15
-    },
-    {
-      "x": 19,
       "y": 4,
       "z": 0,
       "name": "Rock_Stone"
@@ -123857,14 +123057,6 @@
       "y": 26,
       "z": 0,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 19,
-      "y": 27,
-      "z": 0,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 2
     },
     {
       "x": 19,
@@ -123992,14 +123184,6 @@
     },
     {
       "x": 19,
-      "y": 25,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 19,
       "y": 26,
       "z": 1,
       "name": "Rock_Stone"
@@ -124009,14 +123193,6 @@
       "y": 27,
       "z": 1,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 19,
-      "y": 31,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 19,
@@ -124199,14 +123375,6 @@
       "y": 30,
       "z": 2,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 19,
-      "y": 31,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 19,
@@ -124414,14 +123582,6 @@
     },
     {
       "x": 19,
-      "y": 31,
-      "z": 3,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 19,
       "y": 32,
       "z": 3,
       "name": "Rock_Stone"
@@ -124472,14 +123632,13 @@
       "x": 19,
       "y": 40,
       "z": 3,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 19,
       "y": 41,
       "z": 3,
-      "name": "*Rock_Marble_Cobble_Half_State_Definitions_Block",
-      "rotation": 5
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 19,
@@ -124741,7 +123900,7 @@
       "x": 19,
       "y": 42,
       "z": 4,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 19,
@@ -125631,13 +124790,13 @@
       "x": 19,
       "y": 47,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 19,
       "y": 48,
       "z": 7,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 19,
@@ -125913,7 +125072,7 @@
       "x": 19,
       "y": 46,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 19,
@@ -126183,13 +125342,13 @@
       "x": 19,
       "y": 44,
       "z": 9,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 19,
       "y": 45,
       "z": 9,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 19,
@@ -127669,7 +126828,7 @@
       "x": 19,
       "y": 1,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 19,
@@ -127851,7 +127010,7 @@
       "x": 19,
       "y": 1,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 19,
@@ -128007,13 +127166,13 @@
       "x": 19,
       "y": 1,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 19,
       "y": 2,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 19,
@@ -128175,13 +127334,13 @@
       "x": 19,
       "y": 1,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 19,
       "y": 2,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 19,
@@ -128295,7 +127454,7 @@
       "x": 19,
       "y": 2,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 19,
@@ -128343,13 +127502,15 @@
       "x": 19,
       "y": 32,
       "z": 20,
-      "name": "Soil_Snow"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": 19,
       "y": 33,
       "z": 20,
-      "name": "Rock_Stone"
+      "name": "Rock_Stone_Half",
+      "rotation": 4
     },
     {
       "x": 20,
@@ -128770,13 +127931,6 @@
     },
     {
       "x": 20,
-      "y": 27,
-      "z": 0,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Left",
-      "rotation": 1
-    },
-    {
-      "x": 20,
       "y": 4,
       "z": 1,
       "name": "Rock_Stone"
@@ -128899,14 +128053,6 @@
       "z": 1,
       "name": "Rock_Stone",
       "support": 15
-    },
-    {
-      "x": 20,
-      "y": 25,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 20,
@@ -129099,14 +128245,6 @@
     },
     {
       "x": 20,
-      "y": 31,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 20,
       "y": 32,
       "z": 2,
       "name": "Rock_Stone"
@@ -129305,14 +128443,6 @@
       "y": 30,
       "z": 3,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 20,
-      "y": 31,
-      "z": 3,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 20,
@@ -129594,22 +128724,19 @@
       "x": 20,
       "y": 40,
       "z": 4,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 20,
       "y": 41,
       "z": 4,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 20,
       "y": 42,
       "z": 4,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 20,
@@ -130169,8 +129296,7 @@
       "x": 20,
       "y": 46,
       "z": 6,
-      "name": "*Rock_Chalk_Cobble_Half_State_Definitions_Block",
-      "rotation": 5
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 20,
@@ -130442,8 +129568,7 @@
       "x": 20,
       "y": 46,
       "z": 7,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 20,
@@ -130698,25 +129823,25 @@
       "x": 20,
       "y": 42,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 20,
       "y": 43,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 20,
       "y": 44,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 20,
       "y": 45,
       "z": 8,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 20,
@@ -130967,18 +130092,6 @@
     {
       "x": 20,
       "y": 42,
-      "z": 9,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 20,
-      "y": 43,
-      "z": 9,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 20,
-      "y": 44,
       "z": 9,
       "name": "Rock_Stone"
     },
@@ -132410,7 +131523,7 @@
       "x": 20,
       "y": 1,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 20,
@@ -132598,7 +131711,7 @@
       "x": 20,
       "y": 1,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 20,
@@ -132766,13 +131879,13 @@
       "x": 20,
       "y": 1,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 20,
       "y": 2,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 20,
@@ -132916,13 +132029,13 @@
       "x": 20,
       "y": 2,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 20,
       "y": 3,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 20,
@@ -133006,7 +132119,7 @@
       "x": 20,
       "y": 3,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 20,
@@ -133060,18 +132173,6 @@
       "x": 20,
       "y": 32,
       "z": 20,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 20,
-      "y": 31,
-      "z": 21,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 20,
-      "y": 32,
-      "z": 21,
       "name": "Soil_Snow"
     },
     {
@@ -133562,14 +132663,6 @@
     },
     {
       "x": 21,
-      "y": 25,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 21,
       "y": 26,
       "z": 1,
       "name": "Rock_Stone"
@@ -133707,14 +132800,6 @@
       "y": 24,
       "z": 2,
       "name": "Rock_Basalt"
-    },
-    {
-      "x": 21,
-      "y": 25,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 21,
@@ -133908,14 +132993,6 @@
     },
     {
       "x": 21,
-      "y": 28,
-      "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 21,
       "y": 29,
       "z": 3,
       "name": "Rock_Stone"
@@ -133925,14 +133002,6 @@
       "y": 30,
       "z": 3,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 21,
-      "y": 31,
-      "z": 3,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 21,
@@ -134950,29 +134019,25 @@
       "x": 21,
       "y": 41,
       "z": 7,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 21,
       "y": 42,
       "z": 7,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 21,
       "y": 43,
       "z": 7,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 21,
       "y": 44,
       "z": 7,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 21,
@@ -136104,6 +135169,13 @@
     },
     {
       "x": 21,
+      "y": 39,
+      "z": 12,
+      "name": "Rubble_Stone",
+      "support": 15
+    },
+    {
+      "x": 21,
       "y": 1,
       "z": 13,
       "name": "Rock_Stone"
@@ -136775,7 +135847,7 @@
       "x": 21,
       "y": 1,
       "z": 16,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 21,
@@ -136953,7 +136025,7 @@
       "x": 21,
       "y": 1,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 21,
@@ -137103,13 +136175,13 @@
       "x": 21,
       "y": 1,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 21,
       "y": 2,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 21,
@@ -137229,13 +136301,13 @@
       "x": 21,
       "y": 2,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 21,
       "y": 3,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 21,
@@ -137325,13 +136397,13 @@
       "x": 21,
       "y": 3,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 21,
       "y": 4,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 21,
@@ -137391,13 +136463,8 @@
       "x": 21,
       "y": 31,
       "z": 21,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 21,
-      "y": 32,
-      "z": 21,
-      "name": "Soil_Snow"
+      "name": "Soil_Snow_Half",
+      "rotation": 4
     },
     {
       "x": 22,
@@ -137561,6 +136628,13 @@
     },
     {
       "x": 22,
+      "y": 13,
+      "z": -1,
+      "name": "Rubble_Ice_Medium",
+      "support": 15
+    },
+    {
+      "x": 22,
       "y": 15,
       "z": -1,
       "name": "*Glowworm_Strings_State_Definitions_Tip"
@@ -137795,9 +136869,7 @@
       "x": 22,
       "y": 24,
       "z": 1,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 2
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 22,
@@ -137921,14 +136993,6 @@
       "z": 2,
       "name": "Rock_Stone",
       "support": 15
-    },
-    {
-      "x": 22,
-      "y": 25,
-      "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 22,
@@ -138087,14 +137151,6 @@
     },
     {
       "x": 22,
-      "y": 25,
-      "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 22,
       "y": 26,
       "z": 3,
       "name": "Rock_Stone"
@@ -138107,14 +137163,6 @@
     },
     {
       "x": 22,
-      "y": 28,
-      "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 22,
       "y": 29,
       "z": 3,
       "name": "Rock_Stone"
@@ -138124,14 +137172,6 @@
       "y": 30,
       "z": 3,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 22,
-      "y": 31,
-      "z": 3,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 22,
@@ -138267,14 +137307,6 @@
     },
     {
       "x": 22,
-      "y": 25,
-      "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 22,
       "y": 26,
       "z": 4,
       "name": "Rock_Stone"
@@ -138284,14 +137316,6 @@
       "y": 27,
       "z": 4,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 22,
-      "y": 28,
-      "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 22,
@@ -138490,14 +137514,6 @@
     },
     {
       "x": 22,
-      "y": 28,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 22,
       "y": 29,
       "z": 5,
       "name": "Rock_Stone"
@@ -138567,7 +137583,7 @@
       "x": 22,
       "y": 40,
       "z": 5,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 22,
@@ -138705,14 +137721,6 @@
     },
     {
       "x": 22,
-      "y": 28,
-      "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 22,
       "y": 29,
       "z": 6,
       "name": "Rock_Basalt"
@@ -138782,7 +137790,7 @@
       "x": 22,
       "y": 40,
       "z": 6,
-      "name": "Rock_Stone"
+      "name": "Rock_Ice_Fast"
     },
     {
       "x": 22,
@@ -139316,7 +138324,7 @@
       "x": 22,
       "y": 33,
       "z": 9,
-      "name": "Soil_Snow"
+      "name": "Rock_Stone"
     },
     {
       "x": 22,
@@ -139488,14 +138496,6 @@
     },
     {
       "x": 22,
-      "y": 30,
-      "z": 10,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 22,
       "y": 31,
       "z": 10,
       "name": "Rock_Stone",
@@ -139511,7 +138511,7 @@
       "x": 22,
       "y": 33,
       "z": 10,
-      "name": "Soil_Snow"
+      "name": "Rock_Stone"
     },
     {
       "x": 22,
@@ -139696,14 +138696,6 @@
     },
     {
       "x": 22,
-      "y": 30,
-      "z": 11,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 22,
       "y": 31,
       "z": 11,
       "name": "Rock_Stone",
@@ -139713,14 +138705,13 @@
       "x": 22,
       "y": 32,
       "z": 11,
-      "name": "Soil_Snow",
-      "support": 15
+      "name": "Rock_Stone"
     },
     {
       "x": 22,
       "y": 33,
       "z": 11,
-      "name": "Soil_Snow"
+      "name": "Rock_Stone"
     },
     {
       "x": 22,
@@ -140684,7 +139675,7 @@
       "x": 22,
       "y": 1,
       "z": 17,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 22,
@@ -140834,13 +139825,13 @@
       "x": 22,
       "y": 1,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 22,
       "y": 2,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 22,
@@ -140960,19 +139951,19 @@
       "x": 22,
       "y": 2,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 22,
       "y": 3,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 22,
       "y": 4,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 22,
@@ -141044,19 +140035,34 @@
       "x": 22,
       "y": 3,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 22,
       "y": 4,
       "z": 20,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 22,
       "y": 5,
       "z": 20,
       "name": "Rock_Stone"
+    },
+    {
+      "x": 22,
+      "y": 26,
+      "z": 20,
+      "name": "Rock_Ice_Stalactite_Large",
+      "filler": 31744,
+      "rotation": 8
+    },
+    {
+      "x": 22,
+      "y": 27,
+      "z": 20,
+      "name": "Rock_Ice_Stalactite_Large",
+      "rotation": 8
     },
     {
       "x": 22,
@@ -141092,7 +140098,8 @@
       "x": 22,
       "y": 31,
       "z": 21,
-      "name": "Soil_Snow"
+      "name": "Soil_Snow_Half",
+      "rotation": 4
     },
     {
       "x": 23,
@@ -141252,6 +140259,13 @@
     },
     {
       "x": 23,
+      "y": 13,
+      "z": 0,
+      "name": "Rubble_Ice",
+      "support": 15
+    },
+    {
+      "x": 23,
       "y": 15,
       "z": 0,
       "name": "*Glowworm_Strings_State_Definitions_Tip"
@@ -141378,22 +140392,13 @@
       "x": 23,
       "y": 24,
       "z": 1,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 2
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 23,
       "y": 26,
       "z": 1,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 23,
-      "y": 27,
-      "z": 1,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Left",
-      "rotation": 1
     },
     {
       "x": 23,
@@ -141611,14 +140616,6 @@
     },
     {
       "x": 23,
-      "y": 25,
-      "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 23,
       "y": 26,
       "z": 3,
       "name": "Rock_Stone"
@@ -141642,14 +140639,6 @@
       "y": 30,
       "z": 3,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 23,
-      "y": 32,
-      "z": 3,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 23,
@@ -141767,14 +140756,6 @@
     },
     {
       "x": 23,
-      "y": 25,
-      "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 23,
       "y": 26,
       "z": 4,
       "name": "Rock_Stone"
@@ -141787,14 +140768,6 @@
     },
     {
       "x": 23,
-      "y": 28,
-      "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 23,
       "y": 29,
       "z": 4,
       "name": "Rock_Stone"
@@ -141804,13 +140777,6 @@
       "y": 30,
       "z": 4,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 23,
-      "y": 31,
-      "z": 4,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Left",
-      "rotation": 8
     },
     {
       "x": 23,
@@ -141972,14 +140938,6 @@
     },
     {
       "x": 23,
-      "y": 28,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 23,
       "y": 29,
       "z": 5,
       "name": "Rock_Stone"
@@ -141989,14 +140947,6 @@
       "y": 30,
       "z": 5,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 23,
-      "y": 31,
-      "z": 5,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 11
     },
     {
       "x": 23,
@@ -142163,14 +141113,6 @@
     },
     {
       "x": 23,
-      "y": 28,
-      "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 23,
       "y": 29,
       "z": 6,
       "name": "Rock_Basalt"
@@ -142185,9 +141127,7 @@
       "x": 23,
       "y": 31,
       "z": 6,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 11
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 23,
@@ -142494,12 +141434,6 @@
     },
     {
       "x": 23,
-      "y": 32,
-      "z": 8,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 23,
       "y": 33,
       "z": 8,
       "name": "Soil_Snow"
@@ -142608,18 +141542,6 @@
     },
     {
       "x": 23,
-      "y": 32,
-      "z": 9,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 23,
-      "y": 33,
-      "z": 9,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 23,
       "y": 3,
       "z": 10,
       "name": "Rock_Stone"
@@ -142770,18 +141692,6 @@
       "z": 10,
       "name": "Soil_Snow_Half",
       "support": 15
-    },
-    {
-      "x": 23,
-      "y": 32,
-      "z": 10,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 23,
-      "y": 33,
-      "z": 10,
-      "name": "Soil_Snow"
     },
     {
       "x": 23,
@@ -142905,14 +141815,6 @@
     },
     {
       "x": 23,
-      "y": 22,
-      "z": 11,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 23,
       "y": 23,
       "z": 11,
       "name": "Rock_Stone",
@@ -142948,18 +141850,6 @@
       "y": 28,
       "z": 11,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 23,
-      "y": 32,
-      "z": 11,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 23,
-      "y": 33,
-      "z": 11,
-      "name": "Soil_Snow"
     },
     {
       "x": 23,
@@ -143089,14 +141979,6 @@
     },
     {
       "x": 23,
-      "y": 22,
-      "z": 12,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 23,
       "y": 23,
       "z": 12,
       "name": "Rock_Stone",
@@ -143155,12 +142037,6 @@
     {
       "x": 23,
       "y": 32,
-      "z": 12,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 23,
-      "y": 33,
       "z": 12,
       "name": "Soil_Snow"
     },
@@ -144028,7 +142904,7 @@
       "x": 23,
       "y": 2,
       "z": 18,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 23,
@@ -144142,19 +143018,19 @@
       "x": 23,
       "y": 2,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 23,
       "y": 3,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 23,
       "y": 4,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 23,
@@ -144230,12 +143106,6 @@
     },
     {
       "x": 24,
-      "y": 12,
-      "z": -2,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 24,
       "y": 9,
       "z": -1,
       "name": "Rock_Stone"
@@ -144420,9 +143290,7 @@
       "x": 24,
       "y": 24,
       "z": 1,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 2
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 24,
@@ -144761,14 +143629,6 @@
     },
     {
       "x": 24,
-      "y": 28,
-      "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 24,
       "y": 29,
       "z": 4,
       "name": "Rock_Stone",
@@ -144864,14 +143724,6 @@
       "y": 24,
       "z": 5,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 24,
-      "y": 28,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 24,
@@ -144973,14 +143825,6 @@
     },
     {
       "x": 24,
-      "y": 28,
-      "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 24,
       "y": 29,
       "z": 6,
       "name": "Rock_Basalt",
@@ -144992,6 +143836,12 @@
       "z": 6,
       "name": "Rock_Stone",
       "support": 15
+    },
+    {
+      "x": 24,
+      "y": 31,
+      "z": 6,
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 24,
@@ -145165,18 +144015,6 @@
     },
     {
       "x": 24,
-      "y": 32,
-      "z": 8,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 24,
-      "y": 33,
-      "z": 8,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 24,
       "y": 8,
       "z": 9,
       "name": "Rock_Stone"
@@ -145258,18 +144096,6 @@
       "y": 21,
       "z": 9,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 24,
-      "y": 32,
-      "z": 9,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 24,
-      "y": 33,
-      "z": 9,
-      "name": "Soil_Snow"
     },
     {
       "x": 24,
@@ -145378,18 +144204,6 @@
       "y": 21,
       "z": 10,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 24,
-      "y": 32,
-      "z": 10,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 24,
-      "y": 33,
-      "z": 10,
-      "name": "Soil_Snow"
     },
     {
       "x": 24,
@@ -145504,19 +144318,6 @@
       "y": 21,
       "z": 11,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 24,
-      "y": 28,
-      "z": 11,
-      "name": "Soil_Snow_Half",
-      "support": 15
-    },
-    {
-      "x": 24,
-      "y": 32,
-      "z": 11,
-      "name": "Soil_Snow"
     },
     {
       "x": 24,
@@ -145686,18 +144487,6 @@
     {
       "x": 24,
       "y": 31,
-      "z": 12,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 24,
-      "y": 32,
-      "z": 12,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 24,
-      "y": 33,
       "z": 12,
       "name": "Soil_Snow"
     },
@@ -145880,12 +144669,6 @@
     {
       "x": 24,
       "y": 32,
-      "z": 13,
-      "name": "Soil_Snow"
-    },
-    {
-      "x": 24,
-      "y": 33,
       "z": 13,
       "name": "Soil_Snow"
     },
@@ -146580,7 +145363,7 @@
       "x": 24,
       "y": 3,
       "z": 19,
-      "name": "Soil_Calcite_Gravel"
+      "name": "Soil_Basalt_Gravel"
     },
     {
       "x": 24,
@@ -146736,6 +145519,12 @@
     },
     {
       "x": 25,
+      "y": 24,
+      "z": 1,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": 25,
       "y": 8,
       "z": 2,
       "name": "Rock_Stone"
@@ -146799,7 +145588,7 @@
       "x": 25,
       "y": 24,
       "z": 2,
-      "name": "Rock_Stone"
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 25,
@@ -146967,14 +145756,14 @@
     },
     {
       "x": 25,
-      "y": 29,
+      "y": 28,
       "z": 4,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Rock_Ice_Icicles",
+      "rotation": 8
     },
     {
       "x": 25,
-      "y": 30,
+      "y": 29,
       "z": 4,
       "name": "Rock_Stone",
       "support": 15
@@ -147036,14 +145825,6 @@
     },
     {
       "x": 25,
-      "y": 28,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 25,
       "y": 29,
       "z": 5,
       "name": "Rock_Basalt",
@@ -147053,8 +145834,7 @@
       "x": 25,
       "y": 30,
       "z": 5,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 25,
@@ -147089,38 +145869,37 @@
     },
     {
       "x": 25,
-      "y": 28,
+      "y": 29,
       "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Basalt",
+      "support": 15
+    },
+    {
+      "x": 25,
+      "y": 30,
+      "z": 6,
+      "name": "Soil_Snow_Half"
+    },
+    {
+      "x": 25,
+      "y": 27,
+      "z": 7,
+      "name": "Rock_Ice_Stalactite_Large",
+      "filler": 31744,
+      "rotation": 8
+    },
+    {
+      "x": 25,
+      "y": 28,
+      "z": 7,
+      "name": "Rock_Ice_Stalactite_Large",
       "rotation": 8
     },
     {
       "x": 25,
       "y": 29,
-      "z": 6,
-      "name": "Rock_Basalt",
-      "support": 15
-    },
-    {
-      "x": 25,
-      "y": 30,
-      "z": 6,
-      "name": "Rock_Stone",
-      "support": 15
-    },
-    {
-      "x": 25,
-      "y": 29,
       "z": 7,
       "name": "Rock_Basalt",
-      "support": 15
-    },
-    {
-      "x": 25,
-      "y": 30,
-      "z": 7,
-      "name": "Rock_Stone",
       "support": 15
     },
     {
@@ -148023,6 +146802,21 @@
     },
     {
       "x": 25,
+      "y": 28,
+      "z": 17,
+      "name": "Rock_Ice_Stalactite_Large",
+      "filler": 31744,
+      "rotation": 8
+    },
+    {
+      "x": 25,
+      "y": 29,
+      "z": 17,
+      "name": "Rock_Ice_Stalactite_Large",
+      "rotation": 8
+    },
+    {
+      "x": 25,
       "y": 30,
       "z": 17,
       "name": "Rock_Stone"
@@ -148089,43 +146883,13 @@
     },
     {
       "x": 25,
-      "y": 31,
-      "z": 19,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 25,
       "y": 32,
       "z": 19,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 25,
-      "y": 31,
-      "z": 20,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 25,
-      "y": 32,
-      "z": 20,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 26,
-      "y": 11,
-      "z": -1,
       "name": "Rock_Stone"
     },
     {
       "x": 26,
       "y": 10,
-      "z": 0,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 26,
-      "y": 11,
       "z": 0,
       "name": "Rock_Stone"
     },
@@ -148144,12 +146908,6 @@
     {
       "x": 26,
       "y": 10,
-      "z": 1,
-      "name": "Rock_Stone"
-    },
-    {
-      "x": 26,
-      "y": 11,
       "z": 1,
       "name": "Rock_Stone"
     },
@@ -148181,15 +146939,7 @@
       "x": 26,
       "y": 23,
       "z": 1,
-      "name": "Rock_Stone",
-      "support": 15
-    },
-    {
-      "x": 26,
-      "y": 24,
-      "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15
+      "name": "*Soil_Snow_Half_State_Definitions_Block"
     },
     {
       "x": 26,
@@ -148249,8 +146999,7 @@
       "x": 26,
       "y": 24,
       "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 26,
@@ -148388,14 +147137,6 @@
     },
     {
       "x": 26,
-      "y": 30,
-      "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 6
-    },
-    {
-      "x": 26,
       "y": 8,
       "z": 5,
       "name": "Rock_Stone"
@@ -148446,20 +147187,6 @@
     },
     {
       "x": 26,
-      "y": 29,
-      "z": 5,
-      "name": "*Rock_Marble_Cobble_Stairs_State_Definitions_Corner_Left",
-      "rotation": 8
-    },
-    {
-      "x": 26,
-      "y": 30,
-      "z": 5,
-      "name": "Rock_Stone",
-      "support": 15
-    },
-    {
-      "x": 26,
       "y": 21,
       "z": 6,
       "name": "Rock_Stone"
@@ -148475,21 +147202,6 @@
       "y": 23,
       "z": 6,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 26,
-      "y": 29,
-      "z": 6,
-      "name": "Soil_Snow_Brick_Stairs",
-      "support": 15,
-      "rotation": 11
-    },
-    {
-      "x": 26,
-      "y": 30,
-      "z": 6,
-      "name": "Rock_Stone",
-      "support": 15
     },
     {
       "x": 26,
@@ -148823,6 +147535,13 @@
     },
     {
       "x": 27,
+      "y": 20,
+      "z": 1,
+      "name": "Rock_Stone_Half",
+      "rotation": 8
+    },
+    {
+      "x": 27,
       "y": 21,
       "z": 1,
       "name": "Rock_Stone"
@@ -148837,15 +147556,13 @@
       "x": 27,
       "y": 23,
       "z": 1,
-      "name": "Rock_Stone",
-      "support": 15
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 27,
       "y": 20,
       "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
@@ -148864,14 +147581,13 @@
       "x": 27,
       "y": 23,
       "z": 2,
-      "name": "Rock_Stone"
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 27,
       "y": 20,
       "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
@@ -148906,14 +147622,6 @@
     },
     {
       "x": 27,
-      "y": 20,
-      "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 27,
       "y": 21,
       "z": 4,
       "name": "Rock_Stone"
@@ -148944,14 +147652,6 @@
     },
     {
       "x": 27,
-      "y": 20,
-      "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
-    },
-    {
-      "x": 27,
       "y": 21,
       "z": 5,
       "name": "Rock_Stone"
@@ -148967,14 +147667,6 @@
       "y": 23,
       "z": 5,
       "name": "Rock_Stone"
-    },
-    {
-      "x": 27,
-      "y": 20,
-      "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
-      "rotation": 8
     },
     {
       "x": 27,
@@ -149064,8 +147756,7 @@
       "x": 28,
       "y": 20,
       "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
@@ -149078,14 +147769,13 @@
       "x": 28,
       "y": 22,
       "z": 1,
-      "name": "Rock_Stone"
+      "name": "Soil_Snow_Half"
     },
     {
       "x": 28,
       "y": 20,
       "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
@@ -149098,7 +147788,7 @@
       "x": 28,
       "y": 22,
       "z": 2,
-      "name": "Rock_Stone"
+      "name": "*Soil_Snow_Half_State_Definitions_Block"
     },
     {
       "x": 28,
@@ -149111,8 +147801,7 @@
       "x": 28,
       "y": 20,
       "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
@@ -149144,8 +147833,7 @@
       "x": 28,
       "y": 20,
       "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
@@ -149183,8 +147871,7 @@
       "x": 28,
       "y": 20,
       "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
@@ -149210,8 +147897,7 @@
       "x": 28,
       "y": 20,
       "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
@@ -149230,8 +147916,7 @@
       "x": 29,
       "y": 20,
       "z": 1,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
@@ -149252,8 +147937,7 @@
       "x": 29,
       "y": 20,
       "z": 2,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
@@ -149273,8 +147957,7 @@
       "x": 29,
       "y": 20,
       "z": 3,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
@@ -149294,8 +147977,7 @@
       "x": 29,
       "y": 20,
       "z": 4,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
@@ -149314,8 +147996,7 @@
       "x": 29,
       "y": 20,
       "z": 5,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
@@ -149334,8 +148015,7 @@
       "x": 29,
       "y": 20,
       "z": 6,
-      "name": "Soil_Snow_Half",
-      "support": 15,
+      "name": "Rock_Stone_Half",
       "rotation": 8
     },
     {
