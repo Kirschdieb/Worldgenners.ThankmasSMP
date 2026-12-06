@@ -68,6 +68,17 @@
           2
         ]
       }
+    },
+    {
+      "Weight": 1,
+      "SpawnBlockSet": "Rock",
+      "Id": "Snail_Frost",
+      "Flock": {
+        "Size": [
+          1,
+          2
+        ]
+      }
     }
   ],
   "DayTimeRange": [

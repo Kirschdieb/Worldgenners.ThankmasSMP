@@ -6,8 +6,28 @@
   "anchorZ": 0,
   "blocks": [
     {
-      "x": -13,
-      "y": -2,
+      "x": -12,
+      "y": -6,
+      "z": 1,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": -12,
+      "y": -5,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -12,
+      "y": -4,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -12,
+      "y": -3,
       "z": 1,
       "name": "Wood_Redwood_Trunk_Full_Locked",
       "support": 15
@@ -15,12 +35,6 @@
     {
       "x": -12,
       "y": -2,
-      "z": 0,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
-    },
-    {
-      "x": -12,
-      "y": -2,
       "z": 1,
       "name": "Wood_Redwood_Trunk_Locked"
     },
@@ -34,14 +48,15 @@
       "x": -12,
       "y": 0,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
-      "x": -12,
-      "y": -2,
-      "z": 2,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
+      "x": -11,
+      "y": -3,
+      "z": 0,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": -11,
@@ -60,6 +75,47 @@
       "y": 0,
       "z": 0,
       "name": "Wood_Redwood_Trunk_Full_Locked"
+    },
+    {
+      "x": -11,
+      "y": -8,
+      "z": 1,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": -11,
+      "y": -7,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -11,
+      "y": -6,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -11,
+      "y": -5,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -11,
+      "y": -4,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -11,
+      "y": -3,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": -11,
@@ -89,7 +145,34 @@
       "x": -11,
       "y": 2,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
+      "support": 15
+    },
+    {
+      "x": -11,
+      "y": -6,
+      "z": 2,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": -11,
+      "y": -5,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -11,
+      "y": -4,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -11,
+      "y": -3,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "support": 15
     },
     {
@@ -114,7 +197,7 @@
       "x": -11,
       "y": 1,
       "z": 2,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -812,7 +895,7 @@
       "x": -9,
       "y": 4,
       "z": 0,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -902,7 +985,7 @@
       "x": -9,
       "y": 4,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -1700,7 +1783,7 @@
       "x": -8,
       "y": 5,
       "z": 0,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -1789,7 +1872,7 @@
       "x": -8,
       "y": 4,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -1851,7 +1934,7 @@
       "x": -8,
       "y": 3,
       "z": 2,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -2121,12 +2204,6 @@
       "z": 4,
       "name": "Plant_Leaves_Redwood",
       "rotation": 3
-    },
-    {
-      "x": -7,
-      "y": -2,
-      "z": -7,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
     },
     {
       "x": -7,
@@ -2976,7 +3053,7 @@
       "x": -7,
       "y": 4,
       "z": 2,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -3350,35 +3427,9 @@
     },
     {
       "x": -6,
-      "y": -2,
-      "z": -8,
-      "name": "Wood_Redwood_Trunk_Full_Locked",
-      "support": 15
-    },
-    {
-      "x": -6,
-      "y": -2,
-      "z": -7,
-      "name": "Wood_Redwood_Trunk_Locked"
-    },
-    {
-      "x": -6,
-      "y": -1,
-      "z": -7,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
-    },
-    {
-      "x": -6,
       "y": 64,
       "z": -7,
       "name": "Plant_Leaves_Redwood"
-    },
-    {
-      "x": -6,
-      "y": -2,
-      "z": -6,
-      "name": "Wood_Redwood_Trunk_Full_Locked",
-      "support": 15
     },
     {
       "x": -6,
@@ -4484,6 +4535,13 @@
     },
     {
       "x": -5,
+      "y": -3,
+      "z": -7,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -5,
       "y": -2,
       "z": -7,
       "name": "Wood_Redwood_Trunk_Full_Locked"
@@ -4560,6 +4618,33 @@
     },
     {
       "x": -5,
+      "y": -6,
+      "z": -6,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": -6,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -5,
+      "y": -4,
+      "z": -6,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -5,
+      "y": -3,
+      "z": -6,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -5,
       "y": -2,
       "z": -6,
       "name": "Wood_Redwood_Trunk_Locked"
@@ -4580,7 +4665,7 @@
       "x": -5,
       "y": 1,
       "z": -6,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -4588,6 +4673,40 @@
       "y": 62,
       "z": -6,
       "name": "Plant_Leaves_Redwood"
+    },
+    {
+      "x": -5,
+      "y": -7,
+      "z": -5,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": -5,
+      "y": -6,
+      "z": -5,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -5,
+      "y": -5,
+      "z": -5,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -5,
+      "y": -4,
+      "z": -5,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -5,
+      "y": -3,
+      "z": -5,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": -5,
@@ -5834,6 +5953,47 @@
     },
     {
       "x": -4,
+      "y": -8,
+      "z": -6,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": -4,
+      "y": -7,
+      "z": -6,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -4,
+      "y": -6,
+      "z": -6,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -4,
+      "y": -5,
+      "z": -6,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -4,
+      "y": -4,
+      "z": -6,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -4,
+      "y": -3,
+      "z": -6,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -4,
       "y": -2,
       "z": -6,
       "name": "Wood_Redwood_Trunk_Locked"
@@ -5860,7 +6020,7 @@
       "x": -4,
       "y": 2,
       "z": -6,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -5947,6 +6107,27 @@
     },
     {
       "x": -4,
+      "y": -5,
+      "z": -5,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -4,
+      "y": -4,
+      "z": -5,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -4,
+      "y": -3,
+      "z": -5,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -4,
       "y": -2,
       "z": -5,
       "name": "Wood_Redwood_Trunk_Locked"
@@ -5979,7 +6160,7 @@
       "x": -4,
       "y": 3,
       "z": -5,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -6031,6 +6212,13 @@
     },
     {
       "x": -4,
+      "y": -3,
+      "z": -4,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -4,
       "y": -2,
       "z": -4,
       "name": "Wood_Redwood_Trunk_Locked"
@@ -6075,7 +6263,7 @@
       "x": -4,
       "y": 5,
       "z": -4,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -8476,6 +8664,13 @@
     },
     {
       "x": -3,
+      "y": -3,
+      "z": -6,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -3,
       "y": -2,
       "z": -6,
       "name": "Wood_Redwood_Trunk_Full_Locked"
@@ -8673,7 +8868,7 @@
       "x": -3,
       "y": 3,
       "z": -5,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -12186,6 +12381,13 @@
       "y": 79,
       "z": 6,
       "name": "Plant_Leaves_Redwood"
+    },
+    {
+      "x": -3,
+      "y": -3,
+      "z": 7,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": -3,
@@ -16910,7 +17112,7 @@
       "x": -2,
       "y": 3,
       "z": 6,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -17030,6 +17232,54 @@
     },
     {
       "x": -2,
+      "y": -9,
+      "z": 7,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": -2,
+      "y": -8,
+      "z": 7,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -2,
+      "y": -7,
+      "z": 7,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": 7,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -2,
+      "y": -5,
+      "z": 7,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -2,
+      "y": -4,
+      "z": 7,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -2,
+      "y": -3,
+      "z": 7,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -2,
       "y": -2,
       "z": 7,
       "name": "Wood_Redwood_Trunk_Locked"
@@ -17056,7 +17306,7 @@
       "x": -2,
       "y": 2,
       "z": 7,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -17196,6 +17446,33 @@
       "z": 7,
       "name": "Plant_Leaves_Redwood",
       "rotation": 2
+    },
+    {
+      "x": -2,
+      "y": -6,
+      "z": 8,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": -2,
+      "y": -5,
+      "z": 8,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -2,
+      "y": -4,
+      "z": 8,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -2,
+      "y": -3,
+      "z": 8,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": -2,
@@ -21520,7 +21797,7 @@
       "x": -1,
       "y": 2,
       "z": 6,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -21661,6 +21938,47 @@
     },
     {
       "x": -1,
+      "y": -8,
+      "z": 7,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": -1,
+      "y": -7,
+      "z": 7,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": -6,
+      "z": 7,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": -5,
+      "z": 7,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": -4,
+      "z": 7,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": -3,
+      "z": 7,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
       "y": -2,
       "z": 7,
       "name": "Wood_Redwood_Trunk_Locked"
@@ -21687,7 +22005,7 @@
       "x": -1,
       "y": 2,
       "z": 7,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -21871,6 +22189,27 @@
     },
     {
       "x": -1,
+      "y": -5,
+      "z": 8,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": -4,
+      "z": 8,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": -3,
+      "z": 8,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": -1,
       "y": -2,
       "z": 8,
       "name": "Wood_Redwood_Trunk_Locked"
@@ -21891,7 +22230,7 @@
       "x": -1,
       "y": 1,
       "z": 8,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -22043,12 +22382,6 @@
       "y": 78,
       "z": 8,
       "name": "Plant_Leaves_Redwood"
-    },
-    {
-      "x": -1,
-      "y": -2,
-      "z": 9,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
     },
     {
       "x": -1,
@@ -34565,12 +34898,6 @@
     },
     {
       "x": 4,
-      "y": -2,
-      "z": -6,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
-    },
-    {
-      "x": 4,
       "y": 51,
       "z": -6,
       "name": "Plant_Leaves_Redwood",
@@ -34620,6 +34947,33 @@
     },
     {
       "x": 4,
+      "y": -6,
+      "z": -5,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": 4,
+      "y": -5,
+      "z": -5,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 4,
+      "y": -4,
+      "z": -5,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 4,
+      "y": -3,
+      "z": -5,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 4,
       "y": -2,
       "z": -5,
       "name": "Wood_Redwood_Trunk_Locked"
@@ -34659,6 +35013,33 @@
     },
     {
       "x": 4,
+      "y": -6,
+      "z": -4,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": 4,
+      "y": -5,
+      "z": -4,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 4,
+      "y": -4,
+      "z": -4,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 4,
+      "y": -3,
+      "z": -4,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 4,
       "y": -2,
       "z": -4,
       "name": "Wood_Redwood_Trunk_Locked"
@@ -34685,7 +35066,14 @@
       "x": 4,
       "y": 2,
       "z": -4,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
+      "support": 15
+    },
+    {
+      "x": 4,
+      "y": -3,
+      "z": -3,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "support": 15
     },
     {
@@ -34722,7 +35110,7 @@
       "x": 4,
       "y": 3,
       "z": -3,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -35384,7 +35772,7 @@
       "x": 4,
       "y": 3,
       "z": 4,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -35542,36 +35930,57 @@
     },
     {
       "x": 5,
-      "y": -2,
-      "z": -7,
-      "name": "Wood_Redwood_Trunk_Full_Locked",
-      "support": 15
-    },
-    {
-      "x": 5,
       "y": 63,
       "z": -7,
       "name": "Plant_Leaves_Redwood"
     },
     {
       "x": 5,
-      "y": -2,
-      "z": -6,
+      "y": -9,
+      "z": -4,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": 5,
+      "y": -8,
+      "z": -4,
       "name": "Wood_Redwood_Trunk_Full_Locked",
       "support": 15
     },
     {
       "x": 5,
-      "y": -1,
-      "z": -6,
-      "name": "Plant_Moss_Rug_Green",
+      "y": -7,
+      "z": -4,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "support": 15
     },
     {
       "x": 5,
-      "y": -2,
-      "z": -5,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
+      "y": -6,
+      "z": -4,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 5,
+      "y": -5,
+      "z": -4,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 5,
+      "y": -4,
+      "z": -4,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 5,
+      "y": -3,
+      "z": -4,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": 5,
@@ -35595,7 +36004,7 @@
       "x": 5,
       "y": 1,
       "z": -4,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -35627,6 +36036,28 @@
     },
     {
       "x": 5,
+      "y": -5,
+      "z": -3,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 5,
+      "y": -4,
+      "z": -3,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 5,
+      "y": -3,
+      "z": -3,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15,
+      "rotation": 5
+    },
+    {
+      "x": 5,
       "y": -2,
       "z": -3,
       "name": "Wood_Redwood_Trunk_Locked"
@@ -35653,7 +36084,7 @@
       "x": 5,
       "y": 2,
       "z": -3,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -36093,7 +36524,7 @@
       "x": 5,
       "y": 3,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -36489,8 +36920,21 @@
     },
     {
       "x": 6,
-      "y": -2,
-      "z": -5,
+      "y": -5,
+      "z": -4,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": 6,
+      "y": -4,
+      "z": -4,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 6,
+      "y": -3,
+      "z": -4,
       "name": "Wood_Redwood_Trunk_Full_Locked",
       "support": 15
     },
@@ -36540,6 +36984,13 @@
       "z": -4,
       "name": "Plant_Leaves_Redwood",
       "rotation": 1
+    },
+    {
+      "x": 6,
+      "y": -3,
+      "z": -3,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": 6,
@@ -36955,7 +37406,7 @@
       "x": 6,
       "y": 1,
       "z": 0,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -37064,7 +37515,7 @@
       "x": 6,
       "y": 2,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -38139,7 +38590,7 @@
       "x": 7,
       "y": 1,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -38248,7 +38699,7 @@
       "x": 7,
       "y": 2,
       "z": 2,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -38972,7 +39423,7 @@
       "x": 8,
       "y": 0,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -39037,6 +39488,27 @@
     },
     {
       "x": 8,
+      "y": -5,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 8,
+      "y": -4,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 8,
+      "y": -3,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 8,
       "y": -2,
       "z": 2,
       "name": "Wood_Redwood_Trunk_Locked"
@@ -39057,7 +39529,7 @@
       "x": 8,
       "y": 1,
       "z": 2,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -39154,6 +39626,20 @@
       "z": 2,
       "name": "Plant_Leaves_Redwood",
       "rotation": 1
+    },
+    {
+      "x": 8,
+      "y": -4,
+      "z": 3,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 8,
+      "y": -3,
+      "z": 3,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": 8,
@@ -39266,6 +39752,20 @@
     },
     {
       "x": 8,
+      "y": -3,
+      "z": 4,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 8,
+      "y": -2,
+      "z": 4,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 8,
       "y": -1,
       "z": 4,
       "name": "Wood_Redwood_Trunk_Locked"
@@ -39280,7 +39780,7 @@
       "x": 8,
       "y": 1,
       "z": 4,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -39450,6 +39950,40 @@
     },
     {
       "x": 9,
+      "y": -7,
+      "z": 1,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": 9,
+      "y": -6,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": -5,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": -4,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": -3,
+      "z": 1,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
       "y": -2,
       "z": 1,
       "name": "Wood_Redwood_Trunk_Full_Locked"
@@ -39458,7 +39992,7 @@
       "x": 9,
       "y": -1,
       "z": 1,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -39499,9 +40033,65 @@
     },
     {
       "x": 9,
+      "y": -10,
+      "z": 2,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": 9,
+      "y": -9,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": -8,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": -6,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": -5,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": -4,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": -3,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
       "y": -2,
       "z": 2,
-      "name": "Wood_Redwood_Trunk_Locked"
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": 9,
@@ -39513,7 +40103,7 @@
       "x": 9,
       "y": 0,
       "z": 2,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -39554,6 +40144,47 @@
     },
     {
       "x": 9,
+      "y": -8,
+      "z": 3,
+      "name": "Wood_Redwood_Roots"
+    },
+    {
+      "x": 9,
+      "y": -7,
+      "z": 3,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": -6,
+      "z": 3,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": -5,
+      "z": 3,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": -4,
+      "z": 3,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": -3,
+      "z": 3,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 9,
       "y": -2,
       "z": 3,
       "name": "Wood_Redwood_Trunk_Full_Locked"
@@ -39574,7 +40205,7 @@
       "x": 9,
       "y": 1,
       "z": 3,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -39623,7 +40254,7 @@
       "x": 9,
       "y": 0,
       "z": 4,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Plant_Moss_Rug_Green_Dark",
       "support": 15
     },
     {
@@ -39711,15 +40342,30 @@
     },
     {
       "x": 10,
-      "y": -2,
+      "y": -5,
       "z": 2,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
     },
     {
       "x": 10,
-      "y": -1,
+      "y": -4,
       "z": 2,
-      "name": "Plant_Moss_Rug_Green",
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 10,
+      "y": -3,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
+      "support": 15
+    },
+    {
+      "x": 10,
+      "y": -2,
+      "z": 2,
+      "name": "Wood_Redwood_Trunk_Full_Locked",
       "support": 15
     },
     {
@@ -39754,18 +40400,6 @@
     },
     {
       "x": 10,
-      "y": -2,
-      "z": 3,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
-    },
-    {
-      "x": 10,
-      "y": -1,
-      "z": 3,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
-    },
-    {
-      "x": 10,
       "y": 69,
       "z": 3,
       "name": "Plant_Leaves_Redwood"
@@ -39781,49 +40415,6 @@
       "y": 71,
       "z": 3,
       "name": "Plant_Leaves_Redwood"
-    },
-    {
-      "x": 10,
-      "y": -2,
-      "z": 4,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
-    },
-    {
-      "x": 10,
-      "y": -1,
-      "z": 4,
-      "name": "Plant_Moss_Rug_Green",
-      "support": 15
-    },
-    {
-      "x": 11,
-      "y": -2,
-      "z": 2,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
-    },
-    {
-      "x": 11,
-      "y": -2,
-      "z": 3,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
-    },
-    {
-      "x": 11,
-      "y": -1,
-      "z": 3,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
-    },
-    {
-      "x": 11,
-      "y": -2,
-      "z": 4,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
-    },
-    {
-      "x": 12,
-      "y": -2,
-      "z": 3,
-      "name": "Wood_Redwood_Trunk_Full_Locked"
     }
   ]
 }
