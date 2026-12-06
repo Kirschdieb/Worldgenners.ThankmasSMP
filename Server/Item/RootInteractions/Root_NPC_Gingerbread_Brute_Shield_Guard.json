@@ -1,0 +1,15 @@
+{
+  "Interactions": [
+    "Gingerbread_Brute_Shield_Guard"
+  ],
+  "Tags": {
+    "Attack": [
+      "Block"
+    ]
+  },
+  "Rules": {
+    "Interrupting": [
+      "Primary"
+    ]
+  }
+}

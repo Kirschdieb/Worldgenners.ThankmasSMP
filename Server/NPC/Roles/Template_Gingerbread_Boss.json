@@ -1,0 +1,3574 @@
+{
+  "$Comment": "Phase 1 of the Skeleton Elite encounter. The encounter changes the role to Skeleton_Elite_Phase_2 at critical health or when the shield breaks.",
+  "Type": "Abstract",
+  "Parameters": {
+    "Appearance": {
+      "Value": "Gingerbread_Boss",
+      "Description": "Model of the NPC."
+    },
+    "IsMemory": {
+      "Value": true,
+      "Description": "Whether killing the NPC records a memory."
+    },
+    "MemoriesCategory": {
+      "Value": "Undead",
+      "Description": "Memory category that the NPC belongs to."
+    },
+    "MemoriesNameOverride": {
+      "Value": "Skeleton_Elite",
+      "Description": "Memory name of the NPC, shared by both phases."
+    },
+    "MemoriesUnlockedBy": {
+      "Value": "Kill",
+      "Description": "How the player records the memory, either Proximity or Kill."
+    },
+    "NameTranslationKey": {
+      "Value": "Gingerbread Boss",
+      "Description": "Translation key for the NPC name."
+    },
+    "MaxHealth": {
+      "Value": 800,
+      "Description": "Maximum health of phase 1. The encounter changes to phase 2 at 20 percent of this value."
+    },
+    "MaxSpeed": {
+      "Value": 5,
+      "Description": "Maximum walk speed, in blocks per second."
+    },
+    "KnockbackScale": {
+      "Value": 0.1,
+      "Description": "Scale factor for the knockback that the NPC receives."
+    },
+    "ViewRange": {
+      "Value": 10,
+      "Description": "Range in which the NPC sees a target, in blocks. Keep it inside the room, so that the target must enter the room to start the fight."
+    },
+    "ViewSector": {
+      "Value": 270,
+      "Description": "View angle in which the NPC sees a target, in degrees."
+    },
+    "HearingRange": {
+      "Value": 8,
+      "Description": "Range in which the NPC hears a target that does not crouch, in blocks."
+    },
+    "AbsoluteDetectionRange": {
+      "Value": 2,
+      "Description": "Range in which the NPC always detects a target, in blocks."
+    },
+    "AlertedRange": {
+      "Value": 45,
+      "Description": "Range in which the NPC keeps track of a detected target during a fight, in blocks."
+    },
+    "AlertedTime": {
+      "Value": [
+        1,
+        2
+      ],
+      "Description": "Time in the alerted state before the fight starts, in seconds."
+    },
+    "RoomRange": {
+      "Value": 12,
+      "Description": "Distance from the NPC beyond which an attacker counts as outside the room, in blocks. Keep it between ViewRange and LeashRange."
+    },
+    "LeashRange": {
+      "Value": 13,
+      "Description": "Distance from the spawn position that counts as outside the room, in blocks. In a fight, the NPC stops at this distance. Keep ViewRange and HearingRange well below it."
+    },
+    "HardLeashRange": {
+      "Value": 16,
+      "Description": "Distance from the spawn position beyond which the NPC always walks back into the room, in blocks. Keep it a few blocks above LeashRange, so that the NPC can finish an attack at the edge."
+    },
+    "EdgeRetreatDistance": {
+      "Value": 4,
+      "Description": "Distance that the NPC walks backwards into the room when it reaches LeashRange and the target is out of reach, in blocks."
+    },
+    "ReachRange": {
+      "Value": 5,
+      "Description": "Distance within which the NPC fights a target at the edge of the room, after a guard or on the way home, in blocks. Keep it above the range of the sword swings."
+    },
+    "LeashTime": {
+      "Value": [
+        5,
+        5
+      ],
+      "Description": "Time that the NPC waits at the edge of the room for a target out of reach before it goes back home, in seconds."
+    },
+    "GuardTime": {
+      "Value": [
+        15,
+        15
+      ],
+      "Description": "Time without a hit after which the NPC lowers its guard inside LeashRange, in seconds."
+    },
+    "GuardAwayTime": {
+      "Value": [
+        5,
+        5
+      ],
+      "Description": "Time without a hit after which the NPC lowers its guard beyond LeashRange and goes back home, in seconds."
+    },
+    "ConfusedTimeRange": {
+      "Value": [
+        1,
+        2
+      ],
+      "Description": "Time with lower detection ranges after the NPC loses its target, in seconds."
+    },
+    "SearchTimeRange": {
+      "Value": [
+        10,
+        14
+      ],
+      "Description": "Time that the NPC searches for a lost target before it goes back home, in seconds."
+    }
+  },
+  "Appearance": {
+    "Compute": "Appearance"
+  },
+  "AttitudeGroup": "Skeleton",
+  "BreathesInWater": true,
+  "DeathAnimationTime": 3,
+  "DeathParticles": "Effect_Death_Medium",
+  "DefaultNPCAttitude": "Ignore",
+  "DefaultOffHandSlot": 0,
+  "DisableDamageGroups": [
+    "Skeleton"
+  ],
+  "HotbarItems": [
+    "Triggerblade_Christmas"
+  ],
+  "IsMemory": {
+    "Compute": "IsMemory"
+  },
+  "KnockbackScale": {
+    "Compute": "KnockbackScale"
+  },
+  "MaxHealth": {
+    "Compute": "MaxHealth"
+  },
+  "MemoriesCategory": {
+    "Compute": "MemoriesCategory"
+  },
+  "MemoriesNameOverride": {
+    "Compute": "MemoriesNameOverride"
+  },
+  "MemoriesUnlockedBy": {
+    "Compute": "MemoriesUnlockedBy"
+  },
+  "NameTranslationKey": {
+    "Compute": "NameTranslationKey"
+  },
+  "OffHandItems": [],
+  "OffHandSlots": 1,
+  "StartState": "Idle",
+  "MotionControllerList": [
+    {
+      "Type": "Walk",
+      "MaxWalkSpeed": {
+        "Compute": "MaxSpeed"
+      },
+      "Acceleration": 10,
+      "MaxClimbHeight": 1.5,
+      "RunThreshold": 1
+    }
+  ],
+  "StateTransitions": [
+    {
+      "$NodeId": "Structural.StateTransitionNode-6f690fff-421a-4091-9e68-059a16f8ddfb",
+      "$Comment": "Clear the alerted animation",
+      "States": [
+        {
+          "$NodeId": "Structural.StateTransitionMappingNode-7b97c445-053e-4f66-a86d-348a975ab37f",
+          "From": [
+            "Alerted"
+          ],
+          "To": []
+        }
+      ],
+      "Actions": [
+        {
+          "$NodeId": "Action.PlayAnimation-3b51ca48-7ecf-47ec-9193-47c8f940d15d",
+          "Slot": "Status",
+          "Type": "PlayAnimation"
+        }
+      ]
+    },
+    {
+      "$NodeId": "Structural.StateTransitionNode-274421d9-28a9-4b71-b2b2-6ede5328a3bb",
+      "$Comment": "Start the leash countdown for each fight",
+      "States": [
+        {
+          "$NodeId": "Structural.StateTransitionMappingNode-c149d44d-ae78-4d98-ae62-f008919a35ad",
+          "From": [],
+          "To": [
+            "Combat"
+          ]
+        }
+      ],
+      "Actions": [
+        {
+          "$NodeId": "Action.TimerStart-c5e27030-69bc-40a5-99c5-14a1fc659f92",
+          "Name": "Leash_Grace",
+          "StartValueRange": {
+            "Compute": "LeashTime"
+          },
+          "RestartValueRange": {
+            "Compute": "LeashTime"
+          },
+          "Type": "TimerStart"
+        },
+        {
+          "$NodeId": "Action.TimerRestart-55f81ac9-b7a1-4e2d-9e93-452c069d112d",
+          "Name": "Leash_Grace",
+          "Type": "TimerRestart"
+        }
+      ]
+    },
+    {
+      "$NodeId": "Structural.StateTransitionNode-940926c1-5c28-4192-a6c3-14ab4dbafd7c",
+      "$Comment": "Start the quiet countdowns, and raise the shield again at the start of each guard",
+      "States": [
+        {
+          "$NodeId": "Structural.StateTransitionMappingNode-bac48f1b-be92-41ca-bf35-6f57c7ca45a8",
+          "From": [],
+          "To": [
+            "Guard"
+          ]
+        }
+      ],
+      "Actions": [
+        {
+          "$NodeId": "Action.SetFlag-8080f379-e273-4b14-875c-074aa9a0cbf6",
+          "Name": "Guard_Raised",
+          "SetTo": false,
+          "Type": "SetFlag"
+        },
+        {
+          "$NodeId": "Action.TimerStart-a5912fbc-2e66-4b84-808a-42869d72f3b4",
+          "Name": "Guard_Quiet",
+          "StartValueRange": {
+            "Compute": "GuardTime"
+          },
+          "RestartValueRange": {
+            "Compute": "GuardTime"
+          },
+          "Type": "TimerStart"
+        },
+        {
+          "$NodeId": "Action.TimerRestart-def7810f-574e-49dc-8235-3b0b932f332e",
+          "Name": "Guard_Quiet",
+          "Type": "TimerRestart"
+        },
+        {
+          "$NodeId": "Action.TimerStart-044763bd-79e3-498a-a18c-4415492ec435",
+          "Name": "Guard_Quiet_Away",
+          "StartValueRange": {
+            "Compute": "GuardAwayTime"
+          },
+          "RestartValueRange": {
+            "Compute": "GuardAwayTime"
+          },
+          "Type": "TimerStart"
+        },
+        {
+          "$NodeId": "Action.TimerRestart-51c72e36-2005-424a-915b-15a116f8029c",
+          "Name": "Guard_Quiet_Away",
+          "Type": "TimerRestart"
+        }
+      ]
+    },
+    {
+      "$NodeId": "Structural.StateTransitionNode-7e1dd077-96fc-48d5-9e66-85509f0ed3af",
+      "$Comment": "Forget the old target when the NPC goes back to idle",
+      "States": [
+        {
+          "$NodeId": "Structural.StateTransitionMappingNode-06ac6465-fc81-4a70-a22a-5e62826642b9",
+          "From": [],
+          "To": [
+            "Idle"
+          ]
+        }
+      ],
+      "Actions": [
+        {
+          "$NodeId": "Action.ReleaseTarget-21cba97a-d74d-4689-ae7b-662da03cbf02",
+          "Type": "ReleaseTarget"
+        }
+      ]
+    }
+  ],
+  "Instructions": [
+    {
+      "$NodeId": "Structural.InstructionNode-d1e4f848-eda4-456d-88cc-5517a8101051",
+      "Sensor": {
+        "$NodeId": "Sensor.State-ebb04fc2-53db-4104-bb24-e40c3f0ca534",
+        "State": "Idle",
+        "Type": "State"
+      },
+      "Instructions": [
+        {
+          "$NodeId": "Structural.InstructionNode-119b8a95-8132-4ee0-86f1-aadfbadf0ce2",
+          "$Comment": "Fight an attacker inside the room. Guard against an attacker outside it, because a chase out of the room only ends in a leash reset.",
+          "Sensor": {
+            "$NodeId": "Sensor.Damage-aaff2dc2-b957-41c7-8a4c-91e18a046abd",
+            "TargetSlot": "LockedTarget",
+            "Type": "Damage"
+          },
+          "Instructions": [
+            {
+              "$NodeId": "Structural.InstructionNode-2018676c-af4f-4cb3-8a22-b4b686359da4",
+              "Sensor": {
+                "$NodeId": "Sensor.Target-00459561-3a87-49e0-ab42-847430cab498",
+                "Range": {
+                  "Compute": "RoomRange"
+                },
+                "Type": "Target"
+              },
+              "Actions": [
+                {
+                  "$NodeId": "Action.AddToHostileTargetMemory-310bd55b-89b1-462d-8071-28d0ed7c1ca4",
+                  "Type": "AddToHostileTargetMemory"
+                },
+                {
+                  "$NodeId": "Action.State-b83ecf83-d151-4c6a-964c-d98db59f379e",
+                  "State": "Combat.Default",
+                  "Type": "State"
+                }
+              ]
+            },
+            {
+              "$NodeId": "Structural.InstructionNode-cc1a630c-f5f3-4972-80e2-dad8c3f5fc13",
+              "Actions": [
+                {
+                  "$NodeId": "Action.State-fd95c233-2de1-4502-a0d1-948b6faa479a",
+                  "State": "Guard",
+                  "Type": "State"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-537525e3-b866-4a7b-90a0-51d52ad96cb2",
+          "$Comment": "Notice a target that the NPC sees or hears",
+          "Sensor": {
+            "$NodeId": "Sensor.Reference-19cdaeba-2d3f-4bce-afd8-89abac5811db",
+            "Reference": "Component_Sensor_Standard_Detection",
+            "Modify": {
+              "ViewRange": {
+                "Compute": "ViewRange"
+              },
+              "ViewSector": {
+                "Compute": "ViewSector"
+              },
+              "HearingRange": {
+                "Compute": "HearingRange"
+              },
+              "AbsoluteDetectionRange": {
+                "Compute": "AbsoluteDetectionRange"
+              },
+              "Attitudes": [
+                "Hostile"
+              ]
+            }
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.State-eda7f414-a49a-429b-adfe-bbc825413582",
+              "State": "Alerted",
+              "Type": "State"
+            }
+          ]
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-fe1e578d-694d-4d97-9024-c20023fd1b6f",
+          "$Comment": "Guard the spawn position",
+          "BodyMotion": {
+            "$NodeId": "BodyMotion.Nothing-4fc55923-ba87-48f6-a9aa-0740428d54c7",
+            "Type": "Nothing"
+          }
+        }
+      ]
+    },
+    {
+      "$NodeId": "Structural.InstructionNode-2af19d26-019b-4587-9bd6-80aa1285687c",
+      "$Comment": "An attacker outside the room hits the NPC, for example with a bow. Stay in place behind the shield until the attacker enters the room or stops the attack.",
+      "Sensor": {
+        "$NodeId": "Sensor.State-6378d8a3-b235-4fc0-ac33-0fd55f5ee03c",
+        "State": "Guard",
+        "Type": "State"
+      },
+      "Instructions": [
+        {
+          "$NodeId": "Structural.InstructionNode-8798c02d-e4e0-4048-93c2-0a83e086deba",
+          "$Comment": "Keep guarding while the attacker shoots",
+          "Sensor": {
+            "$NodeId": "Sensor.Damage-36f3a064-3ffe-44b6-b476-9a0cc1079416",
+            "Type": "Damage"
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.TimerRestart-71e442c3-61a8-4434-a456-3dbbf71de251",
+              "Name": "Guard_Quiet",
+              "Type": "TimerRestart"
+            },
+            {
+              "$NodeId": "Action.TimerRestart-f6a476a9-3a8e-40c1-9786-26b9f35af9ed",
+              "Name": "Guard_Quiet_Away",
+              "Type": "TimerRestart"
+            }
+          ],
+          "Continue": true
+        },
+        {
+          "$NodeId": "Structural.InstructionReference-04375881-b8f3-4d0a-b3e5-acc5fab94b72",
+          "$Comment": "Switch to a hostile inside the room while the attacker stays outside it, so that the next instruction fights the new target",
+          "Reference": "Component_Instruction_Combat_Target_Swap",
+          "Modify": {
+            "TargetSwitchTimer": [
+              1,
+              3
+            ],
+            "TargetRange": {
+              "Compute": "RoomRange"
+            },
+            "TargetRequireLoS": false,
+            "NextTargetRangeView": {
+              "Compute": "min(ViewRange, RoomRange)"
+            },
+            "NextTargetRangeHearing": {
+              "Compute": "min(HearingRange, RoomRange)"
+            }
+          }
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-c8f4aee1-657b-4963-848e-f37f9d486e32",
+          "$Comment": "The target is in reach, or inside the room, so lower the guard and start the fight. Near the edge of the room, only a target in reach starts the fight. The room check starts one block inside the retreat line, so a guard after a retreat does not start a walk back to the edge.",
+          "Sensor": {
+            "$NodeId": "Sensor.Or-9f4ab8fb-6c0f-40af-b001-15308a696f1c",
+            "Sensors": [
+              {
+                "$NodeId": "Sensor.And-768877b3-51e9-486a-a731-10fcf5b86965",
+                "Sensors": [
+                  {
+                    "$NodeId": "Sensor.Not-6e8b9881-954a-4bf6-b35a-393dbafaa9de",
+                    "Sensor": {
+                      "$NodeId": "Sensor.Leash-bd19499f-7c08-46b4-bdd1-4750b58659e0",
+                      "Range": {
+                        "Compute": "LeashRange - EdgeRetreatDistance - 1"
+                      },
+                      "Type": "Leash"
+                    },
+                    "Type": "Not"
+                  },
+                  {
+                    "$NodeId": "Sensor.Target-29f44378-be6d-4d15-a411-99f85f493a4d",
+                    "Range": {
+                      "Compute": "RoomRange"
+                    },
+                    "Type": "Target"
+                  }
+                ],
+                "Type": "And"
+              },
+              {
+                "$NodeId": "Sensor.Target-5d94c9ca-47bd-4342-92c0-e89f9abf44a2",
+                "Range": {
+                  "Compute": "ReachRange"
+                },
+                "Type": "Target"
+              }
+            ],
+            "Type": "Or"
+          },
+          "BodyMotion": {
+            "$NodeId": "BodyMotion.MatchLook-76893c87-9a08-40a0-9813-e8ace886512e",
+            "Type": "MatchLook"
+          },
+          "HeadMotion": {
+            "$NodeId": "HeadMotion.Watch-ae48bf83-3475-4c1a-9629-35b60ed3c590",
+            "Type": "Watch"
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.Attack-00ed4862-37ed-4334-b16e-028959ee9207",
+              "Attack": "Root_NPC_Skeleton_Elite_Shield_Guard_Lower",
+              "AvoidFriendlyFire": false,
+              "SkipAiming": true,
+              "Type": "Attack"
+            },
+            {
+              "$NodeId": "Action.Timeout-267ae84f-2d31-49e2-b64e-972100ffc775",
+              "$Comment": "Let the 1.5 second lower finish before the first attack replaces it",
+              "Delay": [
+                1.5,
+                1.5
+              ],
+              "Type": "Timeout"
+            },
+            {
+              "$NodeId": "Action.AddToHostileTargetMemory-7289c28f-5044-4d4b-83e3-e5a6214f8765",
+              "Type": "AddToHostileTargetMemory"
+            },
+            {
+              "$NodeId": "Action.State-5d2d8935-3992-4f91-a764-1b96d1047884",
+              "State": "Combat.Default",
+              "Type": "State"
+            }
+          ],
+          "ActionsBlocking": true
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-1b317830-44c0-4ef1-b754-881c456efd3d",
+          "$Comment": "The attacker stopped the attack, so lower the guard and walk home. Inside LeashRange the NPC waits GuardTime, so it stays at its spawn between shots. Beyond LeashRange it waits only GuardAwayTime, so it does not stay out of the room.",
+          "Sensor": {
+            "$NodeId": "Sensor.Or-a1bc5df6-f3ac-452a-b966-5c2844287074",
+            "Sensors": [
+              {
+                "$NodeId": "Sensor.Timer-24387fd6-a721-4ca9-a838-7e0174c6ab71",
+                "Name": "Guard_Quiet",
+                "State": "Stopped",
+                "Type": "Timer"
+              },
+              {
+                "$NodeId": "Sensor.And-791b2bf1-81ed-4cf2-8131-3ca64592613d",
+                "Sensors": [
+                  {
+                    "$NodeId": "Sensor.Leash-10026a4b-d9ac-4c2f-87ff-d3b8846c48c1",
+                    "Range": {
+                      "Compute": "LeashRange"
+                    },
+                    "Type": "Leash"
+                  },
+                  {
+                    "$NodeId": "Sensor.Timer-61fd6123-1c4f-4e41-bf12-f0af59af0e9d",
+                    "Name": "Guard_Quiet_Away",
+                    "State": "Stopped",
+                    "Type": "Timer"
+                  }
+                ],
+                "Type": "And"
+              }
+            ],
+            "Type": "Or"
+          },
+          "BodyMotion": {
+            "$NodeId": "BodyMotion.Nothing-718a13d3-6a49-46ff-982d-ccbcc467be89",
+            "Type": "Nothing"
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.Attack-510e3175-0463-477c-9bc6-8d0fd00c983d",
+              "Attack": "Root_NPC_Skeleton_Elite_Shield_Guard_Lower",
+              "AvoidFriendlyFire": false,
+              "SkipAiming": true,
+              "Type": "Attack"
+            },
+            {
+              "$NodeId": "Action.State-9ea85e46-cc26-4a45-8696-bdb05789d16b",
+              "State": "ReturnHome",
+              "Type": "State"
+            }
+          ],
+          "ActionsBlocking": true
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-a0409990-41c7-4953-bdab-801dda64db60",
+          "$Comment": "Face the attacker and raise the shield once",
+          "Sensor": {
+            "$NodeId": "Sensor.And-4c7c88c0-2bf7-4666-a92d-4cf583826215",
+            "Sensors": [
+              {
+                "$NodeId": "Sensor.Target-bce2bce3-335f-4f2b-89dd-956cfc97517f",
+                "Filters": [
+                  {
+                    "$NodeId": "IEntityFilter.LineOfSight-e9ba00fb-7ec4-4f3c-a380-03269f5982d5",
+                    "Type": "LineOfSight"
+                  }
+                ],
+                "Range": {
+                  "Compute": "AlertedRange"
+                },
+                "Type": "Target"
+              },
+              {
+                "$NodeId": "Sensor.Flag-8b0aa8d2-c81a-4c42-af05-f8a9d90cbf47",
+                "Name": "Guard_Raised",
+                "Set": false,
+                "Type": "Flag"
+              }
+            ],
+            "Type": "And"
+          },
+          "BodyMotion": {
+            "$NodeId": "BodyMotion.MatchLook-5fc1c512-080e-4ee2-b70f-56ffde10be94",
+            "Type": "MatchLook"
+          },
+          "HeadMotion": {
+            "$NodeId": "HeadMotion.Watch-a052f077-06f2-4d7e-b026-6757b6cd2317",
+            "Type": "Watch"
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.Attack-b6afdd4e-ad70-4e57-80a3-3d6b643b0324",
+              "Attack": "Root_NPC_Skeleton_Elite_Shield_Guard_Raise",
+              "ChargeFor": 1,
+              "AvoidFriendlyFire": false,
+              "SkipAiming": true,
+              "Type": "Attack"
+            },
+            {
+              "$NodeId": "Action.SetFlag-25ee4fce-fba5-46ae-8b9b-108d06e0ed73",
+              "Name": "Guard_Raised",
+              "Type": "SetFlag"
+            }
+          ],
+          "ActionsBlocking": true
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-ee0ab104-2145-4b24-8cf3-2de6b2606d3b",
+          "$Comment": "Face the attacker and keep the shield up with no gap. Each hold is short, so the fight can start soon after the attacker enters the room.",
+          "Sensor": {
+            "$NodeId": "Sensor.Target-620918bd-96e6-4eeb-8e01-f7d3c17ff799",
+            "Filters": [
+              {
+                "$NodeId": "IEntityFilter.LineOfSight-d6b0b831-b036-45d4-9d87-91d081d4c02f",
+                "Type": "LineOfSight"
+              }
+            ],
+            "Range": {
+              "Compute": "AlertedRange"
+            },
+            "Type": "Target"
+          },
+          "BodyMotion": {
+            "$NodeId": "BodyMotion.MatchLook-6ea3a362-b905-4308-b7ba-20e6cf2e688c",
+            "Type": "MatchLook"
+          },
+          "HeadMotion": {
+            "$NodeId": "HeadMotion.Watch-ed6400c0-4ca6-46d2-b3d2-f2e92b634ded",
+            "Type": "Watch"
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.Attack-f4957f40-5817-4cc5-8234-04c6b00302f8",
+              "Attack": "Root_NPC_Skeleton_Elite_Shield_Guard_Hold",
+              "ChargeFor": 1,
+              "AvoidFriendlyFire": false,
+              "SkipAiming": true,
+              "Type": "Attack"
+            }
+          ],
+          "ActionsBlocking": true
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-ee8ab8d9-a938-4aa1-9d77-c11680439941",
+          "$Comment": "The attacker is out of sight, so keep the guard up in place until a quiet countdown ends",
+          "BodyMotion": {
+            "$NodeId": "BodyMotion.Nothing-f54225fe-97d0-4bda-acc1-9841c1226df1",
+            "Type": "Nothing"
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.Attack-13a06426-4c05-4f08-a26f-6135fcd628ce",
+              "Attack": "Root_NPC_Skeleton_Elite_Shield_Guard_Hold",
+              "ChargeFor": 1,
+              "AvoidFriendlyFire": false,
+              "SkipAiming": true,
+              "Type": "Attack"
+            }
+          ],
+          "ActionsBlocking": true
+        }
+      ]
+    },
+    {
+      "$NodeId": "Structural.InstructionNode-2619af09-54f4-4cd3-98fb-ab7091db072b",
+      "Sensor": {
+        "$NodeId": "Sensor.State-e7d8fe8a-9da9-42e6-a503-e298bc242772",
+        "State": "Alerted",
+        "Type": "State"
+      },
+      "Instructions": [
+        {
+          "$NodeId": "Structural.InstructionNode-aa0edf45-a762-4680-9037-88bf3bc1ef14",
+          "Sensor": {
+            "$NodeId": "Sensor.Any-99e2a5a0-1272-426e-85cb-ae9af4aa0c01",
+            "Once": true,
+            "Type": "Any"
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.PlayAnimation-94030cd1-60e0-4a25-a507-f6160034dcf8",
+              "Slot": "Status",
+              "Animation": "Alerted",
+              "Type": "PlayAnimation"
+            }
+          ],
+          "Continue": true
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-37c199e8-77e5-49ec-a964-fc7ff9b90718",
+          "$Comment": "Start the fight at once if an attacker inside the room hits first. Guard against an attacker outside it, as in the idle state.",
+          "Sensor": {
+            "$NodeId": "Sensor.Damage-0d78d589-c4a1-4139-a4c0-51ee348638d3",
+            "TargetSlot": "LockedTarget",
+            "Type": "Damage"
+          },
+          "Instructions": [
+            {
+              "$NodeId": "Structural.InstructionNode-019563f3-4e60-4357-9065-a4f39ecc85de",
+              "Sensor": {
+                "$NodeId": "Sensor.Target-5c742064-60f0-412b-8dfb-c7e5bffb5b46",
+                "Range": {
+                  "Compute": "RoomRange"
+                },
+                "Type": "Target"
+              },
+              "Actions": [
+                {
+                  "$NodeId": "Action.AddToHostileTargetMemory-c2003c42-14ad-4da2-a0d8-4ebb4954e0e1",
+                  "Type": "AddToHostileTargetMemory"
+                },
+                {
+                  "$NodeId": "Action.State-531d38b1-6f90-479a-afde-cb3a60b73ad8",
+                  "State": "Combat.Default",
+                  "Type": "State"
+                }
+              ]
+            },
+            {
+              "$NodeId": "Structural.InstructionNode-dcd327f3-8251-448d-af02-adc7425a2096",
+              "Actions": [
+                {
+                  "$NodeId": "Action.State-44bace5e-6b27-4116-8dad-1271358ae085",
+                  "State": "Guard",
+                  "Type": "State"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-c32c48e8-478a-4fc9-94bf-0f6069610ae5",
+          "$Comment": "Watch the target, then start the fight. A target beyond the leash range would only pull the NPC out of the room and back.",
+          "Sensor": {
+            "$NodeId": "Sensor.Target-f9f9e836-1e62-48a3-a998-e41070dee484",
+            "Range": {
+              "Compute": "LeashRange"
+            },
+            "Type": "Target"
+          },
+          "HeadMotion": {
+            "$NodeId": "HeadMotion.Watch-4ea2967e-016a-4d58-b486-92a9868731f1",
+            "Type": "Watch"
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.Timeout-523f6399-c7fc-4e1a-921d-b02134d595bb",
+              "Delay": {
+                "Compute": "AlertedTime"
+              },
+              "Type": "Timeout"
+            },
+            {
+              "$NodeId": "Action.State-6de380da-765d-4929-b879-5504a83d925b",
+              "State": "Combat.Default",
+              "Type": "State"
+            }
+          ],
+          "ActionsBlocking": true
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-26882e3d-c506-4488-a20c-13500c0bd6b9",
+          "$Comment": "The target left the leash range, so go back to idle",
+          "Actions": [
+            {
+              "$NodeId": "Action.Timeout-d498a29e-83a8-4cee-b762-d5dd8f1066e8",
+              "Delay": {
+                "Compute": "AlertedTime"
+              },
+              "Type": "Timeout"
+            },
+            {
+              "$NodeId": "Action.State-dc948702-73bb-4ed2-ae96-977934bfc2b0",
+              "State": "Idle",
+              "Type": "State"
+            }
+          ],
+          "ActionsBlocking": true
+        }
+      ]
+    },
+    {
+      "$NodeId": "Structural.InstructionNode-fd591abc-2923-4bd1-b470-ed7b42116167",
+      "$Comment": "The combat action evaluator picks the attacks. The role only moves the NPC and aims.",
+      "Sensor": {
+        "$NodeId": "Sensor.State-0df0396d-d900-4358-af0a-9edeb1ad1b23",
+        "State": "Combat",
+        "Type": "State"
+      },
+      "Instructions": [
+        {
+          "$NodeId": "Structural.InstructionNode-c3abb4fa-2511-487e-84b1-d8e8a093b206",
+          "$Comment": "Remember attackers, so that the evaluator can select them as targets",
+          "Sensor": {
+            "$NodeId": "Sensor.Damage-0b6168cd-00f9-4e86-8b51-5c40a6fe9b05",
+            "Type": "Damage"
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.AddToHostileTargetMemory-99cf8197-fcb6-425f-9100-0c1950f09cfc",
+              "Type": "AddToHostileTargetMemory"
+            }
+          ],
+          "Continue": true
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-ae3fc1bb-d99f-4598-b1a9-3ce9c02a00ac",
+          "$Comment": "Restart the leash countdown while the NPC can fight the target. The target must be in reach of an attack, or the NPC must be inside the room. A retreat from the edge, or a walk back from beyond HardLeashRange, does not restart it.",
+          "Sensor": {
+            "$NodeId": "Sensor.And-f2faf804-684d-4658-85e5-b7261b530c40",
+            "Sensors": [
+              {
+                "$NodeId": "Sensor.Target-18d5158a-8da7-44ee-945a-91d5c1aa0a8f",
+                "Range": {
+                  "Compute": "AlertedRange"
+                },
+                "Type": "Target"
+              },
+              {
+                "$NodeId": "Sensor.Or-1f6c5ada-9e2b-49af-ada3-b98ba4d63d1e",
+                "Sensors": [
+                  {
+                    "$NodeId": "Sensor.And-545e278a-6dc7-41df-8785-3b9f52aeb294",
+                    "Sensors": [
+                      {
+                        "$NodeId": "Sensor.CombatActionEvaluator-71e9bfd5-09f6-4b0d-b6b7-f2ec7a6eb945",
+                        "TargetInRange": true,
+                        "Type": "CombatActionEvaluator"
+                      },
+                      {
+                        "$NodeId": "Sensor.Not-543293b3-d55e-4a8b-9434-c3f70f473354",
+                        "Sensor": {
+                          "$NodeId": "Sensor.Leash-fcf6a89e-6c9d-4c09-88a1-d6e5c07cfe91",
+                          "Range": {
+                            "Compute": "HardLeashRange"
+                          },
+                          "Type": "Leash"
+                        },
+                        "Type": "Not"
+                      }
+                    ],
+                    "Type": "And"
+                  },
+                  {
+                    "$NodeId": "Sensor.And-94497d59-b89b-4957-bb12-0788b90742a7",
+                    "Sensors": [
+                      {
+                        "$NodeId": "Sensor.Not-6d8476b2-34fd-4cb6-a548-cec8b4cd7fe3",
+                        "Sensor": {
+                          "$NodeId": "Sensor.Leash-107a6a50-0725-430d-a682-bdb7abf135b5",
+                          "Range": {
+                            "Compute": "LeashRange"
+                          },
+                          "Type": "Leash"
+                        },
+                        "Type": "Not"
+                      },
+                      {
+                        "$NodeId": "Sensor.Not-657bf6fd-17d5-4dc8-abe3-1bcfc0a9ecc2",
+                        "Sensor": {
+                          "$NodeId": "Sensor.State-c35e039c-c1c2-4323-a529-7aeee53d92f4",
+                          "State": ".Retreat",
+                          "Type": "State"
+                        },
+                        "Type": "Not"
+                      }
+                    ],
+                    "Type": "And"
+                  }
+                ],
+                "Type": "Or"
+              }
+            ],
+            "Type": "And"
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.TimerRestart-22fbc82d-590d-4308-ab2a-c26553f9fb0c",
+              "Name": "Leash_Grace",
+              "Type": "TimerRestart"
+            }
+          ],
+          "Continue": true
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-e9c678b0-20e6-402b-9065-3da745a9d724",
+          "$Comment": "Give up the fight when the NPC cannot fight the target for LeashTime. This happens when the target stays out of reach while the NPC waits at the edge of the room.",
+          "Sensor": {
+            "$NodeId": "Sensor.Timer-7802c3b6-159d-45bc-8f6f-85ced7ea32f1",
+            "Name": "Leash_Grace",
+            "State": "Stopped",
+            "Type": "Timer"
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.State-e205e8e4-3d53-46b8-85d0-a47d3db84b9f",
+              "State": "ReturnHome",
+              "Type": "State"
+            }
+          ]
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-e28f71bb-99b6-4417-873c-6369bbf0bbab",
+          "$Comment": "The detection sensor fills the target memory of the evaluator",
+          "Sensor": {
+            "$NodeId": "Sensor.Or-af825ae3-3865-42fc-9f35-c14f8107f65d",
+            "Sensors": [
+              {
+                "$NodeId": "Sensor.Reference-3877e904-838e-496c-a6dd-e96b1c57392c",
+                "Reference": "Component_Sensor_Standard_Detection",
+                "Modify": {
+                  "ViewRange": {
+                    "Compute": "ViewRange"
+                  },
+                  "ViewSector": {
+                    "Compute": "ViewSector"
+                  },
+                  "HearingRange": {
+                    "Compute": "HearingRange"
+                  },
+                  "AbsoluteDetectionRange": {
+                    "Compute": "AbsoluteDetectionRange"
+                  },
+                  "Attitudes": [
+                    "Hostile"
+                  ]
+                }
+              },
+              {
+                "$NodeId": "Sensor.HasHostileTargetMemory-8ded5286-6514-43e2-8390-99c549f3351e",
+                "Type": "HasHostileTargetMemory"
+              }
+            ],
+            "Type": "Or"
+          },
+          "Instructions": [
+            {
+              "$NodeId": "Structural.InstructionNode-b1b110e6-caae-4b4d-be04-39e44919f7ee",
+              "$Comment": "Store the evaluator target in the locked target slot for the leash, LoS and seek checks",
+              "Sensor": {
+                "$NodeId": "Sensor.Or-a318df29-1ab8-4b9c-b201-0b26abdf08e3",
+                "Sensors": [
+                  {
+                    "$NodeId": "Sensor.CombatActionEvaluator-030c5733-2b0f-46c0-9011-b5ff2d5591bf",
+                    "TargetInRange": true,
+                    "Type": "CombatActionEvaluator"
+                  },
+                  {
+                    "$NodeId": "Sensor.CombatActionEvaluator-c014223d-a074-4c65-b2e0-f820a984c552",
+                    "TargetInRange": false,
+                    "Type": "CombatActionEvaluator"
+                  }
+                ],
+                "Type": "Or"
+              },
+              "Actions": [
+                {
+                  "$NodeId": "Action.SetMarkedTarget-d370a7c7-85b2-499f-99f9-f81b7ab50af9",
+                  "Type": "SetMarkedTarget"
+                }
+              ],
+              "Continue": true
+            },
+            {
+              "$NodeId": "Structural.InstructionNode-88fc58a2-df9a-4474-ac1c-70ad71b07038",
+              "$Comment": "An attack, a leap or a backward walk carried the NPC well past the edge, so walk back towards the spawn position until it is inside HardLeashRange again",
+              "Sensor": {
+                "$NodeId": "Sensor.Leash-bfcc6bfb-6702-4594-b410-b66c074cb688",
+                "Range": {
+                  "Compute": "HardLeashRange"
+                },
+                "Type": "Leash"
+              },
+              "BodyMotion": {
+                "$NodeId": "BodyMotion.Seek-945ca590-f5cf-4ada-845b-2cf7591e9feb",
+                "SlowDownDistance": 1,
+                "StopDistance": 0.5,
+                "Type": "Seek"
+              }
+            },
+            {
+              "$NodeId": "Structural.InstructionNode-92a68030-b40f-43b8-81d7-e7ad863742f4",
+              "$Comment": "Beyond the edge, fight a target in reach from where the NPC stands. No attack, shield advance or chase moves the NPC further out of the room. The NPC does not start a held leap here, because the leap would carry it out of the room.",
+              "Sensor": {
+                "$NodeId": "Sensor.And-e283bcd1-4458-440c-8325-ca9becc75414",
+                "Sensors": [
+                  {
+                    "$NodeId": "Sensor.Leash-393164d6-b8a6-4644-b453-eba6afe8e160",
+                    "Range": {
+                      "Compute": "LeashRange"
+                    },
+                    "Type": "Leash"
+                  },
+                  {
+                    "$NodeId": "Sensor.Target-9cacbc79-d70d-4ce6-9acf-1672341fb4b7",
+                    "Range": {
+                      "Compute": "ReachRange"
+                    },
+                    "Type": "Target"
+                  }
+                ],
+                "Type": "And"
+              },
+              "Instructions": [
+                {
+                  "$NodeId": "Structural.InstructionNode-d88550b4-e1d9-447d-a759-d334665e2a77",
+                  "$Comment": "Go back to the Default substate, because the evaluator has no attacks in the Retreat and Seek substates",
+                  "Sensor": {
+                    "$NodeId": "Sensor.Or-02982fb5-a123-4c69-a206-7a2508b2fb8d",
+                    "Sensors": [
+                      {
+                        "$NodeId": "Sensor.State-085389d6-77a4-4f1b-83bc-fa03806ac15a",
+                        "State": ".Retreat",
+                        "Type": "State"
+                      },
+                      {
+                        "$NodeId": "Sensor.State-f6fe14f7-712e-4b75-b5bf-edd3199b4844",
+                        "State": ".Seek",
+                        "Type": "State"
+                      }
+                    ],
+                    "Type": "Or"
+                  },
+                  "Actions": [
+                    {
+                      "$NodeId": "Action.State-b767f24b-d9d9-40b9-80af-73b7b798baf8",
+                      "State": ".Default",
+                      "Type": "State"
+                    }
+                  ],
+                  "Continue": true
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-eb0eadec-a01b-4d4a-bc52-a490384f3277",
+                  "$Comment": "Drop a held leap. The delay is longer than the FailureTimeout of the downstrike in CAE_Skeleton_Elite, so the evaluator has dropped the leap.",
+                  "Sensor": {
+                    "$NodeId": "Sensor.State-1381ddd5-a195-4d64-a2de-bdf160c2cd49",
+                    "State": ".Leap",
+                    "Type": "State"
+                  },
+                  "Actions": [
+                    {
+                      "$NodeId": "Action.Timeout-0c52ead4-b04d-419a-a767-ff61b13c1240",
+                      "Delay": [
+                        3.5,
+                        3.5
+                      ],
+                      "Type": "Timeout"
+                    },
+                    {
+                      "$NodeId": "Action.State-836f1ffb-4383-45ba-bf85-613c96662928",
+                      "State": ".Default",
+                      "Type": "State"
+                    }
+                  ],
+                  "ActionsBlocking": true,
+                  "Continue": true
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-a8917dda-b515-444a-ae14-2ae16bbf5fef",
+                  "Sensor": {
+                    "$NodeId": "Sensor.And-05acc281-5df9-45d6-93d6-1e29e905410d",
+                    "Sensors": [
+                      {
+                        "$NodeId": "Sensor.CombatActionEvaluator-551c4d80-40bf-4788-a2d5-ade838a85616",
+                        "TargetInRange": true,
+                        "Type": "CombatActionEvaluator"
+                      },
+                      {
+                        "$NodeId": "Sensor.Not-8cc0c4a3-7848-4a06-97f4-54697b0f9b37",
+                        "Sensor": {
+                          "$NodeId": "Sensor.State-4e9e0b13-b424-4e06-9bf9-16b33838f1cf",
+                          "State": ".Leap",
+                          "Type": "State"
+                        },
+                        "Type": "Not"
+                      }
+                    ],
+                    "Type": "And"
+                  },
+                  "BodyMotion": {
+                    "$NodeId": "BodyMotion.MatchLook-e65dd59e-29dc-49ef-8000-87f70878e42e",
+                    "Type": "MatchLook"
+                  },
+                  "HeadMotion": {
+                    "$NodeId": "HeadMotion.Aim-4871c776-425a-4478-bfc1-52d197c3c10b",
+                    "HitProbability": 1,
+                    "Type": "Aim"
+                  },
+                  "Actions": [
+                    {
+                      "$NodeId": "Action.CombatAbility-2d9d95ba-d43d-4b57-95ab-554d435b4638",
+                      "Type": "CombatAbility"
+                    }
+                  ]
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-07839a17-7d9c-4085-8152-14ee3af8bb25",
+                  "$Comment": "Face the target until an attack is ready",
+                  "Sensor": {
+                    "$NodeId": "Sensor.Target-eb54b128-cc52-44c7-9754-5fe492d3c447",
+                    "Type": "Target"
+                  },
+                  "BodyMotion": {
+                    "$NodeId": "BodyMotion.MatchLook-e6e996fa-4f02-4673-8d8e-6ac4a521af0f",
+                    "Type": "MatchLook"
+                  },
+                  "HeadMotion": {
+                    "$NodeId": "HeadMotion.Watch-130723f1-4681-49ef-80cc-464e64140ca3",
+                    "Type": "Watch"
+                  }
+                }
+              ]
+            },
+            {
+              "$NodeId": "Structural.InstructionNode-f7b9a347-bb37-4363-a554-f1bb79809a77",
+              "$Comment": "Walk backwards into the room and face the target, so that the NPC does not turn away mid-fight. Then wait until the target comes into reach. The leash countdown sends the NPC home when the target stays out of reach.",
+              "Sensor": {
+                "$NodeId": "Sensor.State-d376caf2-2453-44c7-a260-7e0bfbe4c5c1",
+                "State": ".Retreat",
+                "Type": "State"
+              },
+              "Instructions": [
+                {
+                  "$NodeId": "Structural.InstructionNode-8272e6f4-834d-4707-a8b7-6c26205c190c",
+                  "$Comment": "The target followed the NPC into reach, so fight again",
+                  "Sensor": {
+                    "$NodeId": "Sensor.Target-55edc89c-5953-417e-b053-89459465522b",
+                    "Range": {
+                      "Compute": "ReachRange"
+                    },
+                    "Type": "Target"
+                  },
+                  "Actions": [
+                    {
+                      "$NodeId": "Action.State-ee825b3c-c04b-4cb0-b0c4-329d191c0629",
+                      "State": ".Default",
+                      "Type": "State"
+                    }
+                  ]
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-fdbb61ff-069b-45e3-9313-aedddf4dc332",
+                  "$Comment": "Guard against an attacker that is out of reach",
+                  "Sensor": {
+                    "$NodeId": "Sensor.Damage-01b0da44-b74a-4c9a-be02-e83e982d8e51",
+                    "TargetSlot": "LockedTarget",
+                    "Type": "Damage"
+                  },
+                  "Actions": [
+                    {
+                      "$NodeId": "Action.State-abab8edc-ee07-410a-8520-9937aff45cf0",
+                      "State": "Guard",
+                      "Type": "State"
+                    }
+                  ]
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-9593c6eb-208a-417b-ae66-007bcc43f8fd",
+                  "$Comment": "Back away from the target until the NPC is EdgeRetreatDistance inside LeashRange. The target is outside the room, so moving away from it moves the NPC into the room. The desired distance is larger than AlertedRange, so the NPC always backs away.",
+                  "Sensor": {
+                    "$NodeId": "Sensor.And-79d837a0-8a56-403f-9dc9-1b6ce5c0510e",
+                    "Sensors": [
+                      {
+                        "$NodeId": "Sensor.Target-65518e1f-4e1b-4e73-b08b-be92d2364408",
+                        "Range": {
+                          "Compute": "AlertedRange"
+                        },
+                        "Type": "Target"
+                      },
+                      {
+                        "$NodeId": "Sensor.Leash-455a4695-0599-47ed-a143-b8430e5d6dfc",
+                        "Range": {
+                          "Compute": "LeashRange - EdgeRetreatDistance"
+                        },
+                        "Type": "Leash"
+                      }
+                    ],
+                    "Type": "And"
+                  },
+                  "BodyMotion": {
+                    "$NodeId": "BodyMotion.MaintainDistance-e478859e-5635-4f8a-b8d0-d37eddc8be79",
+                    "DesiredDistanceRange": [
+                      50,
+                      50
+                    ],
+                    "MoveThreshold": 0.2,
+                    "RelativeBackwardsSpeed": 0.5,
+                    "Type": "MaintainDistance"
+                  },
+                  "HeadMotion": {
+                    "$NodeId": "HeadMotion.Watch-68bd2930-4279-431b-a2c4-caea0ea26ebe",
+                    "Type": "Watch"
+                  }
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-773e10cd-d298-4863-961a-d1a4f5e1c4e0",
+                  "Sensor": {
+                    "$NodeId": "Sensor.Target-3e7a35dd-cf3c-40e0-8f21-d645507ab2fa",
+                    "Type": "Target"
+                  },
+                  "BodyMotion": {
+                    "$NodeId": "BodyMotion.MatchLook-3029cfe7-e7db-4c2a-8808-00b318658a6f",
+                    "Type": "MatchLook"
+                  },
+                  "HeadMotion": {
+                    "$NodeId": "HeadMotion.Watch-f6b9e3c2-8201-420d-9a99-6148f683ceec",
+                    "Type": "Watch"
+                  }
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-2f1fecfd-9848-40d1-b34f-0ec188271240",
+                  "BodyMotion": {
+                    "$NodeId": "BodyMotion.Nothing-78bfc772-3a70-4b10-9705-5661a4c2e659",
+                    "Type": "Nothing"
+                  }
+                }
+              ]
+            },
+            {
+              "$NodeId": "Structural.InstructionNode-d72c4d1f-39ec-4d67-b74e-8c26af93da28",
+              "$Comment": "Stay inside the room. Beyond the edge, the NPC keeps fighting a target in reach. It guards against an attacker out of reach and backs away from any other target.",
+              "Sensor": {
+                "$NodeId": "Sensor.And-50fefe0b-279f-42fb-9b2b-67be0fa1dbd1",
+                "Sensors": [
+                  {
+                    "$NodeId": "Sensor.Leash-a933d7a5-b6fa-4191-a991-7d72d71a8c76",
+                    "Range": {
+                      "Compute": "LeashRange"
+                    },
+                    "Type": "Leash"
+                  },
+                  {
+                    "$NodeId": "Sensor.Not-48e53b1b-7f74-422e-8141-738746ee14ab",
+                    "Sensor": {
+                      "$NodeId": "Sensor.Target-087797ec-58ae-4a5b-a495-55b6809bb90f",
+                      "Range": {
+                        "Compute": "ReachRange"
+                      },
+                      "Type": "Target"
+                    },
+                    "Type": "Not"
+                  }
+                ],
+                "Type": "And"
+              },
+              "Instructions": [
+                {
+                  "$NodeId": "Structural.InstructionNode-5ecc470d-99e6-4d4b-8934-7db6c7af3cc1",
+                  "$Comment": "Guard against an attacker that is out of reach",
+                  "Sensor": {
+                    "$NodeId": "Sensor.Damage-9886b9bb-282d-4bb2-9406-a972c97620d6",
+                    "TargetSlot": "LockedTarget",
+                    "Type": "Damage"
+                  },
+                  "Actions": [
+                    {
+                      "$NodeId": "Action.State-019e3d5b-44fe-4a57-a2b0-038967d8e335",
+                      "State": "Guard",
+                      "Type": "State"
+                    }
+                  ]
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-5a5e2596-567a-4f1d-97bb-122ca9c681ee",
+                  "$Comment": "Walk back into the room",
+                  "Actions": [
+                    {
+                      "$NodeId": "Action.State-eaa1fe28-69d2-4a56-bf1f-973f741ae22c",
+                      "State": ".Retreat",
+                      "Type": "State"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$NodeId": "Structural.InstructionNode-798bee99-b4b1-480e-82e4-36dde78e9bf0",
+              "$Comment": "Walk around obstacles to the last known position of the target until the NPC sees it again",
+              "Sensor": {
+                "$NodeId": "Sensor.State-b7d2c3c0-9d71-4021-8c6f-1229f9945119",
+                "State": ".Seek",
+                "Type": "State"
+              },
+              "Instructions": [
+                {
+                  "$NodeId": "Structural.InstructionNode-0af1e67c-5ef2-4aa0-a6e7-4772c16ee8cb",
+                  "$Comment": "Go back to the attacks as soon as the NPC sees the target again",
+                  "Sensor": {
+                    "$NodeId": "Sensor.Target-6aa2f77f-1b21-40b6-a937-7a8e42b00edb",
+                    "Filters": [
+                      {
+                        "$NodeId": "IEntityFilter.LineOfSight-c0ffc063-db33-40d8-9643-b9d62c87d1bf",
+                        "Type": "LineOfSight"
+                      }
+                    ],
+                    "Range": {
+                      "Compute": "AlertedRange"
+                    },
+                    "Type": "Target"
+                  },
+                  "Actions": [
+                    {
+                      "$NodeId": "Action.State-e1cda372-da1c-4686-a59a-d6e8975aabf6",
+                      "State": ".Default",
+                      "Type": "State"
+                    }
+                  ]
+                },
+                {
+                  "$NodeId": "Structural.InstructionReference-8c1b0474-314d-4ecb-a044-9c8d089fb6bd",
+                  "$Comment": "Search when the target is lost, and go home when the NPC finds no path to it",
+                  "Reference": "Component_Instruction_Intelligent_Chase",
+                  "Modify": {
+                    "_ExportStates": [
+                      "Search",
+                      "Search",
+                      "ReturnHome"
+                    ],
+                    "ViewRange": {
+                      "Compute": "AlertedRange"
+                    },
+                    "HearingRange": {
+                      "Compute": "HearingRange"
+                    },
+                    "RelativeSpeed": 1
+                  }
+                }
+              ]
+            },
+            {
+              "$NodeId": "Structural.InstructionNode-592c557a-3063-40a4-bd3e-3656d34306d5",
+              "$Comment": "The evaluator sets this substate when it selects the downstrike. It fires an ability as soon as the target is inside the maximum range, so hold the leap here until the target is far enough away.",
+              "Sensor": {
+                "$NodeId": "Sensor.State-2536041b-f8db-41fe-a207-4980bfe938f5",
+                "State": ".Leap",
+                "IgnoreMissingSetState": true,
+                "Type": "State"
+              },
+              "Instructions": [
+                {
+                  "$NodeId": "Structural.InstructionNode-0754f53f-1d85-40b2-be9f-752d5d238b00",
+                  "$Comment": "Go back to the other attacks. The delay is longer than the FailureTimeout of the downstrike in CAE_Skeleton_Elite, so the evaluator has fired or dropped the leap. A started leap continues in the Default substate.",
+                  "Actions": [
+                    {
+                      "$NodeId": "Action.Timeout-3fb9e15e-baee-4835-9795-c671e6ff259f",
+                      "Delay": [
+                        3.5,
+                        3.5
+                      ],
+                      "Type": "Timeout"
+                    },
+                    {
+                      "$NodeId": "Action.State-5c0f9653-0a1e-4049-bb0f-106488f84782",
+                      "State": ".Default",
+                      "Type": "State"
+                    }
+                  ],
+                  "ActionsBlocking": true,
+                  "Continue": true
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-d9762cf9-d932-4545-bae6-f1a08188b2d7",
+                  "Sensor": {
+                    "$NodeId": "Sensor.Or-3f183338-9893-424b-946b-da4ffb7f0bd7",
+                    "Sensors": [
+                      {
+                        "$NodeId": "Sensor.CombatActionEvaluator-105c558c-56eb-416b-82d7-428fe8c14e19",
+                        "TargetInRange": true,
+                        "Type": "CombatActionEvaluator"
+                      },
+                      {
+                        "$NodeId": "Sensor.CombatActionEvaluator-64427044-454f-4310-b01f-8672bcda545c",
+                        "TargetInRange": false,
+                        "Type": "CombatActionEvaluator"
+                      }
+                    ],
+                    "Type": "Or"
+                  },
+                  "BodyMotion": {
+                    "$NodeId": "BodyMotion.MaintainDistance-a637efcf-ebc9-4723-b771-0f31f04024d1",
+                    "DesiredDistanceRange": [
+                      3,
+                      3
+                    ],
+                    "MoveThreshold": 0.2,
+                    "RelativeBackwardsSpeed": 0.3,
+                    "Type": "MaintainDistance"
+                  },
+                  "Continue": true
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-1cd947cd-2d04-475f-8df4-9acd36d9a868",
+                  "$Comment": "Back away without leaping while the target is closer than the minimum of the downstrike AttackDistanceRange in CAE_Skeleton_Elite",
+                  "Sensor": {
+                    "$NodeId": "Sensor.Target-680cfc62-8f5a-4c6a-af81-222fae15d185",
+                    "Range": 4,
+                    "Type": "Target"
+                  },
+                  "HeadMotion": {
+                    "$NodeId": "HeadMotion.Aim-6b034fa7-3e22-4474-b06b-f74bbc29007c",
+                    "Type": "Aim"
+                  }
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-06d1fc2f-c82a-48cb-8357-5df68498c7c2",
+                  "Sensor": {
+                    "$NodeId": "Sensor.CombatActionEvaluator-c4007a94-4f45-40dd-a855-4f7b746a33b2",
+                    "TargetInRange": true,
+                    "Type": "CombatActionEvaluator"
+                  },
+                  "HeadMotion": {
+                    "$NodeId": "HeadMotion.Aim-3fa9bd21-afa7-4bc2-8c5c-f896008a8f7f",
+                    "HitProbability": 1,
+                    "Type": "Aim"
+                  },
+                  "Actions": [
+                    {
+                      "$NodeId": "Action.CombatAbility-f663273b-0401-4bc8-bb7b-28d516aacde7",
+                      "Type": "CombatAbility"
+                    }
+                  ]
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-0dac0390-6097-4f33-be92-ccd3cd155244",
+                  "Sensor": {
+                    "$NodeId": "Sensor.CombatActionEvaluator-fc4acb22-555c-4d37-81e1-76d6af07dceb",
+                    "TargetInRange": false,
+                    "Type": "CombatActionEvaluator"
+                  },
+                  "HeadMotion": {
+                    "$NodeId": "HeadMotion.Aim-7de51f70-b4c3-4085-bdf5-90c9cfe80ee6",
+                    "Type": "Aim"
+                  }
+                }
+              ]
+            },
+            {
+              "$NodeId": "Structural.InstructionNode-a73d6a42-7f03-48f4-b863-e5812dc906a1",
+              "Sensor": {
+                "$NodeId": "Sensor.State-38df99bb-3bd6-4f76-8415-a071674dfeca",
+                "State": ".Default",
+                "Type": "State"
+              },
+              "Instructions": [
+                {
+                  "$NodeId": "Structural.InstructionNode-02bcc04c-de53-4fc4-96c1-89cb0463f94b",
+                  "$Comment": "Seek the target after it stays out of sight for 4 seconds. This runs only in the Default substate, so it cannot interrupt a leap.",
+                  "Sensor": {
+                    "$NodeId": "Sensor.Target-c62f3069-3ab3-4ef1-9c43-5a20633b207a",
+                    "Filters": [
+                      {
+                        "$NodeId": "IEntityFilter.Not-87a64a67-f8ea-4106-99a7-31e19714a003",
+                        "Filter": {
+                          "$NodeId": "IEntityFilter.LineOfSight-cbaba685-5635-4672-b45f-3acc923da321",
+                          "Type": "LineOfSight"
+                        },
+                        "Type": "Not"
+                      }
+                    ],
+                    "Range": {
+                      "Compute": "AlertedRange"
+                    },
+                    "Type": "Target"
+                  },
+                  "Actions": [
+                    {
+                      "$NodeId": "Action.Timeout-a846b894-831d-420e-b1e5-54b1e57f685b",
+                      "Delay": [
+                        4,
+                        4
+                      ],
+                      "Type": "Timeout"
+                    },
+                    {
+                      "$NodeId": "Action.StorePosition-5d46975f-2ace-494c-a3e5-f47dc0c24fd0",
+                      "$Comment": "Give the chase a start position. The chase only stores a position when the NPC sees or hears the target.",
+                      "Slot": "LastSeen",
+                      "Type": "StorePosition"
+                    },
+                    {
+                      "$NodeId": "Action.State-cbc624ad-bbb4-4dbc-a1fe-a16e595792f6",
+                      "State": ".Seek",
+                      "Type": "State"
+                    }
+                  ],
+                  "ActionsBlocking": true,
+                  "Continue": true
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-31370694-694e-4f2b-a280-fb10ccfab667",
+                  "$Comment": "Move also when the target is out of range, or the NPC stands still beyond the evaluator range. The evaluator overrides DesiredDistanceRange with the range of the selected action. For the swings, that range is only 0.1 metres inside BasicAttacks.MaxRange, so do not slow down on the approach. Otherwise the NPC trails a retreating target just outside MaxRange and never swings.",
+                  "Sensor": {
+                    "$NodeId": "Sensor.Or-4902b795-a564-4c8d-814f-48389ee5c0f0",
+                    "Sensors": [
+                      {
+                        "$NodeId": "Sensor.CombatActionEvaluator-441a3400-1693-40cb-a3c1-f764e391cf3d",
+                        "TargetInRange": true,
+                        "Type": "CombatActionEvaluator"
+                      },
+                      {
+                        "$NodeId": "Sensor.CombatActionEvaluator-2a330546-d33e-4037-aa9d-6d5fad56ca1a",
+                        "TargetInRange": false,
+                        "Type": "CombatActionEvaluator"
+                      }
+                    ],
+                    "Type": "Or"
+                  },
+                  "BodyMotion": {
+                    "$NodeId": "BodyMotion.MaintainDistance-f827d74c-dc36-4a71-928f-238250cb559c",
+                    "DesiredDistanceRange": [
+                      3,
+                      3
+                    ],
+                    "MoveThreshold": 0.2,
+                    "RelativeBackwardsSpeed": 0.3,
+                    "MoveTowardsSlowdownThreshold": 0,
+                    "Type": "MaintainDistance"
+                  },
+                  "Continue": true
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-dce7d37d-879d-4c3d-bb1b-15b0ee1649bd",
+                  "Sensor": {
+                    "$NodeId": "Sensor.CombatActionEvaluator-c542bb42-4f18-46f2-8892-3c433aeece74",
+                    "TargetInRange": true,
+                    "Type": "CombatActionEvaluator"
+                  },
+                  "HeadMotion": {
+                    "$NodeId": "HeadMotion.Aim-234d2bc2-47b0-452e-bc89-f0b6424a4a30",
+                    "HitProbability": 1,
+                    "Type": "Aim"
+                  },
+                  "Actions": [
+                    {
+                      "$NodeId": "Action.CombatAbility-51854e4b-2c2e-4c48-97d0-eed042b9cd7e",
+                      "Type": "CombatAbility"
+                    }
+                  ]
+                },
+                {
+                  "$NodeId": "Structural.InstructionNode-6ca7ec62-fdc7-4be3-9e4a-376ea8e8144d",
+                  "Sensor": {
+                    "$NodeId": "Sensor.CombatActionEvaluator-06ef648a-779a-4c62-8e21-0217522c1f7f",
+                    "TargetInRange": false,
+                    "Type": "CombatActionEvaluator"
+                  },
+                  "HeadMotion": {
+                    "$NodeId": "HeadMotion.Aim-66d55f62-9f5b-4546-8ee7-38f683b0ba54",
+                    "Type": "Aim"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-03bb6ad3-2bae-4c00-aaed-7e1278c9002d",
+          "$Comment": "The target is lost, so search for it",
+          "Actions": [
+            {
+              "$NodeId": "Action.PlayAnimation-5304d98d-5089-4c52-8a94-8d8b86a76439",
+              "Slot": "Status",
+              "Type": "PlayAnimation"
+            },
+            {
+              "$NodeId": "Action.State-4ad2e1ed-bdc9-48cf-8395-a54a42612b03",
+              "State": "Search",
+              "Type": "State"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$NodeId": "Structural.InstructionNode-a1ad6667-4634-4ac5-986f-a923a7f63e11",
+      "Sensor": {
+        "$NodeId": "Sensor.State-223b9e33-06ff-4eab-b8de-e611ebddef4f",
+        "State": "Search",
+        "Type": "State"
+      },
+      "Instructions": [
+        {
+          "$NodeId": "Structural.InstructionNode-492ddad6-f796-4ddc-a5bb-e6e7372d2315",
+          "$Comment": "Fight an attacker inside the room. Guard against an attacker outside it.",
+          "Sensor": {
+            "$NodeId": "Sensor.Damage-f76fd9f0-2d01-49ce-9fdf-f5f9f6494a99",
+            "TargetSlot": "LockedTarget",
+            "Type": "Damage"
+          },
+          "Instructions": [
+            {
+              "$NodeId": "Structural.InstructionNode-c2f7664f-cb6e-424f-8e39-fe7aa28777fe",
+              "Sensor": {
+                "$NodeId": "Sensor.Target-7ed08119-69f1-4c34-a2ee-858cfc8672c1",
+                "Range": {
+                  "Compute": "RoomRange"
+                },
+                "Type": "Target"
+              },
+              "Actions": [
+                {
+                  "$NodeId": "Action.AddToHostileTargetMemory-a6330db2-dfeb-40f3-8d06-36c4e471b9b1",
+                  "Type": "AddToHostileTargetMemory"
+                },
+                {
+                  "$NodeId": "Action.State-61c7696c-ad69-406a-ae66-8d0edf624584",
+                  "State": "Combat.Default",
+                  "Type": "State"
+                }
+              ]
+            },
+            {
+              "$NodeId": "Structural.InstructionNode-1de8ed79-64e8-40cf-9d14-790540404396",
+              "Actions": [
+                {
+                  "$NodeId": "Action.State-efcf61c4-80fe-4162-833c-49d86fb8b618",
+                  "State": "Guard",
+                  "Type": "State"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$NodeId": "Structural.InstructionReference-b623baef-c608-4482-b8bc-b0cba148c6bb",
+          "$Comment": "Stay confused, then prowl around and go home. AlertedRange is RoomRange, so that the NPC does not see the lost target again from outside the room.",
+          "Reference": "Component_Instruction_Generic_Search",
+          "Modify": {
+            "_ExportStates": [
+              "Alerted",
+              "Combat.Default",
+              "Combat.Default",
+              "ReturnHome",
+              "Search"
+            ],
+            "ViewRange": {
+              "Compute": "ViewRange"
+            },
+            "ViewSector": {
+              "Compute": "ViewSector"
+            },
+            "HearingRange": {
+              "Compute": "HearingRange"
+            },
+            "AbsoluteDetectionRange": {
+              "Compute": "AbsoluteDetectionRange"
+            },
+            "AlertedRange": {
+              "Compute": "RoomRange"
+            },
+            "ConfusedTimeRange": {
+              "Compute": "ConfusedTimeRange"
+            },
+            "SearchTimeRange": {
+              "Compute": "SearchTimeRange"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "$NodeId": "Structural.InstructionNode-40957eec-53fc-48b7-a82e-a5ccdbfd524d",
+      "Sensor": {
+        "$NodeId": "Sensor.State-8e432a36-fad5-4a87-ac0f-cb85b8ae5a71",
+        "State": "ReturnHome",
+        "Type": "State"
+      },
+      "Instructions": [
+        {
+          "$NodeId": "Structural.InstructionNode-92a483ca-241d-47dd-aa10-8e2461d4101c",
+          "$Comment": "Fight a melee attacker on the way home. Guard against a ranged attacker, so that it cannot hit the NPC for free.",
+          "Sensor": {
+            "$NodeId": "Sensor.Damage-c4ac281f-bf8c-436b-8168-300d4393babe",
+            "TargetSlot": "LockedTarget",
+            "Type": "Damage"
+          },
+          "Instructions": [
+            {
+              "$NodeId": "Structural.InstructionNode-ea53b533-211c-4562-a442-b495b4427a07",
+              "Sensor": {
+                "$NodeId": "Sensor.Target-4e88be02-ec6e-4b02-a4fd-82907a5c308f",
+                "Range": {
+                  "Compute": "ReachRange"
+                },
+                "Type": "Target"
+              },
+              "Actions": [
+                {
+                  "$NodeId": "Action.AddToHostileTargetMemory-081c9fe0-ea8e-42e1-9b38-c96a27b78ea7",
+                  "Type": "AddToHostileTargetMemory"
+                },
+                {
+                  "$NodeId": "Action.State-b4ae2255-0b39-4b2a-8dd6-ff942f34bad3",
+                  "State": "Combat.Default",
+                  "Type": "State"
+                }
+              ]
+            },
+            {
+              "$NodeId": "Structural.InstructionNode-d0e9ac4e-9a36-42e3-b899-0a085aad269a",
+              "Actions": [
+                {
+                  "$NodeId": "Action.State-84018615-776f-4630-96a1-1d9e37d3a064",
+                  "State": "Guard",
+                  "Type": "State"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-a9f75aa3-a325-4034-a94c-00e7e96b5d66",
+          "$Comment": "Stop where the NPC stands if the way home is blocked",
+          "Actions": [
+            {
+              "$NodeId": "Action.Timeout-b5ff6bc0-bce2-480e-baa8-8b9c4ef1910f",
+              "Delay": [
+                15,
+                15
+              ],
+              "Type": "Timeout"
+            },
+            {
+              "$NodeId": "Action.State-b676137e-84a0-4138-8869-3d2cc0270fdc",
+              "State": "Idle",
+              "Type": "State"
+            }
+          ],
+          "ActionsBlocking": true,
+          "Continue": true
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-576e9f20-04ad-475c-b0ec-b79e8475487f",
+          "$Comment": "Walk back to the spawn position",
+          "Sensor": {
+            "$NodeId": "Sensor.Leash-c50887a5-d55a-4ab5-b15a-796c27739b04",
+            "Range": 2,
+            "Type": "Leash"
+          },
+          "BodyMotion": {
+            "$NodeId": "BodyMotion.Seek-8978f1bc-fb3b-475f-9707-f92006a8789e",
+            "SlowDownDistance": 1,
+            "StopDistance": 0.5,
+            "Type": "Seek"
+          }
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-bcd73dd3-628e-48f9-8f5d-0e112a4f6195",
+          "$Comment": "Back home, turn to face the last target for one second, then go back to idle",
+          "Sensor": {
+            "$NodeId": "Sensor.Target-2d2d615b-09b3-4b4b-94d8-dbce1ae83337",
+            "Range": {
+              "Compute": "AlertedRange"
+            },
+            "Type": "Target"
+          },
+          "BodyMotion": {
+            "$NodeId": "BodyMotion.MatchLook-1dd746f2-d85c-44da-abdd-96bc4f42c048",
+            "Type": "MatchLook"
+          },
+          "HeadMotion": {
+            "$NodeId": "HeadMotion.Watch-e87b21d0-65da-414e-b671-feece66a0069",
+            "Type": "Watch"
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.Timeout-9d32a1ec-7162-4a59-adf5-8d4c669eb2b4",
+              "Delay": [
+                1,
+                1
+              ],
+              "Type": "Timeout"
+            },
+            {
+              "$NodeId": "Action.State-0130f397-9bc6-4da8-aeb4-51d10e18b89b",
+              "State": "Idle",
+              "Type": "State"
+            }
+          ],
+          "ActionsBlocking": true
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-8b72cf06-d263-4f12-ac1d-dc7eef15aadf",
+          "$Comment": "Back home without a target, turn to face the closest player for one second, then go back to idle",
+          "Sensor": {
+            "$NodeId": "Sensor.Player-acf9bf05-fb41-42e4-9d82-5afb67188669",
+            "Range": {
+              "Compute": "AlertedRange"
+            },
+            "Type": "Player"
+          },
+          "BodyMotion": {
+            "$NodeId": "BodyMotion.MatchLook-98981f57-5a7a-4a1e-aa5e-1594127cfe48",
+            "Type": "MatchLook"
+          },
+          "HeadMotion": {
+            "$NodeId": "HeadMotion.Watch-524b66d1-a9e5-4987-a511-7f9bab27118d",
+            "Type": "Watch"
+          },
+          "Actions": [
+            {
+              "$NodeId": "Action.Timeout-f447f208-9b48-42c0-b3af-bc1975355908",
+              "Delay": [
+                1,
+                1
+              ],
+              "Type": "Timeout"
+            },
+            {
+              "$NodeId": "Action.State-cffb346f-ba7c-48da-ae5f-0f0e3f8e8951",
+              "State": "Idle",
+              "Type": "State"
+            }
+          ],
+          "ActionsBlocking": true
+        },
+        {
+          "$NodeId": "Structural.InstructionNode-a036137e-1c7b-4ef3-897d-e8c3a334f994",
+          "Actions": [
+            {
+              "$NodeId": "Action.State-6158d36b-87f6-4981-ae03-147c70329904",
+              "State": "Idle",
+              "Type": "State"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "$NodeId": "Structural.InstructionListRoot-f8c7ed35-cdf7-4c99-b0b7-a1301c153199",
+  "$NodeEditorMetadata": {
+    "$Nodes": {
+      "Sensor.State-ebb04fc2-53db-4104-bb24-e40c3f0ca534": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Damage-aaff2dc2-b957-41c7-8a4c-91e18a046abd": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-00459561-3a87-49e0-ab42-847430cab498": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.AddToHostileTargetMemory-310bd55b-89b1-462d-8071-28d0ed7c1ca4": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-b83ecf83-d151-4c6a-964c-d98db59f379e": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-2018676c-af4f-4cb3-8a22-b4b686359da4": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-fd95c233-2de1-4502-a0d1-948b6faa479a": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-cc1a630c-f5f3-4972-80e2-dad8c3f5fc13": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-119b8a95-8132-4ee0-86f1-aadfbadf0ce2": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Reference-19cdaeba-2d3f-4bce-afd8-89abac5811db": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-eda7f414-a49a-429b-adfe-bbc825413582": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-537525e3-b866-4a7b-90a0-51d52ad96cb2": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.Nothing-4fc55923-ba87-48f6-a9aa-0740428d54c7": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-fe1e578d-694d-4d97-9024-c20023fd1b6f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-d1e4f848-eda4-456d-88cc-5517a8101051": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-6378d8a3-b235-4fc0-ac33-0fd55f5ee03c": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Damage-36f3a064-3ffe-44b6-b476-9a0cc1079416": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.TimerRestart-71e442c3-61a8-4434-a456-3dbbf71de251": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.TimerRestart-f6a476a9-3a8e-40c1-9786-26b9f35af9ed": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-8798c02d-e4e0-4048-93c2-0a83e086deba": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionReference-04375881-b8f3-4d0a-b3e5-acc5fab94b72": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Leash-bd19499f-7c08-46b4-bdd1-4750b58659e0": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Not-6e8b9881-954a-4bf6-b35a-393dbafaa9de": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-29f44378-be6d-4d15-a411-99f85f493a4d": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.And-768877b3-51e9-486a-a731-10fcf5b86965": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-5d94c9ca-47bd-4342-92c0-e89f9abf44a2": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Or-9f4ab8fb-6c0f-40af-b001-15308a696f1c": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.MatchLook-76893c87-9a08-40a0-9813-e8ace886512e": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Watch-ae48bf83-3475-4c1a-9629-35b60ed3c590": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Attack-00ed4862-37ed-4334-b16e-028959ee9207": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Timeout-267ae84f-2d31-49e2-b64e-972100ffc775": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.AddToHostileTargetMemory-7289c28f-5044-4d4b-83e3-e5a6214f8765": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-5d2d8935-3992-4f91-a764-1b96d1047884": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-c8f4aee1-657b-4963-848e-f37f9d486e32": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Timer-24387fd6-a721-4ca9-a838-7e0174c6ab71": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Leash-10026a4b-d9ac-4c2f-87ff-d3b8846c48c1": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Timer-61fd6123-1c4f-4e41-bf12-f0af59af0e9d": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.And-791b2bf1-81ed-4cf2-8131-3ca64592613d": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Or-a1bc5df6-f3ac-452a-b966-5c2844287074": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.Nothing-718a13d3-6a49-46ff-982d-ccbcc467be89": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Attack-510e3175-0463-477c-9bc6-8d0fd00c983d": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-9ea85e46-cc26-4a45-8696-bdb05789d16b": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-1b317830-44c0-4ef1-b754-881c456efd3d": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "IEntityFilter.LineOfSight-e9ba00fb-7ec4-4f3c-a380-03269f5982d5": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-bce2bce3-335f-4f2b-89dd-956cfc97517f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Flag-8b0aa8d2-c81a-4c42-af05-f8a9d90cbf47": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.And-4c7c88c0-2bf7-4666-a92d-4cf583826215": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.MatchLook-5fc1c512-080e-4ee2-b70f-56ffde10be94": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Watch-a052f077-06f2-4d7e-b026-6757b6cd2317": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Attack-b6afdd4e-ad70-4e57-80a3-3d6b643b0324": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.SetFlag-25ee4fce-fba5-46ae-8b9b-108d06e0ed73": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-a0409990-41c7-4953-bdab-801dda64db60": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "IEntityFilter.LineOfSight-d6b0b831-b036-45d4-9d87-91d081d4c02f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-620918bd-96e6-4eeb-8e01-f7d3c17ff799": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.MatchLook-6ea3a362-b905-4308-b7ba-20e6cf2e688c": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Watch-ed6400c0-4ca6-46d2-b3d2-f2e92b634ded": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Attack-f4957f40-5817-4cc5-8234-04c6b00302f8": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-ee0ab104-2145-4b24-8cf3-2de6b2606d3b": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.Nothing-f54225fe-97d0-4bda-acc1-9841c1226df1": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Attack-13a06426-4c05-4f08-a26f-6135fcd628ce": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-ee8ab8d9-a938-4aa1-9d77-c11680439941": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-2af19d26-019b-4587-9bd6-80aa1285687c": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-e7d8fe8a-9da9-42e6-a503-e298bc242772": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Any-99e2a5a0-1272-426e-85cb-ae9af4aa0c01": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.PlayAnimation-94030cd1-60e0-4a25-a507-f6160034dcf8": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-aa0edf45-a762-4680-9037-88bf3bc1ef14": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Damage-0d78d589-c4a1-4139-a4c0-51ee348638d3": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-5c742064-60f0-412b-8dfb-c7e5bffb5b46": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.AddToHostileTargetMemory-c2003c42-14ad-4da2-a0d8-4ebb4954e0e1": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-531d38b1-6f90-479a-afde-cb3a60b73ad8": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-019563f3-4e60-4357-9065-a4f39ecc85de": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-44bace5e-6b27-4116-8dad-1271358ae085": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-dcd327f3-8251-448d-af02-adc7425a2096": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-37c199e8-77e5-49ec-a964-fc7ff9b90718": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-f9f9e836-1e62-48a3-a998-e41070dee484": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Watch-4ea2967e-016a-4d58-b486-92a9868731f1": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Timeout-523f6399-c7fc-4e1a-921d-b02134d595bb": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-6de380da-765d-4929-b879-5504a83d925b": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-c32c48e8-478a-4fc9-94bf-0f6069610ae5": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Timeout-d498a29e-83a8-4cee-b762-d5dd8f1066e8": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-dc948702-73bb-4ed2-ae96-977934bfc2b0": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-26882e3d-c506-4488-a20c-13500c0bd6b9": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-2619af09-54f4-4cd3-98fb-ab7091db072b": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-0df0396d-d900-4358-af0a-9edeb1ad1b23": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Damage-0b6168cd-00f9-4e86-8b51-5c40a6fe9b05": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.AddToHostileTargetMemory-99cf8197-fcb6-425f-9100-0c1950f09cfc": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-c3abb4fa-2511-487e-84b1-d8e8a093b206": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-18d5158a-8da7-44ee-945a-91d5c1aa0a8f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.CombatActionEvaluator-71e9bfd5-09f6-4b0d-b6b7-f2ec7a6eb945": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Leash-fcf6a89e-6c9d-4c09-88a1-d6e5c07cfe91": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Not-543293b3-d55e-4a8b-9434-c3f70f473354": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.And-545e278a-6dc7-41df-8785-3b9f52aeb294": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Leash-107a6a50-0725-430d-a682-bdb7abf135b5": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Not-6d8476b2-34fd-4cb6-a548-cec8b4cd7fe3": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-c35e039c-c1c2-4323-a529-7aeee53d92f4": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Not-657bf6fd-17d5-4dc8-abe3-1bcfc0a9ecc2": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.And-94497d59-b89b-4957-bb12-0788b90742a7": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Or-1f6c5ada-9e2b-49af-ada3-b98ba4d63d1e": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.And-f2faf804-684d-4658-85e5-b7261b530c40": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.TimerRestart-22fbc82d-590d-4308-ab2a-c26553f9fb0c": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-ae3fc1bb-d99f-4598-b1a9-3ce9c02a00ac": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Timer-7802c3b6-159d-45bc-8f6f-85ced7ea32f1": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-e205e8e4-3d53-46b8-85d0-a47d3db84b9f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-e9c678b0-20e6-402b-9065-3da745a9d724": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Reference-3877e904-838e-496c-a6dd-e96b1c57392c": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.HasHostileTargetMemory-8ded5286-6514-43e2-8390-99c549f3351e": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Or-af825ae3-3865-42fc-9f35-c14f8107f65d": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.CombatActionEvaluator-030c5733-2b0f-46c0-9011-b5ff2d5591bf": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.CombatActionEvaluator-c014223d-a074-4c65-b2e0-f820a984c552": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Or-a318df29-1ab8-4b9c-b201-0b26abdf08e3": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.SetMarkedTarget-d370a7c7-85b2-499f-99f9-f81b7ab50af9": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-b1b110e6-caae-4b4d-be04-39e44919f7ee": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Leash-bfcc6bfb-6702-4594-b410-b66c074cb688": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.Seek-945ca590-f5cf-4ada-845b-2cf7591e9feb": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-88fc58a2-df9a-4474-ac1c-70ad71b07038": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Leash-393164d6-b8a6-4644-b453-eba6afe8e160": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-9cacbc79-d70d-4ce6-9acf-1672341fb4b7": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.And-e283bcd1-4458-440c-8325-ca9becc75414": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-085389d6-77a4-4f1b-83bc-fa03806ac15a": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-f6fe14f7-712e-4b75-b5bf-edd3199b4844": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Or-02982fb5-a123-4c69-a206-7a2508b2fb8d": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-b767f24b-d9d9-40b9-80af-73b7b798baf8": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-d88550b4-e1d9-447d-a759-d334665e2a77": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-1381ddd5-a195-4d64-a2de-bdf160c2cd49": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Timeout-0c52ead4-b04d-419a-a767-ff61b13c1240": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-836f1ffb-4383-45ba-bf85-613c96662928": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-eb0eadec-a01b-4d4a-bc52-a490384f3277": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.CombatActionEvaluator-551c4d80-40bf-4788-a2d5-ade838a85616": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-4e9e0b13-b424-4e06-9bf9-16b33838f1cf": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Not-8cc0c4a3-7848-4a06-97f4-54697b0f9b37": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.And-05acc281-5df9-45d6-93d6-1e29e905410d": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.MatchLook-e65dd59e-29dc-49ef-8000-87f70878e42e": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Aim-4871c776-425a-4478-bfc1-52d197c3c10b": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.CombatAbility-2d9d95ba-d43d-4b57-95ab-554d435b4638": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-a8917dda-b515-444a-ae14-2ae16bbf5fef": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-eb54b128-cc52-44c7-9754-5fe492d3c447": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.MatchLook-e6e996fa-4f02-4673-8d8e-6ac4a521af0f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Watch-130723f1-4681-49ef-80cc-464e64140ca3": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-07839a17-7d9c-4085-8152-14ee3af8bb25": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-92a68030-b40f-43b8-81d7-e7ad863742f4": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-d376caf2-2453-44c7-a260-7e0bfbe4c5c1": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-55edc89c-5953-417e-b053-89459465522b": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-ee825b3c-c04b-4cb0-b0c4-329d191c0629": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-8272e6f4-834d-4707-a8b7-6c26205c190c": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Damage-01b0da44-b74a-4c9a-be02-e83e982d8e51": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-abab8edc-ee07-410a-8520-9937aff45cf0": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-fdbb61ff-069b-45e3-9313-aedddf4dc332": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-65518e1f-4e1b-4e73-b08b-be92d2364408": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Leash-455a4695-0599-47ed-a143-b8430e5d6dfc": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.And-79d837a0-8a56-403f-9dc9-1b6ce5c0510e": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.MaintainDistance-e478859e-5635-4f8a-b8d0-d37eddc8be79": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Watch-68bd2930-4279-431b-a2c4-caea0ea26ebe": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-9593c6eb-208a-417b-ae66-007bcc43f8fd": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-3e7a35dd-cf3c-40e0-8f21-d645507ab2fa": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.MatchLook-3029cfe7-e7db-4c2a-8808-00b318658a6f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Watch-f6b9e3c2-8201-420d-9a99-6148f683ceec": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-773e10cd-d298-4863-961a-d1a4f5e1c4e0": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.Nothing-78bfc772-3a70-4b10-9705-5661a4c2e659": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-2f1fecfd-9848-40d1-b34f-0ec188271240": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-f7b9a347-bb37-4363-a554-f1bb79809a77": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Leash-a933d7a5-b6fa-4191-a991-7d72d71a8c76": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-087797ec-58ae-4a5b-a495-55b6809bb90f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Not-48e53b1b-7f74-422e-8141-738746ee14ab": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.And-50fefe0b-279f-42fb-9b2b-67be0fa1dbd1": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Damage-9886b9bb-282d-4bb2-9406-a972c97620d6": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-019e3d5b-44fe-4a57-a2b0-038967d8e335": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-5ecc470d-99e6-4d4b-8934-7db6c7af3cc1": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-eaa1fe28-69d2-4a56-bf1f-973f741ae22c": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-5a5e2596-567a-4f1d-97bb-122ca9c681ee": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-d72c4d1f-39ec-4d67-b74e-8c26af93da28": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-b7d2c3c0-9d71-4021-8c6f-1229f9945119": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "IEntityFilter.LineOfSight-c0ffc063-db33-40d8-9643-b9d62c87d1bf": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-6aa2f77f-1b21-40b6-a937-7a8e42b00edb": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-e1cda372-da1c-4686-a59a-d6e8975aabf6": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-0af1e67c-5ef2-4aa0-a6e7-4772c16ee8cb": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionReference-8c1b0474-314d-4ecb-a044-9c8d089fb6bd": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-798bee99-b4b1-480e-82e4-36dde78e9bf0": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-2536041b-f8db-41fe-a207-4980bfe938f5": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Timeout-3fb9e15e-baee-4835-9795-c671e6ff259f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-5c0f9653-0a1e-4049-bb0f-106488f84782": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-0754f53f-1d85-40b2-be9f-752d5d238b00": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.CombatActionEvaluator-105c558c-56eb-416b-82d7-428fe8c14e19": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.CombatActionEvaluator-64427044-454f-4310-b01f-8672bcda545c": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Or-3f183338-9893-424b-946b-da4ffb7f0bd7": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.MaintainDistance-a637efcf-ebc9-4723-b771-0f31f04024d1": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-d9762cf9-d932-4545-bae6-f1a08188b2d7": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-680cfc62-8f5a-4c6a-af81-222fae15d185": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Aim-6b034fa7-3e22-4474-b06b-f74bbc29007c": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-1cd947cd-2d04-475f-8df4-9acd36d9a868": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.CombatActionEvaluator-c4007a94-4f45-40dd-a855-4f7b746a33b2": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Aim-3fa9bd21-afa7-4bc2-8c5c-f896008a8f7f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.CombatAbility-f663273b-0401-4bc8-bb7b-28d516aacde7": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-06d1fc2f-c82a-48cb-8357-5df68498c7c2": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.CombatActionEvaluator-fc4acb22-555c-4d37-81e1-76d6af07dceb": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Aim-7de51f70-b4c3-4085-bdf5-90c9cfe80ee6": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-0dac0390-6097-4f33-be92-ccd3cd155244": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-592c557a-3063-40a4-bd3e-3656d34306d5": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-38df99bb-3bd6-4f76-8415-a071674dfeca": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "IEntityFilter.LineOfSight-cbaba685-5635-4672-b45f-3acc923da321": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "IEntityFilter.Not-87a64a67-f8ea-4106-99a7-31e19714a003": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-c62f3069-3ab3-4ef1-9c43-5a20633b207a": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Timeout-a846b894-831d-420e-b1e5-54b1e57f685b": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.StorePosition-5d46975f-2ace-494c-a3e5-f47dc0c24fd0": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-cbc624ad-bbb4-4dbc-a1fe-a16e595792f6": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-02bcc04c-de53-4fc4-96c1-89cb0463f94b": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.CombatActionEvaluator-441a3400-1693-40cb-a3c1-f764e391cf3d": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.CombatActionEvaluator-2a330546-d33e-4037-aa9d-6d5fad56ca1a": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Or-4902b795-a564-4c8d-814f-48389ee5c0f0": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.MaintainDistance-f827d74c-dc36-4a71-928f-238250cb559c": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-31370694-694e-4f2b-a280-fb10ccfab667": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.CombatActionEvaluator-c542bb42-4f18-46f2-8892-3c433aeece74": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Aim-234d2bc2-47b0-452e-bc89-f0b6424a4a30": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.CombatAbility-51854e4b-2c2e-4c48-97d0-eed042b9cd7e": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-dce7d37d-879d-4c3d-bb1b-15b0ee1649bd": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.CombatActionEvaluator-06ef648a-779a-4c62-8e21-0217522c1f7f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Aim-66d55f62-9f5b-4546-8ee7-38f683b0ba54": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-6ca7ec62-fdc7-4be3-9e4a-376ea8e8144d": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-a73d6a42-7f03-48f4-b863-e5812dc906a1": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-e28f71bb-99b6-4417-873c-6369bbf0bbab": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.PlayAnimation-5304d98d-5089-4c52-8a94-8d8b86a76439": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-4ad2e1ed-bdc9-48cf-8395-a54a42612b03": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-03bb6ad3-2bae-4c00-aaed-7e1278c9002d": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-fd591abc-2923-4bd1-b470-ed7b42116167": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-223b9e33-06ff-4eab-b8de-e611ebddef4f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Damage-f76fd9f0-2d01-49ce-9fdf-f5f9f6494a99": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-7ed08119-69f1-4c34-a2ee-858cfc8672c1": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.AddToHostileTargetMemory-a6330db2-dfeb-40f3-8d06-36c4e471b9b1": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-61c7696c-ad69-406a-ae66-8d0edf624584": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-c2f7664f-cb6e-424f-8e39-fe7aa28777fe": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-efcf61c4-80fe-4162-833c-49d86fb8b618": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-1de8ed79-64e8-40cf-9d14-790540404396": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-492ddad6-f796-4ddc-a5bb-e6e7372d2315": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionReference-b623baef-c608-4482-b8bc-b0cba148c6bb": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-a1ad6667-4634-4ac5-986f-a923a7f63e11": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.State-8e432a36-fad5-4a87-ac0f-cb85b8ae5a71": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Damage-c4ac281f-bf8c-436b-8168-300d4393babe": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-4e88be02-ec6e-4b02-a4fd-82907a5c308f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.AddToHostileTargetMemory-081c9fe0-ea8e-42e1-9b38-c96a27b78ea7": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-b4ae2255-0b39-4b2a-8dd6-ff942f34bad3": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-ea53b533-211c-4562-a442-b495b4427a07": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-84018615-776f-4630-96a1-1d9e37d3a064": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-d0e9ac4e-9a36-42e3-b899-0a085aad269a": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-92a483ca-241d-47dd-aa10-8e2461d4101c": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Timeout-b5ff6bc0-bce2-480e-baa8-8b9c4ef1910f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-b676137e-84a0-4138-8869-3d2cc0270fdc": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-a9f75aa3-a325-4034-a94c-00e7e96b5d66": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Leash-c50887a5-d55a-4ab5-b15a-796c27739b04": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.Seek-8978f1bc-fb3b-475f-9707-f92006a8789e": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-576e9f20-04ad-475c-b0ec-b79e8475487f": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Target-2d2d615b-09b3-4b4b-94d8-dbce1ae83337": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.MatchLook-1dd746f2-d85c-44da-abdd-96bc4f42c048": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Watch-e87b21d0-65da-414e-b671-feece66a0069": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Timeout-9d32a1ec-7162-4a59-adf5-8d4c669eb2b4": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-0130f397-9bc6-4da8-aeb4-51d10e18b89b": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-bcd73dd3-628e-48f9-8f5d-0e112a4f6195": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Sensor.Player-acf9bf05-fb41-42e4-9d82-5afb67188669": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "BodyMotion.MatchLook-98981f57-5a7a-4a1e-aa5e-1594127cfe48": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "HeadMotion.Watch-524b66d1-a9e5-4987-a511-7f9bab27118d": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.Timeout-f447f208-9b48-42c0-b3af-bc1975355908": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-cffb346f-ba7c-48da-ae5f-0f0e3f8e8951": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-8b72cf06-d263-4f12-ac1d-dc7eef15aadf": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Action.State-6158d36b-87f6-4981-ae03-147c70329904": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-a036137e-1c7b-4ef3-897d-e8c3a334f994": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionNode-40957eec-53fc-48b7-a82e-a5ccdbfd524d": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      },
+      "Structural.InstructionListRoot-f8c7ed35-cdf7-4c99-b0b7-a1301c153199": {
+        "$Position": {
+          "$x": 0,
+          "$y": 0
+        }
+      }
+    },
+    "$FloatingNodes": [],
+    "$Links": {},
+    "$Groups": [],
+    "$Comments": [],
+    "$WorkspaceID": "Instructions"
+  },
+  "DropList": "Gingerbread_Boss_Loot",
+  "$NodeEditorGraphMetadata": {
+    "StateTransitions": {
+      "$NodeId": "Structural.StateTransitionListRoot-a37e065a-0692-48f4-aa33-a7e5ba35d6a9",
+      "$NodeEditorMetadata": {
+        "$Nodes": {
+          "Structural.StateTransitionMappingNode-7b97c445-053e-4f66-a86d-348a975ab37f": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Action.PlayAnimation-3b51ca48-7ecf-47ec-9193-47c8f940d15d": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Structural.StateTransitionNode-6f690fff-421a-4091-9e68-059a16f8ddfb": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Structural.StateTransitionMappingNode-c149d44d-ae78-4d98-ae62-f008919a35ad": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Action.TimerStart-c5e27030-69bc-40a5-99c5-14a1fc659f92": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Action.TimerRestart-55f81ac9-b7a1-4e2d-9e93-452c069d112d": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Structural.StateTransitionNode-274421d9-28a9-4b71-b2b2-6ede5328a3bb": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Structural.StateTransitionMappingNode-bac48f1b-be92-41ca-bf35-6f57c7ca45a8": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Action.SetFlag-8080f379-e273-4b14-875c-074aa9a0cbf6": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Action.TimerStart-a5912fbc-2e66-4b84-808a-42869d72f3b4": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Action.TimerRestart-def7810f-574e-49dc-8235-3b0b932f332e": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Action.TimerStart-044763bd-79e3-498a-a18c-4415492ec435": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Action.TimerRestart-51c72e36-2005-424a-915b-15a116f8029c": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Structural.StateTransitionNode-940926c1-5c28-4192-a6c3-14ab4dbafd7c": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Structural.StateTransitionMappingNode-06ac6465-fc81-4a70-a22a-5e62826642b9": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Action.ReleaseTarget-21cba97a-d74d-4689-ae7b-662da03cbf02": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Structural.StateTransitionNode-7e1dd077-96fc-48d5-9e66-85509f0ed3af": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          },
+          "Structural.StateTransitionListRoot-a37e065a-0692-48f4-aa33-a7e5ba35d6a9": {
+            "$Position": {
+              "$x": 0,
+              "$y": 0
+            }
+          }
+        },
+        "$FloatingNodes": [],
+        "$Links": {},
+        "$Groups": [],
+        "$Comments": [],
+        "$WorkspaceID": "State Transitions"
+      }
+    }
+  }
+}
