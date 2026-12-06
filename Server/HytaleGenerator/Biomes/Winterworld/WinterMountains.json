@@ -4511,6 +4511,10 @@
 									"Path":	"Trees/Cedar",
 									"Weight":	0.01
 								}, {
+									"$NodeId":	"WeightedPath.Prefab.Prop-5d317bff-3a5f-4ff3-bdf3-11dfb7f839ef",
+									"Path":	"Trees/Fir_New/Fir_Forest",
+									"Weight":	0.05
+								}, {
 									"$NodeId":	"WeightedPath.Prefab.Prop-d12dcced-45c3-497c-8f0b-a3ad6a8e8eea",
 									"Path":	"Trees/Fir/Stage_00",
 									"Weight":	0.1
@@ -4926,6 +4930,10 @@
 									"$NodeId":	"WeightedPath.Prefab.Prop-f89edbea-2e7f-46c3-9d5d-0fcfef92c6f0",
 									"Path":	"Trees/Fir_Snow/Stage_00",
 									"Weight":	0.1
+								}, {
+									"$NodeId":	"WeightedPath.Prefab.Prop-ee8e0c8d-4e23-4ac8-abfa-9b48ab9baad8",
+									"Path":	"Trees/Fir_New/Fir_Forest_Snow",
+									"Weight":	0.05
 								}, {
 									"$NodeId":	"WeightedPath.Prefab.Prop-23d60641-af6f-4b10-b7a9-5e1ded91e49b",
 									"Path":	"Trees/Fir_Snow/Stage_0",
@@ -12971,6 +12979,12 @@
 					"$y":	14143
 				}
 			},
+			"Material-b42464b7-bc1c-46dd-b938-0ffc29cc5f21":	{
+				"$Position":	{
+					"$x":	-15206,
+					"$y":	14275
+				}
+			},
 			"Material-322714eb-25d2-4987-ae40-ee97dbe1883e":	{
 				"$Position":	{
 					"$x":	-16323,
@@ -19385,10 +19399,16 @@
 					"$y":	34588
 				}
 			},
-			"Material-b42464b7-bc1c-46dd-b938-0ffc29cc5f21":	{
+			"WeightedPath.Prefab.Prop-5d317bff-3a5f-4ff3-bdf3-11dfb7f839ef":	{
 				"$Position":	{
-					"$x":	-15206,
-					"$y":	14275
+					"$x":	4643,
+					"$y":	12823
+				}
+			},
+			"WeightedPath.Prefab.Prop-ee8e0c8d-4e23-4ac8-abfa-9b48ab9baad8":	{
+				"$Position":	{
+					"$x":	4861,
+					"$y":	15670
 				}
 			}
 		},
