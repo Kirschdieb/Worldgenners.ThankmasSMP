@@ -2637,7 +2637,20 @@
       "x": 0,
       "y": 14,
       "z": -13,
-      "name": "Empty"
+      "name": "Block_Spawner_Block",
+      "components": {
+        "Components": {
+          "PlacedByInteraction": {
+            "WhoPlacedUuid": {
+              "$binary": "+u0Lek23TWiDpMOn5L2LqA==",
+              "$type": "04"
+            }
+          },
+          "BlockSpawner": {
+            "BlockSpawnerId": "Zone3_Encounters_Tier2"
+          }
+        }
+      }
     },
     {
       "x": 0,

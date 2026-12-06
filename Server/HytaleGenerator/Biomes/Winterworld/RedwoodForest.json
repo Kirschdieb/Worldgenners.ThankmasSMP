@@ -1964,6 +1964,17 @@
 		}
 	},
 	"Props":	[{
+			"$NodeId":	"Runtime-26db37dd-5b74-4c5a-8b93-aea0eef3b35b",
+			"Skip":	false,
+			"Runtime":	0,
+			"ContextPrecision":	"Chunk",
+			"PropDistribution":	{
+				"$NodeId":	"Imported.PropDistribution-c0a945ac-ee52-489b-a81e-e1525f093526",
+				"Type":	"Imported",
+				"Skip":	false,
+				"Name":	"Gold_And_Mithril"
+			}
+		}, {
 			"$NodeId":	"Runtime-4561b43f-73c2-494a-ab08-c8b098847e7a",
 			"Skip":	false,
 			"Runtime":	0,
@@ -1986,17 +1997,6 @@
 							"StatsLabel":	"UNNAMED"
 						}
 					}]
-			}
-		}, {
-			"$NodeId":	"Runtime-26db37dd-5b74-4c5a-8b93-aea0eef3b35b",
-			"Skip":	false,
-			"Runtime":	0,
-			"ContextPrecision":	"Chunk",
-			"PropDistribution":	{
-				"$NodeId":	"Imported.PropDistribution-c0a945ac-ee52-489b-a81e-e1525f093526",
-				"Type":	"Imported",
-				"Skip":	false,
-				"Name":	"Gold_And_Mithril"
 			}
 		}, {
 			"$NodeId":	"Runtime-b28643f6-10e3-4db3-93c7-e2c645694799",
@@ -7629,14 +7629,14 @@
 			},
 			"Runtime-26db37dd-5b74-4c5a-8b93-aea0eef3b35b":	{
 				"$Position":	{
-					"$x":	-14890,
-					"$y":	5634
+					"$x":	-15751,
+					"$y":	3870
 				}
 			},
 			"Imported.PropDistribution-c0a945ac-ee52-489b-a81e-e1525f093526":	{
 				"$Position":	{
-					"$x":	-14145,
-					"$y":	5721
+					"$x":	-15006,
+					"$y":	3957
 				}
 			},
 			"Runtime-b28643f6-10e3-4db3-93c7-e2c645694799":	{

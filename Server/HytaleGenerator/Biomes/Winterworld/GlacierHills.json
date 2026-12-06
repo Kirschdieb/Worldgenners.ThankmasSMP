@@ -3028,6 +3028,17 @@
 		}
 	},
 	"Props":	[{
+			"$NodeId":	"Runtime-2381e0b9-80ef-4221-989c-29044b44303c",
+			"Skip":	false,
+			"Runtime":	0,
+			"ContextPrecision":	"Chunk",
+			"PropDistribution":	{
+				"$NodeId":	"Imported.PropDistribution-b6deda19-5537-4952-8d57-6eedda61a76b",
+				"Type":	"Imported",
+				"Skip":	false,
+				"Name":	"Gold_And_Mithril"
+			}
+		}, {
 			"$NodeId":	"Runtime-c5800724-0064-463f-9458-55f3d7492e01",
 			"Skip":	false,
 			"Runtime":	0,
@@ -4584,17 +4595,6 @@
 							}
 						}
 					}]
-			}
-		}, {
-			"$NodeId":	"Runtime-2381e0b9-80ef-4221-989c-29044b44303c",
-			"Skip":	false,
-			"Runtime":	0,
-			"ContextPrecision":	"Chunk",
-			"PropDistribution":	{
-				"$NodeId":	"Imported.PropDistribution-b6deda19-5537-4952-8d57-6eedda61a76b",
-				"Type":	"Imported",
-				"Skip":	false,
-				"Name":	"Gold_And_Mithril"
 			}
 		}, {
 			"$NodeId":	"Runtime-01701f7b-1c4f-46ae-88a7-087d60ea7381",
@@ -9872,14 +9872,14 @@
 			},
 			"Runtime-2381e0b9-80ef-4221-989c-29044b44303c":	{
 				"$Position":	{
-					"$x":	-4673,
-					"$y":	14951
+					"$x":	-4644,
+					"$y":	13856
 				}
 			},
 			"Imported.PropDistribution-b6deda19-5537-4952-8d57-6eedda61a76b":	{
 				"$Position":	{
-					"$x":	-3937,
-					"$y":	15031
+					"$x":	-3908,
+					"$y":	13936
 				}
 			},
 			"Runtime-01701f7b-1c4f-46ae-88a7-087d60ea7381":	{
@@ -10440,9 +10440,9 @@
 					"$y":	14375
 				},
 				"inputConnections":	["Biome-c927a546-1696-4f3d-a04d-57d571b6cba7:PropsPin"],
-				"outputConnections":	["Runtime-c5800724-0064-463f-9458-55f3d7492e01:Output", "Runtime-2381e0b9-80ef-4221-989c-29044b44303c:Output", "Runtime-01701f7b-1c4f-46ae-88a7-087d60ea7381:Output", "Runtime-70a6350b-1428-4a39-a408-1309b1761a8d:Output"],
+				"outputConnections":	["Runtime-2381e0b9-80ef-4221-989c-29044b44303c:Output", "Runtime-c5800724-0064-463f-9458-55f3d7492e01:Output", "Runtime-01701f7b-1c4f-46ae-88a7-087d60ea7381:Output", "Runtime-70a6350b-1428-4a39-a408-1309b1761a8d:Output"],
 				"sourceEndpoint":	"Biome-c927a546-1696-4f3d-a04d-57d571b6cba7:PropsPin",
-				"targetEndpoint":	"Runtime-c5800724-0064-463f-9458-55f3d7492e01:Output"
+				"targetEndpoint":	"Runtime-2381e0b9-80ef-4221-989c-29044b44303c:Output"
 			}
 		},
 		"$Groups":	[{
@@ -10751,11 +10751,11 @@
 				"$name":	"Caves"
 			}, {
 				"$Position":	{
-					"$x":	-4744.875,
-					"$y":	14887.5
+					"$x":	-4716.375,
+					"$y":	13800.3125
 				},
 				"$width":	1474.375,
-				"$height":	318.875,
+				"$height":	311.6875,
 				"$name":	"Ores"
 			}, {
 				"$Position":	{
