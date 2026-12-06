@@ -5,8 +5,8 @@
 		"$NodeId":	"Terrain.Biome-f4f07f4f-e040-49d9-8933-35ff18ba1b09",
 		"Type":	"DAOTerrain",
 		"Density":	{
-			"$NodeId":	"Mix.Density-6e0bf2c7-0460-4fdb-a173-b40bd9ddd172",
-			"Type":	"Mix",
+			"$NodeId":	"Max.Density-4a7b18df-7bfd-40e2-8902-3fb2eb06693b",
+			"Type":	"Max",
 			"Skip":	false,
 			"Inputs":	[{
 					"$NodeId":	"Sum.Density-6e43fa1b-211f-4293-ae97-63adfc782ffc",
@@ -94,24 +94,10 @@
 								}]
 						}]
 				}, {
-					"$NodeId":	"Constant.Density-5d9145ea-32e4-4d01-969c-e277769c0780",
-					"Type":	"Constant",
+					"$NodeId":	"Imported.Density-7c55c7b2-c7cb-49a4-81a2-df174b30d269",
+					"Type":	"Imported",
 					"Skip":	false,
-					"Value":	-1
-				}, {
-					"$NodeId":	"Normalizer.Density-0fe7e008-2340-4f18-9942-c37b1bf171a2",
-					"Type":	"Normalizer",
-					"Skip":	false,
-					"FromMin":	-1,
-					"FromMax":	0,
-					"ToMin":	0,
-					"ToMax":	1.0,
-					"Inputs":	[{
-							"$NodeId":	"Imported.Density-7c55c7b2-c7cb-49a4-81a2-df174b30d269",
-							"Type":	"Imported",
-							"Skip":	false,
-							"Name":	"Islands_Graph_Export_Biome"
-						}]
+					"Name":	"Islands_Graph_Export_Biome"
 				}]
 		}
 	},
@@ -443,6 +429,12 @@
 					"$y":	-5522
 				}
 			},
+			"Imported.Density-7c55c7b2-c7cb-49a4-81a2-df174b30d269":	{
+				"$Position":	{
+					"$x":	-1620,
+					"$y":	-4715
+				}
+			},
 			"Solidity.MaterialProvider-fe143081-b93b-4a04-bfe3-4cb1de1e3e43":	{
 				"$Position":	{
 					"$x":	-3378,
@@ -453,6 +445,78 @@
 				"$Position":	{
 					"$x":	-2719,
 					"$y":	248
+				}
+			},
+			"FieldFunction.MaterialProvider-e09da020-5b52-4277-b1a9-43b8f320c6c3":	{
+				"$Position":	{
+					"$x":	-2115,
+					"$y":	-1611
+				}
+			},
+			"Imported.Density-e4609c18-9a91-4c7d-9583-206dfd754a92":	{
+				"$Position":	{
+					"$x":	-1434,
+					"$y":	-1744
+				}
+			},
+			"Delimiter.FieldFunction.MaterialProvider-d45d20db-a577-4e7e-ab8f-d4c0536c1360":	{
+				"$Position":	{
+					"$x":	-1434,
+					"$y":	-1577
+				}
+			},
+			"Queue.MaterialProvider-8b5046cc-767a-4e77-bb9b-d7e8e7879623":	{
+				"$Position":	{
+					"$x":	-968,
+					"$y":	-1577
+				}
+			},
+			"Graph.MaterialProvider-7fbf91df-7dea-48f3-842d-3cf1977074a9":	{
+				"$Position":	{
+					"$x":	-265,
+					"$y":	-2179
+				}
+			},
+			"GraphGenerator-b4a860f3-308a-47b1-b2ea-83f25d77ad21":	{
+				"$Position":	{
+					"$x":	535,
+					"$y":	-2179
+				}
+			},
+			"Graph.MaterialProvider-b01ad758-ef18-41d7-9b71-4dbce906daef":	{
+				"$Position":	{
+					"$x":	-265,
+					"$y":	-1795
+				}
+			},
+			"GraphGenerator-8204d68b-ae9a-4352-abba-66a3e25a169f":	{
+				"$Position":	{
+					"$x":	535,
+					"$y":	-1795
+				}
+			},
+			"Graph.MaterialProvider-1a6bdf70-0437-4380-a3d6-bff39a73bb61":	{
+				"$Position":	{
+					"$x":	-265,
+					"$y":	-1411
+				}
+			},
+			"GraphGenerator-a43b40f2-1a07-4689-b12e-967cef66e9a3":	{
+				"$Position":	{
+					"$x":	535,
+					"$y":	-1411
+				}
+			},
+			"Graph.MaterialProvider-69ca1135-5f0b-465c-9907-029b6f14317a":	{
+				"$Position":	{
+					"$x":	-265,
+					"$y":	-1061
+				}
+			},
+			"GraphGenerator-ad8aece8-903c-41b7-8242-33fc470fd6b5":	{
+				"$Position":	{
+					"$x":	535,
+					"$y":	-1061
 				}
 			},
 			"SpaceAndDepth.MaterialProvider-50618aa7-eb2c-42be-b72e-ea6990f89963":	{
@@ -587,100 +651,10 @@
 					"$y":	1208
 				}
 			},
-			"Imported.Density-7c55c7b2-c7cb-49a4-81a2-df174b30d269":	{
+			"Max.Density-4a7b18df-7bfd-40e2-8902-3fb2eb06693b":	{
 				"$Position":	{
-					"$x":	-1620,
-					"$y":	-4715
-				}
-			},
-			"FieldFunction.MaterialProvider-e09da020-5b52-4277-b1a9-43b8f320c6c3":	{
-				"$Position":	{
-					"$x":	-2115,
-					"$y":	-1611
-				}
-			},
-			"Imported.Density-e4609c18-9a91-4c7d-9583-206dfd754a92":	{
-				"$Position":	{
-					"$x":	-1434,
-					"$y":	-1744
-				}
-			},
-			"Delimiter.FieldFunction.MaterialProvider-d45d20db-a577-4e7e-ab8f-d4c0536c1360":	{
-				"$Position":	{
-					"$x":	-1434,
-					"$y":	-1577
-				}
-			},
-			"Queue.MaterialProvider-8b5046cc-767a-4e77-bb9b-d7e8e7879623":	{
-				"$Position":	{
-					"$x":	-968,
-					"$y":	-1577
-				}
-			},
-			"Graph.MaterialProvider-7fbf91df-7dea-48f3-842d-3cf1977074a9":	{
-				"$Position":	{
-					"$x":	-265,
-					"$y":	-2179
-				}
-			},
-			"GraphGenerator-b4a860f3-308a-47b1-b2ea-83f25d77ad21":	{
-				"$Position":	{
-					"$x":	535,
-					"$y":	-2179
-				}
-			},
-			"Graph.MaterialProvider-b01ad758-ef18-41d7-9b71-4dbce906daef":	{
-				"$Position":	{
-					"$x":	-265,
-					"$y":	-1795
-				}
-			},
-			"GraphGenerator-8204d68b-ae9a-4352-abba-66a3e25a169f":	{
-				"$Position":	{
-					"$x":	535,
-					"$y":	-1795
-				}
-			},
-			"Graph.MaterialProvider-1a6bdf70-0437-4380-a3d6-bff39a73bb61":	{
-				"$Position":	{
-					"$x":	-265,
-					"$y":	-1411
-				}
-			},
-			"GraphGenerator-a43b40f2-1a07-4689-b12e-967cef66e9a3":	{
-				"$Position":	{
-					"$x":	535,
-					"$y":	-1411
-				}
-			},
-			"Graph.MaterialProvider-69ca1135-5f0b-465c-9907-029b6f14317a":	{
-				"$Position":	{
-					"$x":	-265,
-					"$y":	-1061
-				}
-			},
-			"GraphGenerator-ad8aece8-903c-41b7-8242-33fc470fd6b5":	{
-				"$Position":	{
-					"$x":	535,
-					"$y":	-1061
-				}
-			},
-			"Normalizer.Density-0fe7e008-2340-4f18-9942-c37b1bf171a2":	{
-				"$Position":	{
-					"$x":	-2219,
-					"$y":	-4715
-				}
-			},
-			"Constant.Density-5d9145ea-32e4-4d01-969c-e277769c0780":	{
-				"$Position":	{
-					"$x":	-2152,
-					"$y":	-4945
-				}
-			},
-			"Mix.Density-6e0bf2c7-0460-4fdb-a173-b40bd9ddd172":	{
-				"$Position":	{
-					"$x":	-2900,
-					"$y":	-4945
+					"$x":	-2947,
+					"$y":	-4811
 				}
 			}
 		},
