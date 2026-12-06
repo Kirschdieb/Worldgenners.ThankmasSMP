@@ -589,8 +589,8 @@
 			},
 			"Imported.Density-7c55c7b2-c7cb-49a4-81a2-df174b30d269":	{
 				"$Position":	{
-					"$x":	-1108,
-					"$y":	-4449
+					"$x":	-1620,
+					"$y":	-4715
 				}
 			},
 			"FieldFunction.MaterialProvider-e09da020-5b52-4277-b1a9-43b8f320c6c3":	{
@@ -667,20 +667,14 @@
 			},
 			"Normalizer.Density-0fe7e008-2340-4f18-9942-c37b1bf171a2":	{
 				"$Position":	{
-					"$x":	-1707,
-					"$y":	-4449
+					"$x":	-2219,
+					"$y":	-4715
 				}
 			},
 			"Constant.Density-5d9145ea-32e4-4d01-969c-e277769c0780":	{
 				"$Position":	{
-					"$x":	-1640,
-					"$y":	-4680
-				}
-			},
-			"Constant.Density-8bdec7c8-62aa-4deb-9183-6e6a65448229":	{
-				"$Position":	{
-					"$x":	-1625,
-					"$y":	-4898
+					"$x":	-2152,
+					"$y":	-4945
 				}
 			},
 			"Mix.Density-6e0bf2c7-0460-4fdb-a173-b40bd9ddd172":	{
@@ -690,12 +684,7 @@
 				}
 			}
 		},
-		"$FloatingNodes":	[{
-				"$NodeId":	"Constant.Density-8bdec7c8-62aa-4deb-9183-6e6a65448229",
-				"Type":	"Constant",
-				"Skip":	false,
-				"Value":	0.0
-			}],
+		"$FloatingNodes":	[],
 		"$Links":	{
 		},
 		"$Groups":	[{

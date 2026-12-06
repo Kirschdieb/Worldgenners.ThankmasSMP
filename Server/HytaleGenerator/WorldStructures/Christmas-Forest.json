@@ -85,11 +85,15 @@
         },
         {
           "Name": "Water",
-          "Value": 100
+          "Value": 113
         },
         {
           "Name": "Bedrock",
           "Value": 0
+        },
+        {
+          "Name": "Base1",
+          "Value": 153
         }
       ]
     }
