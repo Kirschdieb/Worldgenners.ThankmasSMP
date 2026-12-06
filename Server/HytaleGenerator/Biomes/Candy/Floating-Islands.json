@@ -4326,9 +4326,9 @@
 															"$NodeId":	"Normalizer.Density-f227a4b1-7ca5-439d-8b28-5055dbd39f02",
 															"Type":	"Normalizer",
 															"Skip":	false,
-															"FromMin":	-1,
-															"FromMax":	1,
-															"ToMin":	0,
+															"FromMin":	-1.0,
+															"FromMax":	1.0,
+															"ToMin":	0.0,
 															"ToMax":	0.75,
 															"Inputs":	[{
 																	"$NodeId":	"Inverter.Density-391ca8bb-713c-4d9e-964e-21cda0470cbf",
@@ -4350,7 +4350,7 @@
 																"Type":	"Manual",
 																"Points":	[{
 																		"$NodeId":	"CurvePoint.Curve-427a73bb-521c-4b25-81c6-74fa9fe1091c",
-																		"In":	1,
+																		"In":	1.0,
 																		"Out":	-1.0
 																	}, {
 																		"$NodeId":	"CurvePoint.Curve-4959d345-b21b-4ea4-a44f-5474344503c7",
@@ -4866,7 +4866,7 @@
 																	"Positions":	{
 																		"$NodeId":	"Imported.Positions-4429be57-9cd4-407a-aa58-d6874d5f403a",
 																		"Type":	"Imported",
-																		"Name":	"Biome_Map_Cell_POS",
+																		"Name":	"Biome_Center",
 																		"Skip":	false
 																	},
 																	"ReturnType":	{
@@ -12568,6 +12568,12 @@
 					"$y":	63892
 				}
 			},
+			"FastGradientWarp.Density-fe36a9f4-460b-408a-86eb-4d3160dd6caa":	{
+				"$Position":	{
+					"$x":	5860,
+					"$y":	63880
+				}
+			},
 			"Abs.Density-a94f0d73-0e12-42e4-8d14-d895c33d2d82":	{
 				"$Position":	{
 					"$x":	6580,
@@ -13342,6 +13348,12 @@
 					"$y":	78000
 				}
 			},
+			"Exported.Density-5c3a313b-632f-4b0f-a1ed-5d694a334393":	{
+				"$Position":	{
+					"$x":	8161,
+					"$y":	74502
+				}
+			},
 			"Imported.Density-4269c0f4-63cb-433d-975a-877ecb97b963":	{
 				"$Position":	{
 					"$x":	8816,
@@ -14102,6 +14114,18 @@
 				"$Position":	{
 					"$x":	2994,
 					"$y":	88499
+				}
+			},
+			"SpaceAndDepth.MaterialProvider-c039c93c-8000-40bf-9bf9-9ef97d5e902d":	{
+				"$Position":	{
+					"$x":	3420,
+					"$y":	88499
+				}
+			},
+			"ConstantThickness.Layer.SpaceAndDepth.MaterialProvider-75b7f9ec-fcf8-426f-97a7-b66d19752283":	{
+				"$Position":	{
+					"$x":	4045,
+					"$y":	88536
 				}
 			},
 			"FieldFunction.MaterialProvider-df1b9c38-9b99-4805-84e3-c6ad1f8d9ae6":	{
@@ -16196,30 +16220,6 @@
 				"$Position":	{
 					"$x":	2878,
 					"$y":	92744
-				}
-			},
-			"Exported.Density-5c3a313b-632f-4b0f-a1ed-5d694a334393":	{
-				"$Position":	{
-					"$x":	8161,
-					"$y":	74502
-				}
-			},
-			"FastGradientWarp.Density-fe36a9f4-460b-408a-86eb-4d3160dd6caa":	{
-				"$Position":	{
-					"$x":	5860,
-					"$y":	63880
-				}
-			},
-			"SpaceAndDepth.MaterialProvider-c039c93c-8000-40bf-9bf9-9ef97d5e902d":	{
-				"$Position":	{
-					"$x":	3420,
-					"$y":	88499
-				}
-			},
-			"ConstantThickness.Layer.SpaceAndDepth.MaterialProvider-75b7f9ec-fcf8-426f-97a7-b66d19752283":	{
-				"$Position":	{
-					"$x":	4045,
-					"$y":	88536
 				}
 			}
 		},
